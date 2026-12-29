@@ -72,7 +72,7 @@ public static class SbToolHelpers
 			{
 				if ( !target.IsValid() ) continue;
 				var away = (target.WorldPosition - node.WorldPosition).Length;
-				if ( away > node.Range ) continue;
+				if ( away > node.CurrentRange ) continue;
 				count++;
 				distance += away;
 			}
@@ -387,7 +387,7 @@ public sealed class SbSmartLinkTool : ToolMode
 		}
 
 		var message = "Linked " + linked.ToString() + (linked == 1 ? " device" : " devices");
-		if ( far > 0 ) message += ", " + far.ToString() + " too far away (this node reaches " + node.Range.ToString( "0" ) + ")";
+		if ( far > 0 ) message += ", " + far.ToString() + " too far away (this node reaches " + node.CurrentRange.ToString( "0" ) + ")";
 		if ( failed > 0 ) message += ", " + failed.ToString() + " can't be linked";
 		SbToolHelpers.Tell( Player, message, far > 0 || failed > 0 );
 		FirePostToolAction( ToolInput.Secondary );
@@ -556,7 +556,7 @@ public sealed class SbRepairTool : ToolMode
 	{
 		var device = SbToolHelpers.FindPart( target ) as SbDevice;
 		if ( !device.IsValid() || !CanTarget( target ) || !FireToolAction( ToolInput.Primary ) ) return;
-		device.Repair();
+		device.StartRepair();
 		FirePostToolAction( ToolInput.Primary );
 	}
 

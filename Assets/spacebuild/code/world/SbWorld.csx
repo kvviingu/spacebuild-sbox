@@ -105,6 +105,8 @@ public sealed class SbWorld : Component
 			if ( !part.IsValid() ) continue;
 			part.Prepare();
 			part.Environment = HasSpace ? FindField( part.WorldPosition, part ) : null;
+			part.BeforeThink();
+			if ( !part.IsValid() ) continue;
 			part.Think();
 			if ( part.IsValid() ) part.UpdateReadout();
 		}
@@ -383,4 +385,15 @@ public sealed class SbRules : Component
 	/// Whether a fusion reactor full of energy takes the base with it. This was LS_AllowNukeEffect.
 	/// </summary>
 	[Property] public bool AllowReactorMeltdown { get; set; } = true;
+
+	/// <summary>
+	/// Devices get worse in three stages as they lose health: worn, damaged and critical. Off is how Spacebuild 3
+	/// did it, where most devices only cared about being below half.
+	/// </summary>
+	[Property] public bool DamageStages { get; set; } = true;
+
+	/// <summary>
+	/// How hard the stages hit. 0 has no effect, 1 is normal and 2 is twice as bad.
+	/// </summary>
+	[Property, Range( 0f, 2f ), Step( 0.1f )] public float DamageSeverity { get; set; } = 1f;
 }

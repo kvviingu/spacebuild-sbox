@@ -1,13 +1,25 @@
 {
  "UI": false,
- "Volume": "0.6",
+ "Volume": "0.9",
  "Pitch": "1",
  "Decibels": 70,
  "SelectionMode": "Random",
  "Sounds": [
   {
-   "Id": "2a672346-8fec-5b99-b284-18026ebbbba6",
-   "Path": "spacebuild/sounds/snap.vsnd"
+   "Id": "d40dc101-97fb-5722-b1e0-dc390f09d18e",
+   "Path": "sounds/physics/phys-impact-metal-spring-001.vsnd"
+  },
+  {
+   "Id": "7e18d972-54e7-5222-bfeb-55b9d2d9dd4d",
+   "Path": "sounds/physics/phys-impact-metal-spring-002.vsnd"
+  },
+  {
+   "Id": "ff501388-fa32-5612-b395-82f66f88c2f9",
+   "Path": "sounds/physics/phys-impact-metal-spring-003.vsnd"
+  },
+  {
+   "Id": "8e9a4cfe-c8c0-58cb-b879-ec7b75864b03",
+   "Path": "sounds/physics/phys-impact-metal-spring-004.vsnd"
   }
  ],
  "OcclusionEnabled": true,

@@ -104,9 +104,9 @@ public sealed class SbAir
 	}
 
 	/// <summary>
-	/// How much of the air is this gas, 0 to 100.
+	/// How much of the air is this gas, 0 to 100. A bubble that shrank can hold more than fits.
 	/// </summary>
-	public double Percent( SbGas gas ) => Max <= 0.0 ? 0.0 : Get( gas ) / Max * 100.0;
+	public double Percent( SbGas gas ) => Max <= 0.0 ? 0.0 : Math.Min( 100.0, Get( gas ) / Max * 100.0 );
 
 	/// <summary>
 	/// Pressure drops as the air empties.

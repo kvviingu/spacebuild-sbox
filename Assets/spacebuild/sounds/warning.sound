@@ -1,13 +1,13 @@
 {
  "UI": false,
- "Volume": "0.6",
+ "Volume": "0.5",
  "Pitch": "1",
  "Decibels": 70,
  "SelectionMode": "Random",
  "Sounds": [
   {
-   "Id": "6d507dfa-9b30-5918-b5c2-cc1fcff19355",
-   "Path": "spacebuild/sounds/warning.vsnd"
+   "Id": "a338c99d-997f-50d7-8f60-76595b49f2ff",
+   "Path": "sounds/kenney/ui/error_003.vsnd"
   }
  ],
  "OcclusionEnabled": true,

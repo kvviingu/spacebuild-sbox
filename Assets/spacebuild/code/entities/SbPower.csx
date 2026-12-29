@@ -13,6 +13,16 @@ public class SbPassiveGenerator : SbDevice
 
 	protected override bool IsUsable => false;
 	protected override string StateText => Active ? "Running" : "Idle";
+
+	/// <summary>
+	/// The share of its output that damage takes away. Always 0 without damage stages.
+	/// </summary>
+	protected float WearLoss => Loss( 0.15f, 0.5f, 0.8f );
+
+	/// <summary>
+	/// A wreck now and then makes nothing for a second.
+	/// </summary>
+	protected bool Stalls() => Stage >= 3 && Fails( 0.2f );
 }
 
 /// <summary>
@@ -56,8 +66,10 @@ public sealed class SbSolarPanel : SbPassiveGenerator
 
 		var atmosphere = Environment != null ? Environment.Atmosphere : 1f;
 		var energy = MathF.Ceiling( 8f / (atmosphere + 1f) );
-		if ( Damaged ) energy = MathF.Ceiling( energy / 2f );
-		energy = MathF.Ceiling( energy * Multiplier * light );
+		if ( !Staged && Damaged ) energy = MathF.Ceiling( energy / 2f );
+		var loss = WearLoss;
+		energy = loss > 0f ? RoundLoss( energy * Multiplier * light * (1f - loss) ) : MathF.Ceiling( energy * Multiplier * light );
+		if ( Stalls() ) energy = 0f;
 		Supply( SbRes.Energy, energy );
 		Output.Emit( this, energy );
 	}
@@ -98,9 +110,12 @@ public sealed class SbWindGenerator : SbPassiveGenerator
 		var wind = 0f;
 		if ( Environment == null ) wind = 1f;
 		else if ( planet.Atmosphere > 0.2f ) wind = Roll( 1, Math.Max( 1, (int)(100f * planet.Atmosphere) ) ) / 100f;
-		if ( Damaged ) wind = 0f;
+		if ( !Staged && Damaged ) wind = 0f;
 
-		var energy = MathF.Ceiling( MathF.Floor( wind * 100f ) * Multiplier );
+		var loss = WearLoss;
+		var energy = MathF.Floor( wind * 100f ) * Multiplier;
+		energy = loss > 0f ? RoundLoss( energy * (1f - loss) ) : MathF.Ceiling( energy );
+		if ( Stalls() ) energy = 0f;
 		Supply( SbRes.Energy, energy );
 		Output.Emit( this, energy );
 	}
@@ -126,13 +141,16 @@ public sealed class SbHydroGenerator : SbPassiveGenerator
 	{
 		var depth = WaterLevel;
 		Active = depth > 0;
-		if ( !Active || (Damaged && Roll( 1, 10 ) >= 6) )
+		if ( !Active || (!Staged && Damaged && Roll( 1, 10 ) >= 6) )
 		{
 			Output.Emit( this, 0f );
 			return;
 		}
 
-		var energy = MathF.Round( 100f * Multiplier * (depth / 3f) );
+		var loss = WearLoss;
+		var energy = 100f * Multiplier * (depth / 3f);
+		energy = loss > 0f ? RoundLoss( energy * (1f - loss) ) : MathF.Round( energy );
+		if ( Stalls() ) energy = 0f;
 		Supply( SbRes.Energy, energy );
 		Output.Emit( this, energy );
 	}
@@ -170,7 +188,13 @@ public sealed class SbRamScoop : SbPassiveGenerator
 		if ( body.IsValid() ) speed = MathF.Max( body.Velocity.Length, body.AngularVelocity.Length );
 
 		var gas = 0f;
-		if ( !Damaged ) gas = speed > 1f ? MathF.Round( Math.Clamp( speed * 0.1f, 1f, 200f ) ) : 1f;
+		if ( Staged || !Damaged )
+		{
+			var loss = WearLoss;
+			gas = speed > 1f ? Math.Clamp( speed * 0.1f, 1f, 200f ) : 1f;
+			gas = loss > 0f ? RoundLoss( gas * (1f - loss) ) : MathF.Round( gas );
+			if ( Stalls() ) gas = 0f;
+		}
 		Supply( Resource, gas );
 		Output.Emit( this, gas );
 	}
@@ -193,7 +217,7 @@ public sealed class SbFusionReactor : SbDevice
 	public SignalOutput Output { get; set; } = new SignalOutput();
 
 	/// <summary>
-	/// Damaged with a dangerous amount of energy stored.
+	/// Damaged with a dangerous amount of energy stored. With damage stages, in critical condition.
 	/// </summary>
 	[Sync( SyncFlags.FromHost )] public bool Critical { get; set; }
 
@@ -204,7 +228,7 @@ public sealed class SbFusionReactor : SbDevice
 	protected override float BaseMass => 1000f;
 	protected override float BaseHealth => 1000f;
 	protected override string LoopSound => Active ? SbSounds.Reactor : null;
-	protected override string StateText => Critical ? "CRITICAL" : base.StateText;
+	protected override string StateText => Critical && !Staged ? "CRITICAL" : base.StateText;
 	protected override List<string> ShownResources => new List<string> { SbRes.Energy, SbRes.Water, SbRes.HeavyWater, SbRes.Steam };
 
 	protected override void Setup()
@@ -231,7 +255,19 @@ public sealed class SbFusionReactor : SbDevice
 		else Output.Emit( this, 0f );
 		if ( !IsValid ) return;
 
-		if ( Damaged )
+		if ( Staged )
+		{
+			Critical = Stage >= 3;
+			if ( (Stage == 2 && Roll( 1, 10 ) <= 2) || (Stage >= 3 && Fails( 0.5f )) ) Consume( SbRes.HeavyWater, 1f );
+
+			// It overheats until it's repaired or switched off
+			if ( Stage >= 3 && Active )
+			{
+				Degrade( 0.01f );
+				if ( !IsValid ) return;
+			}
+		}
+		else if ( Damaged )
 		{
 			Critical = Amount( SbRes.Energy ) >= MeltdownEnergy;
 			if ( Roll( 1, 10 ) <= 2 ) Consume( SbRes.HeavyWater, 1f );
@@ -244,7 +280,7 @@ public sealed class SbFusionReactor : SbDevice
 	{
 		var energy = 5000f;
 
-		if ( Critical )
+		if ( Critical && !Staged )
 		{
 			var roll = Roll( 1, 10 );
 			if ( roll <= 2 ) energy = 0f;
@@ -252,7 +288,8 @@ public sealed class SbFusionReactor : SbDevice
 			else if ( roll <= 6 ) energy = MathF.Ceiling( energy / 2f );
 		}
 
-		var coolant = MathF.Ceiling( 45f * Multiplier );
+		// Damaged pipes need more coolant
+		var coolant = MathF.Ceiling( 45f * Multiplier * (1f + Loss( 0.25f, 0.25f, 0.25f )) );
 		var water = Amount( SbRes.Water );
 		if ( water < coolant )
 		{
@@ -261,11 +298,15 @@ public sealed class SbFusionReactor : SbDevice
 			TakeDamage( MathF.Round( 15f - 15f * cooled ) );
 			if ( !IsValid ) return;
 
-			_alarmCount++;
-			if ( _alarmCount > (Critical ? 1 : 3) )
+			// In critical condition the alarm is already going
+			if ( !Staged || Stage < 3 )
 			{
-				_alarmCount = 0;
-				PlaySound( SbSounds.Warning );
+				_alarmCount++;
+				if ( _alarmCount > (Critical ? 1 : 3) )
+				{
+					_alarmCount = 0;
+					PlaySound( SbSounds.Warning );
+				}
 			}
 
 			if ( energy > 0f ) energy = MathF.Ceiling( energy / Roll( 12 - (int)MathF.Ceiling( 8f * cooled ), 20 ) );
@@ -292,7 +333,7 @@ public sealed class SbFusionReactor : SbDevice
 			}
 		}
 
-		energy = MathF.Ceiling( energy * Multiplier );
+		energy = MathF.Ceiling( energy * Multiplier * (1f - Loss( 0f, 0.3f, 0.5f )) );
 		Supply( SbRes.Energy, energy );
 		Output.Emit( this, energy );
 	}

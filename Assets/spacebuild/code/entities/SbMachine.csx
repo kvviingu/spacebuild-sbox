@@ -101,8 +101,28 @@ public class SbMachine : SbDevice
 		if ( Overdriven ) TakeDamage( Roll( 2, 3 ) );
 	}
 
+	/// <summary>
+	/// The energy it wants. A worn machine wastes some.
+	/// </summary>
+	protected float Need( float energy )
+	{
+		var loss = Loss( 0.15f, 0.15f, 0.15f );
+		return loss > 0f ? MathF.Ceiling( energy * (1f + loss) ) : energy;
+	}
+
+	/// <summary>
+	/// What it actually makes. A damaged machine makes less.
+	/// </summary>
+	protected float Yield( float amount )
+	{
+		var loss = Loss( 0f, 0.4f, 0.7f );
+		return loss > 0f ? RoundLoss( amount * (1f - loss) ) : amount;
+	}
+
 	public override void Think()
 	{
+		// Critical machines cut out now and then
+		if ( Active && Stage >= 3 && Fails( 0.07f ) ) TurnOff();
 		if ( Active ) Run();
 		if ( !IsValid ) return;
 		OnOutput.Emit( this, Active );

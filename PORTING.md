@@ -69,4 +69,28 @@ Models and textures: MIT, from github.com/spacebuild/asset_source_archive (`lice
 
 - Small, medium and large nodes draw the original's panel on top: network number, owner, name, range, joined networks and resources. The Life Support Screen draws its own version, with this network first and other networks in brackets. Both show within 512 units. Tiny nodes and pipes only have the look-at text, same as before.
 - Devices link to a resource node, not to each other. With Smart Link, left-click each device, then click the node. Right-click finishes on the nearest node in reach.
-- Weapons, explosions and hard crashes damage devices. Looking at a damaged one shows its health, and Device Repair fixes it.
+- Weapons, explosions and hard crashes damage devices. Looking at a damaged one shows its health, and Device Repair fixes it over a few seconds.
+
+## Damage stages
+
+New in this port. Devices are worn below 75% health, damaged below 50% and critical below 25%. Damaged ones smoke, critical ones spark and sound an alarm while running.
+
+| Device | Worn | Damaged | Critical |
+|---|---|---|---|
+| Tanks | | Slow leak | Fast leak, oxygen and hydrogen can catch fire |
+| Batteries | Hold 10% less | Discharge now and then | Discharge often and shock players nearby |
+| Solar, wind, hydro, ram scoop | 85% output | 50% | 20%, with cut-outs |
+| Machines | Use 15% more energy | 60% output | 30% output, random shutdowns |
+| Fusion reactor | Uses 25% more coolant | 70% output, leaks heavy water | 50% output, overheats until repaired or switched off |
+| Climate and gravity regulators, exchangers | | 30% smaller reach | Half the reach, drops out now and then |
+| Nodes | | 25% less range | Links go down until it's repaired |
+| Valves, pumps | | Pumps send 25% less | Valves stick shut, pumps send 60% less and skip |
+| Lamps, suit dispensers | | Lamps are dimmer | Lamps flicker, dispensers refuse |
+
+A cable that a damaged node can't hold goes dark and comes back after the repair. It only snaps past the node's full range.
+
+`SbRules` in each map has `DamageStages` (off is how Spacebuild 3 did it) and `DamageSeverity` (0 to 2).
+
+## Sounds
+
+The machine, reactor and regulator loops, the leak and the pump beeps are the original addon's files. Click, warning, snap, spark and fire use sounds that come with s&box.

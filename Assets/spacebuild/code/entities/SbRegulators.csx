@@ -31,7 +31,17 @@ public class SbRegulator : SbDevice
 	/// </summary>
 	public virtual SbField Field => null;
 
-	protected float CurrentRadius => Active ? Math.Clamp( BubbleRadius, 0f, MaxRadius ) : 0f;
+	/// <summary>
+	/// How big the bubble is, smaller when it's damaged. It never shrinks away completely, so the air survives.
+	/// </summary>
+	protected float CurrentRadius => Active ? Math.Clamp( BubbleRadius, 0f, MaxRadius ) * MathF.Max( 0.1f, 1f - Loss( 0f, 0.3f, 0.5f ) ) : 0f;
+
+	/// <summary>
+	/// A critical bubble drops out for a second now and then. Synced because every player applies their own gravity.
+	/// </summary>
+	[Sync( SyncFlags.FromHost )] public bool Flickering { get; set; }
+
+	protected void UpdateFlicker() => Flickering = Active && Stage >= 3 && Fails( 0.25f );
 
 	protected override float BaseMass => 1200f;
 	protected override float BaseHealth => 1000f;
@@ -88,7 +98,7 @@ public sealed class SbClimateRegulator : SbRegulator
 				MyField.Temperature = 0f;
 			}
 			MyField.Name = Title;
-			MyField.Radius = CurrentRadius;
+			MyField.Radius = Flickering ? 0f : CurrentRadius;
 			MyField.Gravity = BubbleGravity;
 			return MyField;
 		}
@@ -132,6 +142,7 @@ public sealed class SbClimateRegulator : SbRegulator
 	public override void Think()
 	{
 		if ( Active ) Regulate();
+		UpdateFlicker();
 		OnOutput.Emit( this, Active );
 		OxygenOutput.Emit( this, Active ? Field.Percent( SbGas.Oxygen ) : 0f );
 		TemperatureOutput.Emit( this, Active ? Field.Temperature : 0f );
@@ -250,7 +261,7 @@ public sealed class SbGravityRegulator : SbRegulator
 				MyField.Source = this;
 			}
 			MyField.Name = MyField.Parent != null ? MyField.Parent.Name : Title;
-			MyField.Radius = CurrentRadius;
+			MyField.Radius = Flickering ? 0f : CurrentRadius;
 			MyField.Gravity = BubbleGravity;
 			return MyField;
 		}
@@ -259,6 +270,7 @@ public sealed class SbGravityRegulator : SbRegulator
 	public override void Think()
 	{
 		OnOutput.Emit( this, Active );
+		UpdateFlicker();
 		if ( !Active ) return;
 
 		var outside = Environment != null ? Environment.Gravity : 1f;
@@ -268,6 +280,7 @@ public sealed class SbGravityRegulator : SbRegulator
 		{
 			PlaySound( SbSounds.Warning );
 			TurnOff();
+			Flickering = false;
 			return;
 		}
 		Consume( SbRes.Energy, energy );
@@ -299,7 +312,12 @@ public class SbExchanger : SbDevice
 	/// </summary>
 	protected virtual void CheckResources() { }
 
-	public bool Reaches( Vector3 position ) => Active && (position - WorldPosition).Length < Range;
+	bool _flickering;
+
+	/// <summary>
+	/// Whether it looks after someone here. Damage shortens the range and a critical one drops out now and then.
+	/// </summary>
+	public bool Reaches( Vector3 position ) => Active && !_flickering && (position - WorldPosition).Length < Range * (1f - Loss( 0f, 0.3f, 0.5f ));
 
 	public override void Think()
 	{
@@ -308,6 +326,7 @@ public class SbExchanger : SbDevice
 			Consume( SbRes.Energy, 5f );
 			CheckResources();
 		}
+		_flickering = Active && Stage >= 3 && Fails( 0.25f );
 		OnOutput.Emit( this, Active );
 	}
 

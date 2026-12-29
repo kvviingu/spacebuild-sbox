@@ -31,6 +31,12 @@ public sealed class SbSuitDispenser : SbDevice
 
 	protected override void OnUsed( Player player )
 	{
+		if ( Stage >= 3 )
+		{
+			PlaySound( SbSounds.Refuse );
+			return;
+		}
+
 		var suit = Scene.GetAllComponents<SbSuit>().FirstOrDefault( x => x.Wearer == player );
 		if ( !suit.IsValid() ) return;
 
@@ -61,6 +67,8 @@ public sealed class SbLamp : SbDevice
 	[Property, Sync, ClientEditable, Group( "Lamp" )] public Color LightColor { get; set; } = Color.White;
 
 	SpotLight _light;
+	float _nextFlicker;
+	bool _dark;
 
 	protected override float BaseVolume => 11829f;
 	protected override float BaseMass => 5f;
@@ -107,8 +115,23 @@ public sealed class SbLamp : SbDevice
 			_light.ConeInner = Beam * 0.3f;
 		}
 
-		_light.Enabled = Active;
-		_light.LightColor = LightColor;
+		// A damaged lamp is dimmer and a critical one flickers. Every player does their own.
+		var color = LightColor;
+		if ( Stage >= 2 )
+		{
+			color *= 0.6f;
+			color.a = LightColor.a;
+		}
+
+		if ( Stage < 3 ) _dark = false;
+		else if ( Time.Now >= _nextFlicker )
+		{
+			_dark = !_dark;
+			_nextFlicker = Time.Now + (_dark ? Game.Random.Float( 0.05f, 0.25f ) : Game.Random.Float( 0.05f, 1.2f ));
+		}
+
+		_light.Enabled = Active && !_dark;
+		_light.LightColor = color;
 	}
 }
 

@@ -26,7 +26,20 @@ public class SbTank : SbDevice
 	/// </summary>
 	protected virtual string Stores => "";
 
-	protected bool IsLeaking => (Damaged || Vent) && Holder.Amount( Stores ) > 0f;
+	/// <summary>
+	/// How fast it loses what's in it, where 1 is an open valve. Host only.
+	/// </summary>
+	protected virtual float LeakStrength
+	{
+		get
+		{
+			var damage = Damaged ? 1f : 0f;
+			if ( Staged ) damage = Stage >= 3 ? 2f * Severity : Stage == 2 ? 0.5f * Severity : 0f;
+			return (Vent ? 1f : 0f) + damage;
+		}
+	}
+
+	protected bool IsLeaking => LeakStrength > 0f && Holder.Amount( Stores ) > 0f;
 
 	protected override string LoopSound => (Damaged || Vent) && Readout.Length > 0 && !Readout.Contains( ": 0 /" ) ? SbSounds.Leak : null;
 
@@ -44,6 +57,20 @@ public class SbTank : SbDevice
 		StoredOutput.Emit( this, Holder.Amount( Stores ) );
 		CapacityOutput.Emit( this, Holder.Capacity( Stores ) );
 	}
+
+	/// <summary>
+	/// Hurt every player this close. Host only.
+	/// </summary>
+	protected void HurtNearby( float radius, float amount, string tag )
+	{
+		foreach ( var player in Scene.GetAllComponents<Player>().ToList() )
+		{
+			if ( (player.WorldPosition - WorldPosition).Length > radius ) continue;
+			var damage = new DamageInfo( amount, GameObject, null );
+			if ( tag != null ) damage.Tags.Add( tag );
+			player.OnDamage( damage );
+		}
+	}
 }
 
 /// <summary>
@@ -58,10 +85,26 @@ public sealed class SbEnergyCell : SbTank
 	protected override float BaseHealth => 200f;
 	protected override string LoopSound => null;
 
+	// Sparks and shocks don't come in strengths, it's leaking or it isn't
+	protected override float LeakStrength => Damaged || Vent ? 1f : 0f;
+
+	float FullCapacity => MathF.Round( 3600f * Multiplier );
+
 	protected override void Setup()
 	{
 		base.Setup();
-		Holder.AddResource( SbRes.Energy, MathF.Round( 3600f * Multiplier ) );
+		Holder.AddResource( SbRes.Energy, FullCapacity );
+	}
+
+	// A damaged cell holds less. Checked every second too, so changes to the severity apply
+	void UpdateCapacity() => Holder.SetCapacity( SbRes.Energy, MathF.Round( FullCapacity * (1f - Loss( 0.1f, 0.1f, 0.1f )) ) );
+
+	protected override void OnStageChanged() => UpdateCapacity();
+
+	public override void Think()
+	{
+		UpdateCapacity();
+		base.Think();
 	}
 
 	protected override void Leak()
@@ -78,13 +121,27 @@ public sealed class SbEnergyCell : SbTank
 				player.OnDamage( shock );
 			}
 			Consume( SbRes.Energy, energy );
-			PlaySound( SbSounds.Snap );
+			PlaySound( SbSounds.Spark );
+		}
+		else if ( Staged && Damaged )
+		{
+			if ( Fails( Stage >= 3 ? 0.4f : 0.1f ) ) Discharge();
+			if ( Stage >= 3 && Fails( 0.3f ) )
+			{
+				HurtNearby( 150f, 8f * Severity, DamageTags.Shock );
+				PlaySound( SbSounds.Spark );
+			}
 		}
 		else if ( Roll( 1, 10 ) < 2 )
 		{
-			Consume( SbRes.Energy, Roll( 200, 2000 ) );
-			PlaySound( SbSounds.Snap );
+			Discharge();
 		}
+	}
+
+	void Discharge()
+	{
+		Consume( SbRes.Energy, Roll( 200, 2000 ) );
+		PlaySound( SbSounds.Spark );
 	}
 }
 
@@ -111,7 +168,7 @@ public sealed class SbGasTank : SbTank
 	protected override void Leak()
 	{
 		var stored = Amount( Resource );
-		var leaked = MathF.Max( 1f, MathF.Round( stored / MathF.Max( 1f, OwnCapacity ) * 1000f ) );
+		var leaked = MathF.Max( 1f, MathF.Round( stored / MathF.Max( 1f, OwnCapacity ) * 1000f * LeakStrength ) );
 		leaked = Consume( Resource, leaked );
 		if ( Environment != null ) Environment.Vent( Resource, leaked );
 	}
@@ -119,7 +176,20 @@ public sealed class SbGasTank : SbTank
 	public override void Think()
 	{
 		base.Think();
+		Burn();
 		WeighContents( Resource, 0.02f );
+	}
+
+	// A wrecked oxygen or hydrogen tank can catch fire, and burns until it's repaired or empty
+	void Burn()
+	{
+		if ( Resource != SbRes.Oxygen && Resource != SbRes.Hydrogen ) return;
+		var gas = Amount( Resource ) > 0f;
+		if ( !Burning && gas && Stage >= 3 && Fails( 0.08f ) ) Burning = true;
+		if ( !Burning ) return;
+
+		if ( !gas ) Burning = false;
+		else HurtNearby( 120f, 5f * Severity, null );
 	}
 
 	protected override void OnDestroy()
@@ -148,7 +218,7 @@ public sealed class SbSteamTank : SbTank
 
 	protected override void Leak()
 	{
-		var leaked = Consume( SbRes.Steam, 100f );
+		var leaked = Consume( SbRes.Steam, MathF.Round( 100f * LeakStrength ) );
 		if ( Environment != null ) Environment.Vent( SbRes.Steam, leaked );
 	}
 
@@ -209,7 +279,7 @@ public sealed class SbLiquidTank : SbTank
 		Holder.AddResource( Resource, MathF.Round( CapacityPerUnit * Multiplier ) );
 	}
 
-	protected override void Leak() => Consume( Resource, 100f );
+	protected override void Leak() => Consume( Resource, MathF.Round( 100f * LeakStrength ) );
 
 	public override void Think()
 	{
@@ -276,8 +346,12 @@ public sealed class SbResourceCache : SbDevice
 
 	void Release( string resource, bool open )
 	{
-		if ( !open && !Damaged ) return;
-		var released = Consume( resource, MathF.Max( 1f, VentAmount ) );
+		// How many times the vent amount goes out through the valve and the damage together
+		var share = open ? 1f : 0f;
+		if ( Staged ) share += Stage >= 3 ? Severity : Stage == 2 ? 0.25f * Severity : 0f;
+		else if ( Damaged ) share = 1f;
+		if ( share <= 0f ) return;
+		var released = Consume( resource, MathF.Max( 1f, VentAmount * share ) );
 		if ( Environment != null ) Environment.Vent( resource, released );
 	}
 

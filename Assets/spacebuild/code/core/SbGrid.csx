@@ -80,6 +80,23 @@ public sealed class SbHolder
 	}
 
 	/// <summary>
+	/// Change how much of a resource this device can store. What no longer fits is lost.
+	/// </summary>
+	public void SetCapacity( string resource, float max )
+	{
+		SbStore store;
+		if ( !Stores.TryGetValue( resource, out store ) || store.Max == max ) return;
+		if ( Net != null )
+		{
+			var pooled = Net.GetOrAdd( resource );
+			pooled.Max = Math.Max( 0f, pooled.Max + max - store.Max );
+			pooled.Value = Math.Min( pooled.Value, pooled.Max );
+		}
+		store.Max = max;
+		store.Value = Math.Min( store.Value, max );
+	}
+
+	/// <summary>
 	/// How much this device can reach, in its own store or in the network it's linked to.
 	/// </summary>
 	public float Amount( string resource )

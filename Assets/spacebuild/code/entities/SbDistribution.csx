@@ -32,6 +32,28 @@ public sealed class SbNode : SbDevice
 	[Sync( SyncFlags.FromHost )] public string ScreenText { get; set; } = "";
 
 	SbPanel _panel;
+	bool _dropped;
+
+	/// <summary>
+	/// How far it reaches right now. A damaged node reaches less far, but its cables only snap past <see cref="Range"/>.
+	/// Host only.
+	/// </summary>
+	public float CurrentRange => Range * (1f - Loss( 0f, 0.25f, 0.25f ));
+
+	/// <summary>
+	/// Critical and not passing anything on until it's repaired. Host only.
+	/// </summary>
+	public bool Dropped => _dropped;
+
+	public override void Think()
+	{
+		if ( Stage < 3 ) _dropped = false;
+		else if ( !_dropped && Fails( 0.1f ) )
+		{
+			_dropped = true;
+			PlaySound( SbSounds.Disconnect );
+		}
+	}
 
 	/// <summary>
 	/// The pool. Only filled in on the host.
@@ -46,7 +68,9 @@ public sealed class SbNode : SbDevice
 
 	public override void UpdateReadout()
 	{
-		var text = Net.Holders.Count.ToString() + " linked, range " + Range.ToString( "0" );
+		var text = Net.Holders.Count.ToString() + " linked, range " + CurrentRange.ToString( "0" );
+		if ( _dropped ) text += "\nLinks down, needs repair";
+		else if ( ConditionText.Length > 0 ) text += "\n" + ConditionText;
 		var resources = new List<string>();
 		foreach ( var net in Net.Reachable() )
 		{
@@ -77,7 +101,7 @@ public sealed class SbNode : SbDevice
 		var text = "Network " + NetId.ToString();
 		text += "\nOwner: " + (owner != null ? owner.DisplayName : "World");
 		if ( !string.IsNullOrWhiteSpace( NodeName ) ) text += "\nNodename: " + NodeName;
-		text += "\nRange: " + Range.ToString( "0" );
+		text += "\nRange: " + CurrentRange.ToString( "0" );
 
 		var connected = "";
 		foreach ( var node in nodes )
@@ -142,6 +166,12 @@ public class SbValve : SbDevice
 	/// </summary>
 	public virtual bool IsConnected => false;
 
+	// A critical valve sticks shut
+	protected override void OnStageChanged()
+	{
+		if ( Stage >= 3 && Severity > 0f ) TurnOff();
+	}
+
 	protected override string StateText => !IsConnected ? "Not connected" : Active ? "Open" : "Closed";
 
 	[SignalInput.Bool( Default = true, Id = "Open" ), Title( "Open" )]
@@ -153,6 +183,11 @@ public class SbValve : SbDevice
 	public override void TurnOn()
 	{
 		if ( Active || !IsConnected ) return;
+		if ( Stage >= 3 && Severity > 0f )
+		{
+			PlaySound( SbSounds.Refuse );
+			return;
+		}
 		Active = true;
 		Open();
 	}
@@ -349,7 +384,7 @@ public sealed class SbPump : SbDevice
 	void Send( string resource, float rate )
 	{
 		if ( rate <= 0f ) return;
-		var amount = MathF.Min( rate, _node.Net.Amount( resource ) );
+		var amount = MathF.Min( rate * (1f - Loss( 0f, 0.25f, 0.6f )), _node.Net.Amount( resource ) );
 		if ( amount <= 0f ) return;
 		var left = _other._node.Net.Supply( resource, amount );
 		_node.Net.Consume( resource, amount - left );
@@ -363,7 +398,8 @@ public sealed class SbPump : SbDevice
 			PlaySound( SbSounds.Refuse );
 		}
 
-		if ( Active && _node.IsValid() && _other._node.IsValid() )
+		// A critical pump skips a beat now and then
+		if ( Active && _node.IsValid() && _other._node.IsValid() && !(Stage >= 3 && Fails( 0.3f )) )
 		{
 			Send( SbRes.Energy, Energy );
 			Send( SbRes.Oxygen, Oxygen );
@@ -383,6 +419,7 @@ public sealed class SbPump : SbDevice
 	public override void UpdateReadout()
 	{
 		var text = Active ? "Pumping" : "Off";
+		if ( ConditionText.Length > 0 ) text += ", " + ConditionText;
 		text += _other.IsValid() ? "\nConnected to " + _other.DisplayName : "\nNo other pump";
 		text += _node.IsValid() ? "\nOn " + _node.DisplayName : "\nNo node";
 		if ( Readout != text ) Readout = text;

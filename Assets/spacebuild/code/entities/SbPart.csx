@@ -53,6 +53,11 @@ public class SbPart : Component, Global.ISaveEvents
 	protected virtual void Setup() { }
 
 	/// <summary>
+	/// Runs right before <see cref="Think"/>.
+	/// </summary>
+	public virtual void BeforeThink() { }
+
+	/// <summary>
 	/// Runs once a second on the host.
 	/// </summary>
 	public virtual void Think() { }
@@ -94,7 +99,7 @@ public class SbPart : Component, Global.ISaveEvents
 	public void PlaySound( string sound )
 	{
 		if ( string.IsNullOrEmpty( sound ) ) return;
-		Sound.Play( sound, WorldPosition );
+		SbSounds.Play( sound, WorldPosition );
 	}
 
 	// Networks aren't part of the scene, so what's in the tanks goes in the save separately. Dupes always start empty.
@@ -145,7 +150,7 @@ public sealed class SbSeat : SbPart
 }
 
 /// <summary>
-/// Every sound Spacebuild uses. The machine loops and pump beeps are the originals.
+/// Every sound Spacebuild uses. The loops, the leak and the pump beeps are the originals, the rest comes with s&box.
 /// </summary>
 public static class SbSounds
 {
@@ -159,5 +164,16 @@ public static class SbSounds
 	public const string Refuse = "spacebuild/sounds/pump_refuse.sound";
 	public const string Warning = "spacebuild/sounds/warning.sound";
 	public const string Click = "spacebuild/sounds/click.sound";
+	/// <summary>
+	/// Play a sound once. Sparks are a short burst of a buzz that would go on forever.
+	/// </summary>
+	public static void Play( string sound, Vector3 position )
+	{
+		var handle = Sound.Play( sound, position );
+		if ( handle != null && sound == Spark ) handle.Stop( 0.4f );
+	}
+
 	public const string Snap = "spacebuild/sounds/snap.sound";
+	public const string Spark = "spacebuild/sounds/spark.sound";
+	public const string Fire = "spacebuild/sounds/fire.sound";
 }

@@ -1,13 +1,17 @@
 {
  "UI": false,
- "Volume": "0.6",
+ "Volume": "0.8",
  "Pitch": "1",
  "Decibels": 70,
  "SelectionMode": "Random",
  "Sounds": [
   {
-   "Id": "8df53f6f-ba54-517a-9ed1-b8dd077248dc",
-   "Path": "spacebuild/sounds/click.vsnd"
+   "Id": "fd327f50-fc33-5331-8753-3ebb35b67469",
+   "Path": "sounds/kenney/ui/switch1.vsnd"
+  },
+  {
+   "Id": "48c3b8ab-7d14-5638-9a2b-cd1bb5f60800",
+   "Path": "sounds/kenney/ui/switch2.vsnd"
   }
  ],
  "OcclusionEnabled": true,

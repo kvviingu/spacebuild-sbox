@@ -37,9 +37,15 @@ public sealed class SbLink : Component
 	[Property, Sync] public float Width { get; set; } = 2f;
 
 	LineRenderer _line;
+	bool _drawnDead;
 	SbPart _first;
 	SbPart _second;
 	bool _attached;
+
+	/// <summary>
+	/// Still plugged in, but a damaged node can't pass anything through it.
+	/// </summary>
+	[Sync( SyncFlags.FromHost )] public bool Dead { get; set; }
 
 	/// <summary>
 	/// The part this end is stuck to.
@@ -152,7 +158,31 @@ public sealed class SbLink : Component
 			_first.PlaySound( SbSounds.Snap );
 			_second.PlaySound( SbSounds.Snap );
 			Cut();
+			return;
 		}
+
+		var dead = IsDead();
+		if ( dead == Dead ) return;
+		Dead = dead;
+		if ( dead ) Disconnect();
+		else Connect();
+	}
+
+	/// <summary>
+	/// Only the cables a node shares its pool through can go dead. Pumps and valves break in their own way.
+	/// </summary>
+	bool IsDead()
+	{
+		if ( Kind != SbLinkKind.Device && Kind != SbLinkKind.Nodes ) return false;
+		var first = _first as SbNode;
+		var second = _second as SbNode;
+		if ( first != null && first.Dropped ) return true;
+		if ( second != null && second.Dropped ) return true;
+
+		var range = 0f;
+		if ( first != null ) range = MathF.Max( range, first.CurrentRange );
+		if ( second != null ) range = MathF.Max( range, second.CurrentRange );
+		return (_first.WorldPosition - _second.WorldPosition).Length > range;
 	}
 
 	/// <summary>
@@ -174,7 +204,14 @@ public sealed class SbLink : Component
 		_first = first;
 		_second = second;
 		_attached = true;
+		Dead = false;
+		Connect();
+	}
 
+	void Connect()
+	{
+		var first = _first;
+		var second = _second;
 		if ( Kind == SbLinkKind.Device )
 		{
 			var node = first as SbNode ?? second as SbNode;
@@ -198,7 +235,11 @@ public sealed class SbLink : Component
 	{
 		if ( !_attached ) return;
 		_attached = false;
+		if ( !Dead ) Disconnect();
+	}
 
+	void Disconnect()
+	{
 		// Plain references: the parts may already be destroyed, their networks still need settling
 		if ( Kind == SbLinkKind.Device )
 		{
@@ -243,5 +284,8 @@ public sealed class SbLink : Component
 		}
 
 		_line.Enabled = true;
+		if ( _drawnDead == Dead ) return;
+		_drawnDead = Dead;
+		_line.Color = Dead ? new Color( 0.15f, 0.15f, 0.15f ) : Tint;
 	}
 }

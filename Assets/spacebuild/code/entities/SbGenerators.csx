@@ -32,7 +32,7 @@ public sealed class SbGasCompressor : SbMachine
 			else if ( !Environment.IsPlanet ) place = 0.5f;
 		}
 
-		var energy = MathF.Ceiling( (10f + Extra * 10f) * Rate * Multiplier );
+		var energy = Need( MathF.Ceiling( (10f + Extra * 10f) * Rate * Multiplier ) );
 		if ( Amount( SbRes.Energy ) < energy )
 		{
 			TurnOff();
@@ -47,7 +47,7 @@ public sealed class SbGasCompressor : SbMachine
 		if ( !IsValid ) return;
 
 		// The Lua version applies the size twice, so big compressors are much better than small ones
-		gas = gas * Multiplier * Rate;
+		gas = Yield( gas * Multiplier * Rate );
 		if ( gas <= 0f )
 		{
 			Production.Emit( this, 0f );
@@ -73,7 +73,7 @@ public sealed class SbWaterSplitter : SbMachine
 
 	protected override void Run()
 	{
-		var energy = MathF.Round( (150f + Extra * 150f) * Multiplier ) * Rate;
+		var energy = Need( MathF.Round( (150f + Extra * 150f) * Multiplier ) * Rate );
 		var water = MathF.Round( (500f + Extra * 500f) * Multiplier ) * Rate;
 		if ( Amount( SbRes.Energy ) < energy || Amount( SbRes.Water ) < water )
 		{
@@ -85,10 +85,11 @@ public sealed class SbWaterSplitter : SbMachine
 		if ( !IsValid ) return;
 		Consume( SbRes.Energy, energy );
 		Consume( SbRes.Water, water );
-		SupplyOrVent( SbRes.Oxygen, MathF.Round( water / 2f ) );
-		SupplyOrVent( SbRes.Hydrogen, water * 2f );
+		var oxygen = Yield( MathF.Round( water / 2f ) );
+		SupplyOrVent( SbRes.Oxygen, oxygen );
+		SupplyOrVent( SbRes.Hydrogen, Yield( water * 2f ) );
 		EnergyUsage.Emit( this, energy );
-		Production.Emit( this, MathF.Round( water / 2f ) );
+		Production.Emit( this, oxygen );
 	}
 }
 
@@ -105,7 +106,7 @@ public sealed class SbFuelCell : SbMachine
 
 	protected override void Run()
 	{
-		var energy = MathF.Round( (125f + Extra * 125f) * Multiplier * Rate );
+		var energy = Yield( MathF.Round( (125f + Extra * 125f) * Multiplier * Rate ) );
 		var water = MathF.Round( (200f + Extra * 200f) * Multiplier ) * Rate;
 		var hydrogen = water * 2f;
 		var oxygen = MathF.Round( water / 2f );
@@ -120,7 +121,7 @@ public sealed class SbFuelCell : SbMachine
 		Consume( SbRes.Hydrogen, hydrogen );
 		Consume( SbRes.Oxygen, oxygen );
 		Supply( SbRes.Energy, energy );
-		Supply( SbRes.Water, water );
+		Supply( SbRes.Water, Yield( water ) );
 		Production.Emit( this, energy );
 	}
 }
@@ -142,7 +143,7 @@ public sealed class SbWaterHeater : SbMachine
 
 	protected override void Run()
 	{
-		var energy = MathF.Ceiling( (100f + Extra * 100f) * Multiplier ) * Rate;
+		var energy = Need( MathF.Ceiling( (100f + Extra * 100f) * Multiplier ) * Rate );
 		var water = MathF.Ceiling( (10f + Extra * 10f) * Multiplier ) * Rate;
 		Wear();
 		if ( !IsValid ) return;
@@ -164,7 +165,7 @@ public sealed class SbWaterHeater : SbMachine
 
 		Consume( SbRes.Energy, energy );
 		Consume( SbRes.Water, water );
-		var steam = MathF.Ceiling( (10f + Extra * 10f) * Multiplier * Rate );
+		var steam = Yield( MathF.Ceiling( (10f + Extra * 10f) * Multiplier * Rate ) );
 		SupplyOrVent( SbRes.Steam, steam );
 		Production.Emit( this, steam );
 	}
@@ -203,7 +204,7 @@ public sealed class SbSteamTurbine : SbMachine
 			return;
 		}
 
-		var energy = MathF.Ceiling( (90f + Extra * 90f) * Rate * Multiplier );
+		var energy = Yield( MathF.Ceiling( (90f + Extra * 90f) * Rate * Multiplier ) );
 		Consume( SbRes.Steam, steam );
 		Supply( SbRes.Energy, energy );
 		Supply( SbRes.Water, MathF.Ceiling( (10f + Extra * 10f) * Rate * Multiplier ) );
@@ -224,7 +225,7 @@ public sealed class SbWaterPump : SbMachine
 
 	protected override void Run()
 	{
-		var energy = MathF.Ceiling( (10f + Extra * 30f) * Multiplier ) * Rate;
+		var energy = Need( MathF.Ceiling( (10f + Extra * 30f) * Multiplier ) * Rate );
 		var depth = WaterLevel;
 		var temperature = Environment != null ? World.TemperatureAt( GameObject, Environment ) : 66f;
 		if ( depth <= 0 || temperature >= 308f || Amount( SbRes.Energy ) < energy )
@@ -237,7 +238,7 @@ public sealed class SbWaterPump : SbMachine
 		if ( Overdriven ) water *= 3f;
 		Wear();
 		if ( !IsValid ) return;
-		water = MathF.Ceiling( water * Multiplier );
+		water = Yield( MathF.Ceiling( water * Multiplier ) );
 		Consume( SbRes.Energy, energy );
 		Supply( SbRes.Water, water );
 		EnergyUsage.Emit( this, energy );
@@ -258,7 +259,7 @@ public sealed class SbHeavyWaterElectrolyzer : SbMachine
 
 	protected override void Run()
 	{
-		var energy = MathF.Ceiling( (200f + Extra * 600f) * Multiplier ) * Rate;
+		var energy = Need( MathF.Ceiling( (200f + Extra * 600f) * Multiplier ) * Rate );
 		var water = MathF.Ceiling( (400f + Extra * 1200f) * Multiplier ) * Rate;
 		if ( Amount( SbRes.Energy ) < energy || Amount( SbRes.Water ) < water )
 		{
@@ -268,7 +269,7 @@ public sealed class SbHeavyWaterElectrolyzer : SbMachine
 
 		Wear();
 		if ( !IsValid ) return;
-		var heavy = MathF.Ceiling( 4f * Multiplier ) * Rate * (1f + Extra * 2f);
+		var heavy = Yield( MathF.Ceiling( 4f * Multiplier ) * Rate * (1f + Extra * 2f) );
 		Consume( SbRes.Energy, energy );
 		Consume( SbRes.Water, water );
 		Supply( SbRes.HeavyWater, heavy );
@@ -290,7 +291,7 @@ public sealed class SbNitrogenLiquifier : SbMachine
 
 	protected override void Run()
 	{
-		var energy = MathF.Ceiling( (450f + Extra * 450f) * Multiplier ) * Rate;
+		var energy = Need( MathF.Ceiling( (450f + Extra * 450f) * Multiplier ) * Rate );
 		var nitrogen = MathF.Ceiling( (60f + Extra * 60f) * Multiplier ) * Rate;
 		if ( Amount( SbRes.Energy ) < energy || Amount( SbRes.Nitrogen ) < nitrogen )
 		{
@@ -300,7 +301,7 @@ public sealed class SbNitrogenLiquifier : SbMachine
 
 		Wear();
 		if ( !IsValid ) return;
-		var liquid = MathF.Ceiling( (45f + Extra * 45f) * Multiplier ) * Rate;
+		var liquid = Yield( MathF.Ceiling( (45f + Extra * 45f) * Multiplier ) * Rate );
 		Consume( SbRes.Energy, energy );
 		Consume( SbRes.Nitrogen, nitrogen );
 		Supply( SbRes.LiquidNitrogen, liquid );
@@ -323,7 +324,7 @@ public sealed class SbNitrogenRecycler : SbMachine
 
 	protected override void Run()
 	{
-		var energy = MathF.Ceiling( (100f + Extra * 100f) * Multiplier ) * Rate;
+		var energy = Need( MathF.Ceiling( (100f + Extra * 100f) * Multiplier ) * Rate );
 		var liquid = MathF.Ceiling( (80f + Extra * 80f) * Multiplier ) * Rate;
 		if ( Amount( SbRes.Energy ) < energy || Amount( SbRes.LiquidNitrogen ) < liquid )
 		{
@@ -333,7 +334,7 @@ public sealed class SbNitrogenRecycler : SbMachine
 
 		Wear();
 		if ( !IsValid ) return;
-		var output = MathF.Ceiling( (35f + Extra * 35f) * Multiplier ) * Rate;
+		var output = Yield( MathF.Ceiling( (35f + Extra * 35f) * Multiplier ) * Rate );
 		Consume( SbRes.Energy, energy );
 		Consume( SbRes.LiquidNitrogen, liquid );
 		Supply( SbRes.Nitrogen, output );
@@ -357,7 +358,7 @@ public sealed class SbLiquidNitrogenRecycler : SbMachine
 
 	protected override void Run()
 	{
-		var energy = MathF.Ceiling( (100f + Extra * 100f) * Multiplier ) * Rate;
+		var energy = Need( MathF.Ceiling( (100f + Extra * 100f) * Multiplier ) * Rate );
 		var hot = MathF.Ceiling( (80f + Extra * 80f) * Multiplier ) * Rate;
 		if ( Amount( SbRes.Energy ) < energy || Amount( SbRes.HotLiquidNitrogen ) < hot )
 		{
@@ -370,9 +371,10 @@ public sealed class SbLiquidNitrogenRecycler : SbMachine
 		Consume( SbRes.Energy, energy );
 		Consume( SbRes.HotLiquidNitrogen, hot );
 		Consume( SbRes.LiquidNitrogen, MathF.Ceiling( (10f + Extra * 10f) * Multiplier ) );
-		Supply( SbRes.LiquidNitrogen, hot );
+		var cooled = Yield( hot );
+		Supply( SbRes.LiquidNitrogen, cooled );
 		EnergyUsage.Emit( this, energy );
-		Production.Emit( this, hot );
+		Production.Emit( this, cooled );
 	}
 }
 
