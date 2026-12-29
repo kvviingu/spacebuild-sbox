@@ -50,6 +50,11 @@ public sealed class SbPlanet : Component
 	[Property, Group( "Look" )] public bool ShowAir { get; set; }
 
 	/// <summary>
+	/// How much the sky hides other planets and the stars while you're on this one.
+	/// </summary>
+	[Property, Group( "Look" ), Range( 0, 1 )] public float SkyCover { get; set; } = 0.93f;
+
+	/// <summary>
 	/// How cloudy it is.
 	/// </summary>
 	[Property, Group( "Look" ), Range( 0, 1 )] public float Clouds { get; set; } = 0.5f;
@@ -164,6 +169,7 @@ public sealed class SbPlanet : Component
 		_air.Attributes.Set( "HazeColor", new Vector3( AirColor.r, AirColor.g, AirColor.b ) );
 		_air.Attributes.Set( "HazeDensity", Atmosphere );
 		_air.Attributes.Set( "CloudAmount", Clouds );
+		_air.Attributes.Set( "SkyCover", SkyCover );
 
 		if ( !_sun.IsValid() ) _sun = Scene.GetAllComponents<DirectionalLight>().FirstOrDefault();
 		if ( !_sun.IsValid() ) return;

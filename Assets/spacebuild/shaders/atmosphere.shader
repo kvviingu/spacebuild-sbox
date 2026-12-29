@@ -15,6 +15,8 @@ import sbox.pass.v1;
 // For a planet that's a ball: how far out its surface is, in radii. 0 for ones with flat ground.
 [Attribute( "GlobeSurface" )] float GlobeSurface = 0.0;
 [Attribute( "GlobeWater" )] float GlobeWater = 0.0; // 1 if it's a ball of water
+// How much the sky hides what's beyond it, for someone on the planet
+[Attribute( "SkyCover" )] float SkyCover = 0.0;
 [Attribute( "ToSun" )] float3 ToSun = float3( 0, 0, 1 );
 [Attribute( "SunColor" )] float3 SunColor = float3( 1, 1, 1 );
 
@@ -140,6 +142,7 @@ float4 MainPs( PixelInput i ) : SV_Target0
 		if ( water.y > water.x && water.x > 0.0 ) hit.y = min( hit.y, water.x );
 	}
 
+	float beyond = 1e6; // how far past the air the scene is
 	bool solid = false;
 	bool blind = false;
 	float2 pixel = i.vPositionSs.xy - g_vViewportOffset;
@@ -151,6 +154,7 @@ float4 MainPs( PixelInput i ) : SV_Target0
 		float4 scene = mul( g_matProjectionToWorld, float4( uv.x * 2.0 - 1.0, 1.0 - uv.y * 2.0, normalized, 1.0 ) );
 		float distance = length( scene.xyz / max( scene.w, 1e-10 ) ) / PlanetRadius;
 		solid = distance < hit.y;
+		beyond = distance - hit.y;
 		hit.y = min( hit.y, distance );
 	}
 	else if ( GlobeSurface <= 0.0 && NoDepth() )
@@ -240,6 +244,23 @@ float4 MainPs( PixelInput i ) : SV_Target0
 	{
 		light += cloudLight * clear;
 		clear *= cloudClear;
+	}
+
+	// The sky itself, behind all of that. It fades in from the edge of the air, and hills that stick out of the air keep
+	// clear of it. Cameras without depth can't tell hills from sky, so they don't get it.
+	if ( SkyCover > 0.0 && !solid && !blind )
+	{
+		float r = length( origin );
+		float inside = GlobeSurface > 0.0 ? smoothstep( 1.0, 0.7, ( r - GlobeSurface ) / ( 1.0 - GlobeSurface ) ) : smoothstep( 1.0, 0.9, r );
+		float cover = SkyCover * inside * smoothstep( 0.05, 0.3, beyond );
+		if ( cover > 0.0 )
+		{
+			float3 p = ( origin + ray * hit.y ) * float3( 2.2, 2.2, 6.0 ) + float3( g_flTime * 0.004, 0, 0 );
+			float streaks = Noise( p ) * 0.6 + Noise( p * 2.7 + 5.3 ) * 0.4;
+			cover *= 0.94 + 0.06 * streaks;
+			light += scatter * ( 0.4 + 0.3 * streaks ) * clear * cover;
+			clear *= 1.0 - cover;
+		}
 	}
 
 	float opacity = 1.0 - clear;

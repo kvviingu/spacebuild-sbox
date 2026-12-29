@@ -98,6 +98,7 @@ New in this port. Planets have haze and clouds you can fly through, drawn by `sh
 `SbPlanet` has these settings for it:
 
 - `ShowAir` turns it on, `Clouds` is how cloudy it is.
+- `SkyCover` is how much the sky hides other planets and the stars while you're on the planet. It fades out as you fly into space.
 - `GroundHeight` is how high the ground is above the planet's centre.
 - `GlobeRadius` is for planets that are balls, so the air wraps around them. `IsWaterGlobe` is for balls of water, like Encartica.
 
