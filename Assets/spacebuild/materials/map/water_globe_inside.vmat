@@ -1,0 +1,11 @@
+Layer0
+{
+	shader "shaders/complex.shader"
+	F_TRANSLUCENT 1
+	TextureTranslucency "[0.78 0.78 0.78 0]"
+	TextureColor "spacebuild/materials/map/water_color.png"
+	TextureNormal "spacebuild/materials/map/water_normal.png"
+	TextureRoughness "spacebuild/materials/map/water_rough.png"
+	g_flMetalness "0.0"
+	g_vTexCoordScale "[0.25 0.25]"
+}

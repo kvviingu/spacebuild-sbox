@@ -13,7 +13,8 @@
 						_class = "DefaultMaterialGroup"
 						remaps =
 						[
-							{ from = "water.vmat" to = "spacebuild/materials/map/water.vmat" },
+							{ from = "water.vmat" to = "spacebuild/materials/map/water_globe.vmat" },
+							{ from = "water_inside.vmat" to = "spacebuild/materials/map/water_globe_inside.vmat" },
 						]
 						use_global_default = false
 						global_default_material = "materials/default.vmat"

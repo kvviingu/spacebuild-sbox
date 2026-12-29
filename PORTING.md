@@ -91,6 +91,18 @@ A cable that a damaged node can't hold goes dark and comes back after the repair
 
 `SbRules` in each map has `DamageStages` (off is how Spacebuild 3 did it) and `DamageSeverity` (0 to 2).
 
+## Planets
+
+New in this port. Planets have haze and clouds you can fly through, drawn by `shaders/atmosphere.shader`. The colour comes from the planet's gases: blue for nitrogen and oxygen, orange for carbon dioxide, violet for hydrogen. A thicker `Atmosphere` gives thicker haze.
+
+`SbPlanet` has these settings for it:
+
+- `ShowAir` turns it on, `Clouds` is how cloudy it is.
+- `GroundHeight` is how high the ground is above the planet's centre.
+- `GlobeRadius` is for planets that are balls, so the air wraps around them. `IsWaterGlobe` is for balls of water, like Encartica.
+
+Ponds use s&box's `WaterBody`, and planets with ground have a reflection probe. Extra cameras sometimes get no depth from the engine, and hills look too hazy in those.
+
 ## Sounds
 
 The machine, reactor and regulator loops, the leak and the pump beeps are the original addon's files. Click, warning, snap, spark and fire use sounds that come with s&box.

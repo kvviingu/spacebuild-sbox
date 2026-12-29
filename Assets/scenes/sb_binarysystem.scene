@@ -24,9 +24,10 @@
           "Flags": 0,
           "FogMode": "Enabled",
           "FogStrength": 1,
-          "LightColor": "1.25,1.18,1.07,1",
+          "LightColor": "1.8,1.68,1.5,1",
           "Shadows": true,
-          "SkyColor": "0.12,0.13,0.17,1"
+          "SkyColor": "0.12,0.13,0.17,1",
+          "ContactShadows": true
         }
       ],
       "Children": []
@@ -1451,7 +1452,10 @@
           "CarbonDioxide": 1.0,
           "Nitrogen": 77.0,
           "Hydrogen": 1.0,
-          "IsCube": false
+          "IsCube": false,
+          "ShowAir": true,
+          "Clouds": 0.5,
+          "GroundHeight": 60
         }
       ],
       "Children": []
@@ -1687,7 +1691,10 @@
           "CarbonDioxide": 80.0,
           "Nitrogen": 11.0,
           "Hydrogen": 8.0,
-          "IsCube": false
+          "IsCube": false,
+          "ShowAir": true,
+          "Clouds": 0.3,
+          "GroundHeight": 0
         }
       ],
       "Children": []
@@ -1725,7 +1732,10 @@
           "CarbonDioxide": 20.0,
           "Nitrogen": 42.0,
           "Hydrogen": 3.0,
-          "IsCube": false
+          "IsCube": false,
+          "ShowAir": true,
+          "Clouds": 0.6,
+          "GroundHeight": 57
         }
       ],
       "Children": []
@@ -1763,7 +1773,12 @@
           "CarbonDioxide": 5.0,
           "Nitrogen": 1.0,
           "Hydrogen": 64.0,
-          "IsCube": false
+          "IsCube": false,
+          "ShowAir": true,
+          "Clouds": 0,
+          "GroundHeight": 0,
+          "GlobeRadius": 3006,
+          "IsWaterGlobe": true
         }
       ],
       "Children": []
@@ -1801,7 +1816,10 @@
           "CarbonDioxide": 20.0,
           "Nitrogen": 63.0,
           "Hydrogen": 11.0,
-          "IsCube": false
+          "IsCube": false,
+          "ShowAir": true,
+          "Clouds": 0.8,
+          "GroundHeight": 0
         }
       ],
       "Children": []
@@ -2977,6 +2995,383 @@
           "Children": []
         }
       ]
+    },
+    {
+      "__guid": "2d08f061-5735-48d8-acd3-ca51f9179ec8",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Europa water",
+      "Position": "7400.5,-1246.5,0",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.WaterBody",
+          "__guid": "892ea667-3731-4c7e-beaf-bd05ad753364",
+          "__enabled": true,
+          "Flags": 0,
+          "Depth": 321,
+          "DetailTimeOffset": 0,
+          "DetailTimeSpeed": 1,
+          "Effects": true,
+          "Material": {
+            "Id": "3032d56b-4691-4fae-968f-d9711070df19",
+            "Path": "materials/water/blue.water.vmat"
+          },
+          "Ocean": false,
+          "OverrideUnderwaterFogColor": true,
+          "ReflectionEnvironment": "Sky",
+          "ReflectionEnvmap": null,
+          "Reflections": "ScreenSpace",
+          "Size": "2211,2211",
+          "Underwater": true,
+          "UnderwaterBlur": 0.5,
+          "UnderwaterColorGrade": 0.5,
+          "UnderwaterDistortion": 1,
+          "UnderwaterDistortionSpeed": 1,
+          "UnderwaterDistortionTimeOffset": 0,
+          "UnderwaterFogAttenuationDistance": 900,
+          "UnderwaterFogColor": "0.06,0.24,0.32,1",
+          "UnderwaterFogMaximumOpacity": 0.9,
+          "UnderwaterFogNearDistance": 0,
+          "UnderwaterParticleColor": "0.55,0.62,0.58,1",
+          "UnderwaterParticleDensity": 0.3,
+          "UnderwaterParticleDriftSpeed": 1.5,
+          "UnderwaterParticleSizeRange": "0.324999988,0.975000024",
+          "UnderwaterParticleTimeOffset": 0,
+          "UnderwaterVignette": 0.5,
+          "WaveDirection": 0,
+          "WaveHeight": 3,
+          "WaveLength": 320,
+          "Waves": true,
+          "WaveSpeed": 1,
+          "WaveSteepness": 0.5,
+          "WaveTimeOffset": 0,
+          "WaveWidth": 400
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "e45060a3-d3cc-4d8a-abb7-1745432f2387",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Europa reflections",
+      "Position": "9300,-900,700",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.EnvmapProbe",
+          "__guid": "7d5cd16f-54df-44c4-a468-2452da233143",
+          "__enabled": true,
+          "Flags": 0,
+          "__version": 2,
+          "BakedTexture": null,
+          "Bounds": {
+            "Mins": "-4538,-4172,-2600",
+            "Maxs": "5190,5556,2400"
+          },
+          "ContactHardening": true,
+          "DelayBetweenUpdates": 30,
+          "Feathering": 8,
+          "FrameInterval": 5,
+          "MaxDistance": 30000,
+          "Mode": "Realtime",
+          "MultiBounce": false,
+          "Priority": 0,
+          "Projection": "Box",
+          "RenderExcludeTags": "",
+          "Resolution": "Small",
+          "Texture": null,
+          "TintColor": "1,1,1,1",
+          "UpdateStrategy": "TimeInterval",
+          "ZFar": 30000,
+          "ZNear": 16
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "1512ad29-c1df-4b2e-bb5f-9b3fe1152abe",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Estonia reflections",
+      "Position": "-10682.5,8961.04,-7400.4",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.EnvmapProbe",
+          "__guid": "c548383f-2e0e-47fd-9ce7-0c212ae8669b",
+          "__enabled": true,
+          "Flags": 0,
+          "__version": 2,
+          "BakedTexture": null,
+          "Bounds": {
+            "Mins": "-4523.52,-4183.04,-3404.8",
+            "Maxs": "5204.48,5544.96,1702.4"
+          },
+          "ContactHardening": true,
+          "DelayBetweenUpdates": 33,
+          "Feathering": 8,
+          "FrameInterval": 5,
+          "MaxDistance": 30000,
+          "Mode": "Realtime",
+          "MultiBounce": false,
+          "Priority": 0,
+          "Projection": "Box",
+          "RenderExcludeTags": "",
+          "Resolution": "Small",
+          "Texture": null,
+          "TintColor": "1,1,1,1",
+          "UpdateStrategy": "TimeInterval",
+          "ZFar": 30000,
+          "ZNear": 16
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "96f44643-e7bf-40a2-9972-1e0f6bd72360",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Almaria reflections",
+      "Position": "-8277.56,-10503.1,-4480.42",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.EnvmapProbe",
+          "__guid": "2d5adb93-6f51-4422-96a9-755b1caeb527",
+          "__enabled": true,
+          "Flags": 0,
+          "__version": 2,
+          "BakedTexture": null,
+          "Bounds": {
+            "Mins": "-4006.44,-3704.88,-3015.6",
+            "Maxs": "4609.56,4911.12,1507.8"
+          },
+          "ContactHardening": true,
+          "DelayBetweenUpdates": 36,
+          "Feathering": 8,
+          "FrameInterval": 5,
+          "MaxDistance": 30000,
+          "Mode": "Realtime",
+          "MultiBounce": false,
+          "Priority": 0,
+          "Projection": "Box",
+          "RenderExcludeTags": "",
+          "Resolution": "Small",
+          "Texture": null,
+          "TintColor": "1,1,1,1",
+          "UpdateStrategy": "TimeInterval",
+          "ZFar": 30000,
+          "ZNear": 16
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "f7c76b53-e17e-46d3-96d4-7354cb5a235f",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Kentsros reflections",
+      "Position": "250.9,-1638.2,-11130.5",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.EnvmapProbe",
+          "__guid": "0a3b4863-73de-4ce3-aba7-d1b27681c226",
+          "__enabled": true,
+          "Flags": 0,
+          "__version": 2,
+          "BakedTexture": null,
+          "Bounds": {
+            "Mins": "-3282.9,-3035.8,-2471",
+            "Maxs": "3777.1,4024.2,1235.5"
+          },
+          "ContactHardening": true,
+          "DelayBetweenUpdates": 39,
+          "Feathering": 8,
+          "FrameInterval": 5,
+          "MaxDistance": 30000,
+          "Mode": "Realtime",
+          "MultiBounce": false,
+          "Priority": 0,
+          "Projection": "Box",
+          "RenderExcludeTags": "",
+          "Resolution": "Small",
+          "Texture": null,
+          "TintColor": "1,1,1,1",
+          "UpdateStrategy": "TimeInterval",
+          "ZFar": 30000,
+          "ZNear": 16
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "60262210-948d-4fea-a61b-bacd2612408f",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Almaria water",
+      "Position": "-7921,-9859,-5148",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.WaterBody",
+          "__guid": "37b5cda9-f018-436b-b365-fe3e55454ed2",
+          "__enabled": true,
+          "Flags": 0,
+          "Depth": 268,
+          "DetailTimeOffset": 0,
+          "DetailTimeSpeed": 1,
+          "Effects": true,
+          "Material": {
+            "Id": "3032d56b-4691-4fae-968f-d9711070df19",
+            "Path": "materials/water/blue.water.vmat"
+          },
+          "Ocean": false,
+          "OverrideUnderwaterFogColor": true,
+          "ReflectionEnvironment": "Sky",
+          "ReflectionEnvmap": null,
+          "Reflections": "ScreenSpace",
+          "Size": "3074,2646",
+          "Underwater": true,
+          "UnderwaterBlur": 0.5,
+          "UnderwaterColorGrade": 0.5,
+          "UnderwaterDistortion": 1,
+          "UnderwaterDistortionSpeed": 1,
+          "UnderwaterDistortionTimeOffset": 0,
+          "UnderwaterFogAttenuationDistance": 900,
+          "UnderwaterFogColor": "0.06,0.24,0.32,1",
+          "UnderwaterFogMaximumOpacity": 0.9,
+          "UnderwaterFogNearDistance": 0,
+          "UnderwaterParticleColor": "0.55,0.62,0.58,1",
+          "UnderwaterParticleDensity": 0.3,
+          "UnderwaterParticleDriftSpeed": 1.5,
+          "UnderwaterParticleSizeRange": "0.324999988,0.975000024",
+          "UnderwaterParticleTimeOffset": 0,
+          "UnderwaterVignette": 0.5,
+          "WaveDirection": 0,
+          "WaveHeight": 3,
+          "WaveLength": 320,
+          "Waves": true,
+          "WaveSpeed": 1,
+          "WaveSteepness": 0.5,
+          "WaveTimeOffset": 0,
+          "WaveWidth": 400
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "01705ebb-cf24-4678-b0a5-0c7e503542d7",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Kentsros water",
+      "Position": "-474.5,-1515.5,-12812",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.WaterBody",
+          "__guid": "d7a59fc2-f558-41e8-8cee-8641460b6315",
+          "__enabled": true,
+          "Flags": 0,
+          "Depth": 781,
+          "DetailTimeOffset": 0,
+          "DetailTimeSpeed": 1,
+          "Effects": true,
+          "Material": {
+            "Id": "3032d56b-4691-4fae-968f-d9711070df19",
+            "Path": "materials/water/blue.water.vmat"
+          },
+          "Ocean": false,
+          "OverrideUnderwaterFogColor": true,
+          "ReflectionEnvironment": "Sky",
+          "ReflectionEnvmap": null,
+          "Reflections": "ScreenSpace",
+          "Size": "2653,667",
+          "Underwater": true,
+          "UnderwaterBlur": 0.5,
+          "UnderwaterColorGrade": 0.5,
+          "UnderwaterDistortion": 1,
+          "UnderwaterDistortionSpeed": 1,
+          "UnderwaterDistortionTimeOffset": 0,
+          "UnderwaterFogAttenuationDistance": 900,
+          "UnderwaterFogColor": "0.06,0.24,0.32,1",
+          "UnderwaterFogMaximumOpacity": 0.9,
+          "UnderwaterFogNearDistance": 0,
+          "UnderwaterParticleColor": "0.55,0.62,0.58,1",
+          "UnderwaterParticleDensity": 0.3,
+          "UnderwaterParticleDriftSpeed": 1.5,
+          "UnderwaterParticleSizeRange": "0.324999988,0.975000024",
+          "UnderwaterParticleTimeOffset": 0,
+          "UnderwaterVignette": 0.5,
+          "WaveDirection": 0,
+          "WaveHeight": 3,
+          "WaveLength": 320,
+          "Waves": true,
+          "WaveSpeed": 1,
+          "WaveSteepness": 0.5,
+          "WaveTimeOffset": 0,
+          "WaveWidth": 400
+        }
+      ],
+      "Children": []
     }
   ],
   "SceneProperties": {

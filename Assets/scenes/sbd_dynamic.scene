@@ -24,9 +24,10 @@
           "Flags": 0,
           "FogMode": "Enabled",
           "FogStrength": 1,
-          "LightColor": "1.25,1.18,1.07,1",
+          "LightColor": "1.8,1.68,1.5,1",
           "Shadows": true,
-          "SkyColor": "0.12,0.13,0.17,1"
+          "SkyColor": "0.12,0.13,0.17,1",
+          "ContactShadows": true
         }
       ],
       "Children": []
@@ -305,35 +306,6 @@
           "Children": []
         },
         {
-          "__guid": "30955d40-afc0-45d7-be7a-20887c33af0b",
-          "__version": 2,
-          "Flags": 0,
-          "Name": "water",
-          "Position": "0,0,0",
-          "Rotation": "0,0,0,1",
-          "Scale": "1,1,1",
-          "Tags": "",
-          "Enabled": true,
-          "NetworkMode": 2,
-          "NetworkFlags": 0,
-          "NetworkOrphaned": 0,
-          "NetworkTransmit": true,
-          "OwnerTransfer": 1,
-          "Components": [
-            {
-              "__type": "Sandbox.ModelRenderer",
-              "__guid": "39d16c6f-8e7c-4a16-8bd2-cdcb16a76f96",
-              "__enabled": true,
-              "Flags": 0,
-              "Model": "spacebuild/maps/sbd_dynamic/water.vmdl",
-              "RenderType": "Off",
-              "Tint": "1,1,1,1",
-              "BodyGroups": 18446744073709551615
-            }
-          ],
-          "Children": []
-        },
-        {
           "__guid": "551959ba-d078-45fa-a491-47a05ddfd5d2",
           "__version": 2,
           "Flags": 0,
@@ -606,7 +578,10 @@
           "CarbonDioxide": 1.0,
           "Nitrogen": 77.0,
           "Hydrogen": 1.0,
-          "IsCube": false
+          "IsCube": false,
+          "ShowAir": true,
+          "Clouds": 0.5,
+          "GroundHeight": 60
         }
       ],
       "Children": []
@@ -1086,6 +1061,116 @@
           "Children": []
         }
       ]
+    },
+    {
+      "__guid": "dcb6f256-15cd-4e8a-a5bd-97b2e538c7c8",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Europa reflections",
+      "Position": "9300,-900,700",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.EnvmapProbe",
+          "__guid": "b829eb33-70d3-4278-9d6d-26e82571e74b",
+          "__enabled": true,
+          "Flags": 0,
+          "__version": 2,
+          "BakedTexture": null,
+          "Bounds": {
+            "Mins": "-4538,-4172,-3358.82",
+            "Maxs": "5190,5556,1748.38"
+          },
+          "ContactHardening": true,
+          "DelayBetweenUpdates": 33,
+          "Feathering": 8,
+          "FrameInterval": 5,
+          "MaxDistance": 30000,
+          "Mode": "Realtime",
+          "MultiBounce": false,
+          "Priority": 0,
+          "Projection": "Box",
+          "RenderExcludeTags": "",
+          "Resolution": "Small",
+          "Texture": null,
+          "TintColor": "1,1,1,1",
+          "UpdateStrategy": "TimeInterval",
+          "ZFar": 30000,
+          "ZNear": 16
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "7fcaaa2a-5e6f-4fe4-907a-347b80aeccf5",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Europa water",
+      "Position": "7400.5,-1246.5,0",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.WaterBody",
+          "__guid": "b3f91b80-ce07-4c2d-a66f-9c4a37708957",
+          "__enabled": true,
+          "Flags": 0,
+          "Depth": 321,
+          "DetailTimeOffset": 0,
+          "DetailTimeSpeed": 1,
+          "Effects": true,
+          "Material": {
+            "Id": "3032d56b-4691-4fae-968f-d9711070df19",
+            "Path": "materials/water/blue.water.vmat"
+          },
+          "Ocean": false,
+          "OverrideUnderwaterFogColor": true,
+          "ReflectionEnvironment": "Sky",
+          "ReflectionEnvmap": null,
+          "Reflections": "ScreenSpace",
+          "Size": "2211,2211",
+          "Underwater": true,
+          "UnderwaterBlur": 0.5,
+          "UnderwaterColorGrade": 0.5,
+          "UnderwaterDistortion": 1,
+          "UnderwaterDistortionSpeed": 1,
+          "UnderwaterDistortionTimeOffset": 0,
+          "UnderwaterFogAttenuationDistance": 900,
+          "UnderwaterFogColor": "0.06,0.24,0.32,1",
+          "UnderwaterFogMaximumOpacity": 0.9,
+          "UnderwaterFogNearDistance": 0,
+          "UnderwaterParticleColor": "0.55,0.62,0.58,1",
+          "UnderwaterParticleDensity": 0.3,
+          "UnderwaterParticleDriftSpeed": 1.5,
+          "UnderwaterParticleSizeRange": "0.324999988,0.975000024",
+          "UnderwaterParticleTimeOffset": 0,
+          "UnderwaterVignette": 0.5,
+          "WaveDirection": 0,
+          "WaveHeight": 3,
+          "WaveLength": 320,
+          "Waves": true,
+          "WaveSpeed": 1,
+          "WaveSteepness": 0.5,
+          "WaveTimeOffset": 0,
+          "WaveWidth": 400
+        }
+      ],
+      "Children": []
     }
   ],
   "SceneProperties": {

@@ -44,6 +44,31 @@ public sealed class SbPlanet : Component
 	/// </summary>
 	[Property] public bool IsCube { get; set; }
 
+	/// <summary>
+	/// Draw the air: haze in the colour of its gases, and clouds.
+	/// </summary>
+	[Property, Group( "Look" )] public bool ShowAir { get; set; }
+
+	/// <summary>
+	/// How cloudy it is.
+	/// </summary>
+	[Property, Group( "Look" ), Range( 0, 1 )] public float Clouds { get; set; } = 0.5f;
+
+	/// <summary>
+	/// How high the ground is above the middle of the planet.
+	/// </summary>
+	[Property, Group( "Look" )] public float GroundHeight { get; set; }
+
+	/// <summary>
+	/// If it's a ball, how big. The air goes around it then, instead of lying on the ground. 0 if it isn't one.
+	/// </summary>
+	[Property, Group( "Look" )] public float GlobeRadius { get; set; }
+
+	/// <summary>
+	/// The ball is made of water.
+	/// </summary>
+	[Property, Group( "Look" )] public bool IsWaterGlobe { get; set; }
+
 	public bool Sunburn => (PlanetFlags & 2) != 0;
 
 	SbField _field;
@@ -71,7 +96,81 @@ public sealed class SbPlanet : Component
 		}
 	}
 
+	/// <summary>
+	/// Blue for nitrogen and oxygen, orange for carbon dioxide, violet for hydrogen.
+	/// </summary>
+	public Color AirColor
+	{
+		get
+		{
+			var total = MathF.Max( 1f, Oxygen + Nitrogen + CarbonDioxide + Hydrogen );
+			var blue = (Oxygen + Nitrogen) / total;
+			var orange = CarbonDioxide / total;
+			var violet = Hydrogen / total;
+			return new Color(
+				0.17f * blue + 1f * orange + 0.6f * violet,
+				0.42f * blue + 0.5f * orange + 0.4f * violet,
+				1f * blue + 0.22f * orange + 1f * violet );
+		}
+	}
+
+	/// <summary>
+	/// White, or dusty where there's a lot of carbon dioxide.
+	/// </summary>
+	public Color CloudColor
+	{
+		get
+		{
+			var total = MathF.Max( 1f, Oxygen + Nitrogen + CarbonDioxide + Hydrogen );
+			return Color.Lerp( Color.White, new Color( 1f, 0.72f, 0.45f ), CarbonDioxide / total );
+		}
+	}
+
+	ModelRenderer _air;
+	DirectionalLight _sun;
+
 	protected override void OnStart() => SbWorld.For( Scene );
+
+	protected override void OnUpdate()
+	{
+		var visible = ShowAir && Atmosphere > 0f && !IsCube;
+		if ( !_air.IsValid() )
+		{
+			if ( !visible ) return;
+			var go = new GameObject( GameObject, true, "air" );
+			go.NetworkMode = NetworkMode.Never;
+			go.Flags |= GameObjectFlags.NotSaved | GameObjectFlags.NotNetworked;
+			_air = go.AddComponent<ModelRenderer>();
+			_air.Model = Model.Load( "models/dev/sphere.vmdl" );
+			_air.MaterialOverride = Material.Load( "spacebuild/materials/atmosphere.vmat" );
+			_air.RenderType = ModelRenderer.ShadowRenderType.Off;
+		}
+
+		_air.Enabled = visible;
+		if ( !visible ) return;
+
+		// Around a ball that fills the planet, the air reaches past the planet's radius
+		var radius = MathF.Max( Radius, GlobeRadius * 1.25f );
+
+		// A bit bigger than the air, because the sphere isn't perfectly round
+		_air.WorldPosition = WorldPosition;
+		_air.WorldScale = new Vector3( 1f, 1f, 1f ) * (radius * 2.1f / _air.Model.Bounds.Size.x);
+		_air.Attributes.Set( "PlanetCenter", WorldPosition );
+		_air.Attributes.Set( "PlanetRadius", radius );
+		_air.Attributes.Set( "GlobeSurface", GlobeRadius / radius );
+		_air.Attributes.Set( "GlobeWater", IsWaterGlobe ? 1f : 0f );
+		_air.Attributes.Set( "CloudColor", new Vector3( CloudColor.r, CloudColor.g, CloudColor.b ) );
+		_air.Attributes.Set( "GroundHeight", GroundHeight );
+		_air.Attributes.Set( "HazeColor", new Vector3( AirColor.r, AirColor.g, AirColor.b ) );
+		_air.Attributes.Set( "HazeDensity", Atmosphere );
+		_air.Attributes.Set( "CloudAmount", Clouds );
+
+		if ( !_sun.IsValid() ) _sun = Scene.GetAllComponents<DirectionalLight>().FirstOrDefault();
+		if ( !_sun.IsValid() ) return;
+		var light = _sun.LightColor;
+		_air.Attributes.Set( "ToSun", -_sun.WorldRotation.Forward );
+		_air.Attributes.Set( "SunColor", new Vector3( light.r, light.g, light.b ) );
+	}
 }
 
 /// <summary>

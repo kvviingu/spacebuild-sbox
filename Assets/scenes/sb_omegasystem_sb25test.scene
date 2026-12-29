@@ -24,9 +24,10 @@
           "Flags": 0,
           "FogMode": "Enabled",
           "FogStrength": 1,
-          "LightColor": "1.25,1.18,1.07,1",
+          "LightColor": "1.8,1.68,1.5,1",
           "Shadows": true,
-          "SkyColor": "0.12,0.13,0.17,1"
+          "SkyColor": "0.12,0.13,0.17,1",
+          "ContactShadows": true
         }
       ],
       "Children": []
@@ -148,35 +149,6 @@
               "Model": "spacebuild/maps/sb_omegasystem_sb25test/part5.vmdl",
               "Static": true,
               "IsTrigger": false
-            }
-          ],
-          "Children": []
-        },
-        {
-          "__guid": "0155be99-3c8c-47e1-bfb5-7a20474e3876",
-          "__version": 2,
-          "Flags": 0,
-          "Name": "water",
-          "Position": "0,0,0",
-          "Rotation": "0,0,0,1",
-          "Scale": "1,1,1",
-          "Tags": "",
-          "Enabled": true,
-          "NetworkMode": 2,
-          "NetworkFlags": 0,
-          "NetworkOrphaned": 0,
-          "NetworkTransmit": true,
-          "OwnerTransfer": 1,
-          "Components": [
-            {
-              "__type": "Sandbox.ModelRenderer",
-              "__guid": "3f77847f-9643-4042-9e38-490dc26705c5",
-              "__enabled": true,
-              "Flags": 0,
-              "Model": "spacebuild/maps/sb_omegasystem_sb25test/water.vmdl",
-              "RenderType": "Off",
-              "Tint": "1,1,1,1",
-              "BodyGroups": 18446744073709551615
             }
           ],
           "Children": []
@@ -359,7 +331,11 @@
           "CarbonDioxide": 56.0,
           "Nitrogen": 10.0,
           "Hydrogen": 34.0,
-          "IsCube": false
+          "IsCube": false,
+          "ShowAir": true,
+          "Clouds": 0.55,
+          "GroundHeight": 0,
+          "GlobeRadius": 2500
         }
       ],
       "Children": []
@@ -397,7 +373,10 @@
           "CarbonDioxide": 26.0,
           "Nitrogen": 10.0,
           "Hydrogen": 8.0,
-          "IsCube": false
+          "IsCube": false,
+          "ShowAir": true,
+          "Clouds": 0.5,
+          "GroundHeight": 0
         }
       ],
       "Children": []
@@ -787,6 +766,163 @@
           "Children": []
         }
       ]
+    },
+    {
+      "__guid": "e8bcb2aa-84df-40fc-8b6b-0923cba43948",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Planet reflections",
+      "Position": "-11806,-11715.8,-6429",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.EnvmapProbe",
+          "__guid": "45739aae-23ce-41bf-9ab4-af0a40821e31",
+          "__enabled": true,
+          "Flags": 0,
+          "__version": 2,
+          "BakedTexture": null,
+          "Bounds": {
+            "Mins": "-4185,-3870,-3150",
+            "Maxs": "4815,5130,1575"
+          },
+          "ContactHardening": true,
+          "DelayBetweenUpdates": 33,
+          "Feathering": 8,
+          "FrameInterval": 5,
+          "MaxDistance": 30000,
+          "Mode": "Realtime",
+          "MultiBounce": false,
+          "Priority": 0,
+          "Projection": "Box",
+          "RenderExcludeTags": "",
+          "Resolution": "Small",
+          "Texture": null,
+          "TintColor": "1,1,1,1",
+          "UpdateStrategy": "TimeInterval",
+          "ZFar": 30000,
+          "ZNear": 16
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "12404e98-623c-454a-b678-92ec30c1a037",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Planet reflections",
+      "Position": "7449,6702,-7876",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.EnvmapProbe",
+          "__guid": "07bc67c3-a33d-410b-8cce-5a8e7adfe3e3",
+          "__enabled": true,
+          "Flags": 0,
+          "__version": 2,
+          "BakedTexture": null,
+          "Bounds": {
+            "Mins": "-6324,-5848,-4760",
+            "Maxs": "7276,7752,2380"
+          },
+          "ContactHardening": true,
+          "DelayBetweenUpdates": 36,
+          "Feathering": 8,
+          "FrameInterval": 5,
+          "MaxDistance": 30000,
+          "Mode": "Realtime",
+          "MultiBounce": false,
+          "Priority": 0,
+          "Projection": "Box",
+          "RenderExcludeTags": "",
+          "Resolution": "Small",
+          "Texture": null,
+          "TintColor": "1,1,1,1",
+          "UpdateStrategy": "TimeInterval",
+          "ZFar": 30000,
+          "ZNear": 16
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "e4c407e6-b7f7-415a-a1e9-3fb169b5bd93",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Planet water",
+      "Position": "7626.5,7348,-9029",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.WaterBody",
+          "__guid": "93b753bb-fb15-4c75-af3f-625dc7bb25ac",
+          "__enabled": true,
+          "Flags": 0,
+          "Depth": 534,
+          "DetailTimeOffset": 0,
+          "DetailTimeSpeed": 1,
+          "Effects": true,
+          "Material": {
+            "Id": "3032d56b-4691-4fae-968f-d9711070df19",
+            "Path": "materials/water/blue.water.vmat"
+          },
+          "Ocean": false,
+          "OverrideUnderwaterFogColor": true,
+          "ReflectionEnvironment": "Sky",
+          "ReflectionEnvmap": null,
+          "Reflections": "ScreenSpace",
+          "Size": "4065,3880",
+          "Underwater": true,
+          "UnderwaterBlur": 0.5,
+          "UnderwaterColorGrade": 0.5,
+          "UnderwaterDistortion": 1,
+          "UnderwaterDistortionSpeed": 1,
+          "UnderwaterDistortionTimeOffset": 0,
+          "UnderwaterFogAttenuationDistance": 900,
+          "UnderwaterFogColor": "0.06,0.24,0.32,1",
+          "UnderwaterFogMaximumOpacity": 0.9,
+          "UnderwaterFogNearDistance": 0,
+          "UnderwaterParticleColor": "0.55,0.62,0.58,1",
+          "UnderwaterParticleDensity": 0.3,
+          "UnderwaterParticleDriftSpeed": 1.5,
+          "UnderwaterParticleSizeRange": "0.324999988,0.975000024",
+          "UnderwaterParticleTimeOffset": 0,
+          "UnderwaterVignette": 0.5,
+          "WaveDirection": 0,
+          "WaveHeight": 3,
+          "WaveLength": 320,
+          "Waves": true,
+          "WaveSpeed": 1,
+          "WaveSteepness": 0.5,
+          "WaveTimeOffset": 0,
+          "WaveWidth": 400
+        }
+      ],
+      "Children": []
     }
   ],
   "SceneProperties": {

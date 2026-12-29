@@ -1,0 +1,6 @@
+// The air around planets. The planet fills in the numbers.
+
+Layer0
+{
+	shader "spacebuild/shaders/atmosphere.shader"
+}

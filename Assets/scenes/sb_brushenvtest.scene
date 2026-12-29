@@ -24,9 +24,10 @@
           "Flags": 0,
           "FogMode": "Enabled",
           "FogStrength": 1,
-          "LightColor": "1.25,1.18,1.07,1",
+          "LightColor": "1.8,1.68,1.5,1",
           "Shadows": true,
-          "SkyColor": "0.12,0.13,0.17,1"
+          "SkyColor": "0.12,0.13,0.17,1",
+          "ContactShadows": true
         }
       ],
       "Children": []
@@ -327,7 +328,10 @@
           "CarbonDioxide": 25.0,
           "Nitrogen": 25.0,
           "Hydrogen": 25.0,
-          "IsCube": false
+          "IsCube": false,
+          "ShowAir": true,
+          "Clouds": 0.4,
+          "GroundHeight": -541
         }
       ],
       "Children": []
@@ -401,6 +405,53 @@
           "Children": []
         }
       ]
+    },
+    {
+      "__guid": "98d26b0f-2dc8-4c30-9634-230b36565f65",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "TestPlanet reflections",
+      "Position": "223.5,-1041,-380.5",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.EnvmapProbe",
+          "__guid": "c5d70cc2-feea-4467-b7ec-d6bae1c1085d",
+          "__enabled": true,
+          "Flags": 0,
+          "__version": 2,
+          "BakedTexture": null,
+          "Bounds": {
+            "Mins": "-697.5,-645,-525",
+            "Maxs": "802.5,855,262.5"
+          },
+          "ContactHardening": true,
+          "DelayBetweenUpdates": 33,
+          "Feathering": 8,
+          "FrameInterval": 5,
+          "MaxDistance": 30000,
+          "Mode": "Realtime",
+          "MultiBounce": false,
+          "Priority": 0,
+          "Projection": "Box",
+          "RenderExcludeTags": "",
+          "Resolution": "Small",
+          "Texture": null,
+          "TintColor": "1,1,1,1",
+          "UpdateStrategy": "TimeInterval",
+          "ZFar": 30000,
+          "ZNear": 16
+        }
+      ],
+      "Children": []
     }
   ],
   "SceneProperties": {
