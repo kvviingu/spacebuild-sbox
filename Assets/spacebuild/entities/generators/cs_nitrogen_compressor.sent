@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/generators/cs_nitrogen_compressor.prefab",
+ "Title": "CS Nitrogen Compressor",
+ "Description": "Makes nitrogen out of the atmosphere, using energy.",
+ "Category": "Spacebuild Generators",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

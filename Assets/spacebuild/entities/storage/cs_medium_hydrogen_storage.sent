@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/storage/cs_medium_hydrogen_storage.prefab",
+ "Title": "CS Medium Hydrogen Storage",
+ "Description": "Stores hydrogen.",
+ "Category": "Spacebuild Storage",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

@@ -1,0 +1,78 @@
+{
+ "RootObject": {
+  "__guid": "21c7255a-993b-585a-93a9-1ab76423608f",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "CE Medium Nitrogen Storage",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbGasTank",
+    "__guid": "54115c57-af34-5490-a2b6-a4a87d58c3a0",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "CE Medium Nitrogen Storage",
+    "Volume": 37303.953,
+    "Resource": "nitrogen"
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "a292e4b8-9513-591c-ae06-570457d3e5a2",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": "skin4",
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/ce_ls3additional/canisters/canister_medium.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "0f838170-33de-51c8-8f22-e1ecedf0b5d5",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/ce_ls3additional/canisters/canister_medium.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "9351653b-66db-5a4a-a174-606fa405cac0",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

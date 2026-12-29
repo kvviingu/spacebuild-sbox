@@ -1,0 +1,126 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode =
+	{
+		_class = "RootNode"
+		children =
+		[
+			{
+				_class = "MaterialGroupList"
+				children =
+				[
+					{
+						_class = "DefaultMaterialGroup"
+						remaps =
+						[
+							{ from = "tank.vmat" to = "spacebuild/materials/models/chipstiks_ls3_models/hydrogencompressor/tank.vmat" },
+							{ from = "pipe.vmat" to = "spacebuild/materials/models/chipstiks_ls3_models/hydrogencompressor/pipe.vmat" },
+							{ from = "pipe2.vmat" to = "spacebuild/materials/models/chipstiks_ls3_models/hydrogencompressor/pipe2.vmat" },
+							{ from = "metal.vmat" to = "spacebuild/materials/models/chipstiks_ls3_models/hydrogencompressor/metal.vmat" },
+							{ from = "panel_hydrogen.vmat" to = "spacebuild/materials/models/chipstiks_ls3_models/hydrogencompressor/panel_hydrogen.vmat" },
+							{ from = "pipeinlet.vmat" to = "spacebuild/materials/models/chipstiks_ls3_models/hydrogencompressor/pipeinlet.vmat" },
+							{ from = "name.vmat" to = "spacebuild/materials/models/chipstiks_ls3_models/hydrogencompressor/name.vmat" },
+							{ from = "frontpipes.vmat" to = "spacebuild/materials/models/chipstiks_ls3_models/hydrogencompressor/frontpipes.vmat" },
+							{ from = "frontpanel.vmat" to = "spacebuild/materials/models/chipstiks_ls3_models/hydrogencompressor/frontpanel.vmat" },
+						]
+						use_global_default = false
+						global_default_material = "materials/default.vmat"
+					},
+				]
+			},
+			{
+				_class = "RenderMeshList"
+				children =
+				[
+					{
+						_class = "RenderMeshFile"
+						name = "body"
+						filename = "spacebuild/models/chipstiks_ls3_models/hydrogencompressor/hydrogencompressor.obj"
+						import_translation = [ 0.0, 0.0, 0.0 ]
+						import_rotation = [ 0.0, 0.0, 0.0 ]
+						import_scale = 1.0
+						align_origin_x_type = "None"
+						align_origin_y_type = "None"
+						align_origin_z_type = "None"
+						parent_bone = ""
+						import_filter =
+						{
+							exclude_by_default = false
+							exception_list = [  ]
+						}
+					},
+				]
+			},
+			{
+				_class = "PhysicsShapeList"
+				children =
+				[
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -66.970, 0.000, 27.540 ],
+							[ -66.000, -0.960, 20.850 ],
+							[ -64.800, -8.380, 32.930 ],
+							[ -64.800, 1.420, 37.400 ],
+							[ -63.170, -8.490, 17.740 ],
+							[ -63.170, 8.490, 17.740 ],
+							[ -63.170, 8.490, 37.340 ],
+							[ -61.120, -2.230, 12.000 ],
+							[ -61.120, -2.230, 43.080 ],
+							[ -61.120, 15.700, 27.540 ],
+							[ -61.110, -15.700, 27.540 ],
+							[ -41.940, -30.140, 0.520 ],
+							[ -41.940, -30.140, 56.820 ],
+							[ -41.940, 29.670, 0.130 ],
+							[ -41.940, 29.670, 56.820 ],
+							[ -9.910, -36.100, 55.240 ],
+							[ -9.910, -29.830, 66.610 ],
+							[ 10.050, -36.100, 55.240 ],
+							[ 10.050, -29.830, 66.610 ],
+							[ 41.390, -30.140, 0.520 ],
+							[ 41.390, -30.140, 56.820 ],
+							[ 41.390, 29.670, 0.130 ],
+							[ 41.390, 29.670, 56.820 ],
+							[ 59.650, -2.230, 43.080 ],
+							[ 59.650, 2.230, 12.000 ],
+							[ 61.700, -12.960, 27.540 ],
+							[ 61.700, -8.490, 17.740 ],
+							[ 61.700, -8.490, 37.340 ],
+							[ 61.700, 12.960, 27.540 ],
+							[ 63.340, 6.520, 20.010 ],
+							[ 63.340, 6.520, 35.070 ],
+							[ 65.500, 0.000, 27.540 ],
+						]
+					},
+				]
+			},
+			{
+				_class = "PhysicsBodyMarkupList"
+				children =
+				[
+					{
+						_class = "PhysicsBodyMarkup"
+						target_body = ""
+						mass_override = 200.00
+						inertia_scale = 1.0
+						linear_damping = 0.0
+						angular_damping = 0.0
+						use_mass_center_override = false
+						mass_center_override = [ 0.0, 0.0, 0.0 ]
+						gravity_scale = 1.0
+					},
+				]
+			},
+		]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		base_model_name = ""
+	}
+}

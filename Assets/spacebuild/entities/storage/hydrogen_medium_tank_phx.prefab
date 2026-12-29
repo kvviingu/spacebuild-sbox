@@ -1,0 +1,78 @@
+{
+ "RootObject": {
+  "__guid": "96706340-c8be-5640-a603-eb7203d92d61",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Hydrogen Medium Tank (Phx)",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbGasTank",
+    "__guid": "b7233bd5-d1be-5b2a-b34f-76d8fa197395",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Hydrogen Medium Tank (Phx)",
+    "Volume": 21035.748,
+    "Resource": "hydrogen"
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "0aa4cbdd-5d97-50af-aba3-6d6e5558b691",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": "skin2",
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/props_phx/life_support/tank_medium.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "862b234d-387e-5ffb-8121-97f8aaa9e353",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/props_phx/life_support/tank_medium.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "fcb88826-81ea-5150-b213-c44a1ce9463b",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

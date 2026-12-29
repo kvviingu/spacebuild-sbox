@@ -1,0 +1,77 @@
+{
+ "RootObject": {
+  "__guid": "0bb31d8f-4e94-5511-a4c9-16aedaa817e1",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Steam Small Tank (Phx)",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbSteamTank",
+    "__guid": "77cfbe0b-026b-58fb-9e3e-aee377c56daa",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Steam Small Tank (Phx)",
+    "Volume": 9145.89
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "5537b389-b971-599c-ad8a-29795ef79a05",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": "skin5",
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/props_phx/life_support/tank_small.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "e5136753-a8ba-56e1-b3df-e756477c9712",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/props_phx/life_support/tank_small.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "437d61b1-3bc3-58ac-b993-f88d59bcb2e1",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

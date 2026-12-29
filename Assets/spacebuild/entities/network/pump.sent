@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/network/pump.prefab",
+ "Title": "Pump",
+ "Description": "Sends resources to another pump. Link both, then set how much in the inspector.",
+ "Category": "Spacebuild Network",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

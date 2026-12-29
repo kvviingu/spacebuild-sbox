@@ -1,0 +1,78 @@
+{
+ "RootObject": {
+  "__guid": "6c2f6c38-7820-5e52-8cb1-d8b33e63600e",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Small Hydrogen Ram Scoop",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbRamScoop",
+    "__guid": "d384e6ac-01ac-569a-ba41-1bcdb932162f",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Small Hydrogen Ram Scoop",
+    "Volume": 4084,
+    "Resource": "hydrogen"
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "4f42a80c-43d2-597d-a78e-d4ba666feb0c",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/props_phx/life_support/rau_small.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "2c32cea5-cacd-5576-b016-3213a5d5cc8b",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/props_phx/life_support/rau_small.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "16c41190-fd8c-595f-9e44-bd6594e909ce",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

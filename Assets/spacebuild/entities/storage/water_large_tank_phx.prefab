@@ -1,0 +1,78 @@
+{
+ "RootObject": {
+  "__guid": "2caead01-ec87-597d-8124-22bf8221fd7c",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Water Large Tank (Phx)",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbLiquidTank",
+    "__guid": "f380ca5b-b3ce-5d26-b955-b5f95ec91f1b",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Water Large Tank (Phx)",
+    "Volume": 46295.008,
+    "Resource": "water"
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "9f59b7c0-49b0-5709-ae3a-efc7e918341c",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": "skin4",
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/props_phx/life_support/tank_large.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "e0f7986f-70be-5d2b-8f2c-32c9ae8b2b34",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/props_phx/life_support/tank_large.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "24adf43c-d5a5-55c5-8344-6597db1d6953",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

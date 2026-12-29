@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/storage/liquid_nitrogen_medium_canister_phx.prefab",
+ "Title": "Liquid Nitrogen Medium Canister (Phx)",
+ "Description": "Stores liquid nitrogen.",
+ "Category": "Spacebuild Storage",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

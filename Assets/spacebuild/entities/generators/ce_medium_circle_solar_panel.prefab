@@ -1,0 +1,77 @@
+{
+ "RootObject": {
+  "__guid": "977731db-8c0d-5e05-aa4a-0a161809d3db",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "CE Medium Circle Solar Panel",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbSolarPanel",
+    "__guid": "bf78aff8-cf3d-59e4-9e4f-3ce082149baa",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "CE Medium Circle Solar Panel",
+    "Volume": 9794.109
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "5f7ff665-5dbc-5295-8b8c-fd67d1e5a5d4",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/ce_ls3additional/solar_generator/solar_generator_c_medium.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "d4194ba5-011d-5684-8ff8-82b1829a2484",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/ce_ls3additional/solar_generator/solar_generator_c_medium.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "d51dc92c-8c95-54bb-813e-8cfead7fd956",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

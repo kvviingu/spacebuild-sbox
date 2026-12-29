@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/lifesupport/default_lamp.prefab",
+ "Title": "Default Lamp",
+ "Description": "A light that runs on network energy.",
+ "Category": "Spacebuild Life Support",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

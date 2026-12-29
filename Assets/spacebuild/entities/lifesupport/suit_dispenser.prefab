@@ -1,0 +1,77 @@
+{
+ "RootObject": {
+  "__guid": "a1a7aee3-5473-59f6-afb9-f98196586d58",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Suit Dispenser",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbSuitDispenser",
+    "__guid": "f4887060-6836-5866-90d9-9164372fe925",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Suit Dispenser",
+    "Volume": 4084
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "674cb31c-2d67-54f2-a194-74ccd83c29ec",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/props_phx/life_support/crylaser_small.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "78b40d0c-563a-5b22-b89e-b91ec5e373cb",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/props_phx/life_support/crylaser_small.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "aab07529-b75d-584c-9db7-ecdcaa11cd57",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

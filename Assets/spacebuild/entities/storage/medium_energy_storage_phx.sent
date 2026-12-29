@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/storage/medium_energy_storage_phx.prefab",
+ "Title": "Medium Energy Storage (Phx)",
+ "Description": "Stores energy.",
+ "Category": "Spacebuild Storage",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

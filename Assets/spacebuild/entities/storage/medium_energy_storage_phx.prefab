@@ -1,0 +1,77 @@
+{
+ "RootObject": {
+  "__guid": "283520d1-0056-5fbb-937d-4604dc1d0d97",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Medium Energy Storage (Phx)",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbEnergyCell",
+    "__guid": "0aeb0c9d-53cc-57d1-bfd5-bbff2750e4a6",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Medium Energy Storage (Phx)",
+    "Volume": 15095.936
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "be2c0216-4898-57f3-b8ba-a6a13d28c74b",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/props_phx/life_support/battery_medium.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "e3d1456e-d030-5771-9285-b16a92fcea08",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/props_phx/life_support/battery_medium.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "92bbb276-86c9-5ced-814c-a9128f4bd475",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

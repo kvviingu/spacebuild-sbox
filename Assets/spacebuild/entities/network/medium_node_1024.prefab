@@ -1,0 +1,78 @@
+{
+ "RootObject": {
+  "__guid": "c114f74d-9f19-5e4d-bff7-6569b8ffce31",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Medium Node 1024",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbNode",
+    "__guid": "f9b5cbc2-90e6-5731-978b-796db266e671",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Medium Node 1024",
+    "Volume": 27907.287,
+    "Range": 1024
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "c74500ea-e100-51fa-aac3-3e31ad98bdd3",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/snakesvx/medium_res_node.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "751ab730-d7db-5143-be3d-f0c422ecb734",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/snakesvx/medium_res_node.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "84711dba-ba36-5dac-9847-a78ea1b63865",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

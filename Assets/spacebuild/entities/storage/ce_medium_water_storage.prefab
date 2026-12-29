@@ -1,0 +1,78 @@
+{
+ "RootObject": {
+  "__guid": "b82d9b76-c55a-51f9-b9dc-22855cd1149a",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "CE Medium Water Storage",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbLiquidTank",
+    "__guid": "c78a7e50-bb8d-5517-98bd-455189d089e0",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "CE Medium Water Storage",
+    "Volume": 111133.797,
+    "Resource": "water"
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "52cf64a2-698b-5eec-bc9b-a7f31e865d1b",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/ce_ls3additional/resource_tanks/resource_tank_medium.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "6a8bffdf-eb67-59e1-a41c-f502f6fd85a8",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/ce_ls3additional/resource_tanks/resource_tank_medium.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "b63c96a8-baa1-529b-a06c-4ddeee709f62",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

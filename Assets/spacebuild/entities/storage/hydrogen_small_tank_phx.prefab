@@ -1,0 +1,78 @@
+{
+ "RootObject": {
+  "__guid": "6af42809-67ae-5430-a5a5-6677416b57b9",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Hydrogen Small Tank (Phx)",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbGasTank",
+    "__guid": "1a58839e-c00f-502b-a75d-648b41a26113",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Hydrogen Small Tank (Phx)",
+    "Volume": 9145.89,
+    "Resource": "hydrogen"
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "adea8f14-5a20-5255-89b1-2e710ded8303",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": "skin2",
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/props_phx/life_support/tank_small.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "8498bbeb-7597-5f92-8d2c-1d96b9737936",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/props_phx/life_support/tank_small.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "c498c7c0-5c45-5dcd-9d01-1484b2ec5c1c",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

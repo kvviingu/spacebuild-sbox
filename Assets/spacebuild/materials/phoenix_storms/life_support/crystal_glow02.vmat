@@ -1,0 +1,11 @@
+Layer0
+{
+	shader "shaders/complex.shader"
+	F_SELF_ILLUM 1
+	TextureColor "spacebuild/materials/phoenix_storms/life_support/crystal_glow_color.png"
+	TextureNormal "materials/default/default_normal.tga"
+	TextureRoughness "[0.7 0.7 0.7 0]"
+	g_flMetalness "0"
+	TextureSelfIllumMask "spacebuild/materials/phoenix_storms/life_support/crystal_glow_glow.png"
+	g_flSelfIllumScale "1.5"
+}

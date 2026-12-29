@@ -1,0 +1,78 @@
+{
+ "RootObject": {
+  "__guid": "2a473b3e-6c5a-5f5b-bc19-0acbcaaf774a",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Small Nitrogen Ram Scoop",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbRamScoop",
+    "__guid": "ef2203e9-8c23-5b96-8731-983fb24a7af9",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Small Nitrogen Ram Scoop",
+    "Volume": 4084,
+    "Resource": "nitrogen"
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "d110a07c-2057-575a-836c-df99eae1007e",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/props_phx/life_support/rau_small.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "9c155547-f818-5389-b1d2-ffec1b4230c0",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/props_phx/life_support/rau_small.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "49c03b05-b3fc-5c33-91f8-051563f5a6d2",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

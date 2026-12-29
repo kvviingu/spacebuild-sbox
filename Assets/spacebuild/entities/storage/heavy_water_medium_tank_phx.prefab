@@ -1,0 +1,78 @@
+{
+ "RootObject": {
+  "__guid": "88b17302-d968-58b2-a0ee-29e91485ff80",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Heavy Water Medium Tank (Phx)",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbLiquidTank",
+    "__guid": "55879e1b-7ee6-5592-9836-dc1fa71cd380",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Heavy Water Medium Tank (Phx)",
+    "Volume": 21035.748,
+    "Resource": "heavy water"
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "c9b61e37-d378-5ba7-bc36-cd86878a2423",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": "skin6",
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/props_phx/life_support/tank_medium.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "c09e9afe-5fe7-5559-9c06-5a7602846999",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/props_phx/life_support/tank_medium.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "8ec784b6-a26f-51e6-96d9-98f04270d0b5",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

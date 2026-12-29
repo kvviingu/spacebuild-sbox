@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/storage/steam_medium_canister_phx.prefab",
+ "Title": "Steam Medium Canister (Phx)",
+ "Description": "Stores steam.",
+ "Category": "Spacebuild Storage",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

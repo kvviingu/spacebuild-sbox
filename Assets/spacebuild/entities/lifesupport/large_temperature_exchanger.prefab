@@ -1,0 +1,78 @@
+{
+ "RootObject": {
+  "__guid": "f8833816-95f8-549c-b06f-f4d94a821604",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Large Temperature Exchanger",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbTemperatureExchanger",
+    "__guid": "4199b1ff-adaf-50a4-8a73-fd6b87b31a40",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Large Temperature Exchanger",
+    "Volume": 4084,
+    "Range": 768
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "88b5ae19-a07f-53f0-a774-b5c7f866e8df",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/chipstiks_ls3_models/largeh2opump/largeh2opump.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "d699fbf2-55ae-5704-a119-117437dd40b6",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/chipstiks_ls3_models/largeh2opump/largeh2opump.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "1c281763-7319-5465-9d3f-3dcedf21d14a",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

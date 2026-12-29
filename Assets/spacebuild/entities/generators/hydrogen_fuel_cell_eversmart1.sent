@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/generators/hydrogen_fuel_cell_eversmart1.prefab",
+ "Title": "Hydrogen Fuel Cell Eversmart1",
+ "Description": "Combines oxygen and hydrogen into water and energy.",
+ "Category": "Spacebuild Generators",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

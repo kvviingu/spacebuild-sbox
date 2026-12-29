@@ -1,0 +1,77 @@
+{
+ "RootObject": {
+  "__guid": "092df590-ab88-5b91-aed5-d880a2cd42c1",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Small Solar Panel (phx)",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbSolarPanel",
+    "__guid": "3d6cedca-f099-58b3-bc5d-82cddc644f65",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Small Solar Panel (phx)",
+    "Volume": 1013.536
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "bd609fba-0130-5e28-830e-c60bcb13c3bd",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/props_phx/life_support/panel_small.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "bd0678d7-38fd-5810-9648-84405d1b11dc",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/props_phx/life_support/panel_small.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "51eb875f-033e-5807-aedb-f74dfbb8cbae",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

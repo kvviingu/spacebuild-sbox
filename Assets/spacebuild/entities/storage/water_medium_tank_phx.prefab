@@ -1,0 +1,78 @@
+{
+ "RootObject": {
+  "__guid": "5df63cac-c366-5055-b80a-604170d5aa9f",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Water Medium Tank (Phx)",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbLiquidTank",
+    "__guid": "ab847c90-702a-5347-b307-1b55f8da72ac",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Water Medium Tank (Phx)",
+    "Volume": 21035.748,
+    "Resource": "water"
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "f3cb8532-acab-54b1-ab9b-77905e310b20",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": "skin4",
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/props_phx/life_support/tank_medium.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "ea046024-0d9d-552e-b8f2-660029d15d3e",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/props_phx/life_support/tank_medium.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "3828acf5-331f-5cc8-9597-8d797721242c",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

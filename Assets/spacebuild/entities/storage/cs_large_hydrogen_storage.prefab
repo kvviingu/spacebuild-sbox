@@ -1,0 +1,78 @@
+{
+ "RootObject": {
+  "__guid": "557d53bc-a618-5588-b04c-b42aaf35cb0c",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "CS Large Hydrogen Storage",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbGasTank",
+    "__guid": "17676642-141c-54fc-8e7e-44aa1ad5018e",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "CS Large Hydrogen Storage",
+    "Volume": 14443.926,
+    "Resource": "hydrogen"
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "3d6d66e3-f522-5fe8-861f-928dfdaf6a86",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/chipstiks_ls3_models/largehydrogentank/largehydrogentank.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "0160ff6a-7ad7-5972-85ee-d8e34de50071",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/chipstiks_ls3_models/largehydrogentank/largehydrogentank.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "9212e711-a9e0-5495-b8dc-c7cd68ccf314",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

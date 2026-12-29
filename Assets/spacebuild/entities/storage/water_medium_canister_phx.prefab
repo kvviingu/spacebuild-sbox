@@ -1,0 +1,78 @@
+{
+ "RootObject": {
+  "__guid": "d27d381e-0171-5b47-b94a-db12d0b38c84",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Water Medium Canister (Phx)",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbLiquidTank",
+    "__guid": "4d5a1a03-094b-57aa-a7f4-cab0e8e40c0c",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Water Medium Canister (Phx)",
+    "Volume": 7334.135,
+    "Resource": "water"
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "7373dc16-e0b5-5f08-b062-3a121639cef4",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": "skin4",
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/props_phx/life_support/canister_medium.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "cb325c4c-208a-5faf-a40f-0f7c85cbe0bd",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/props_phx/life_support/canister_medium.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "0135f888-1b7d-5fd6-9c1a-3b4ee4247347",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

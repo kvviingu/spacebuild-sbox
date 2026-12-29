@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/generators/ce_medium_fusion_gen.prefab",
+ "Title": "CE Medium Fusion Gen",
+ "Description": "Makes huge amounts of energy from heavy water. Keep it cooled with water, or run.",
+ "Category": "Spacebuild Generators",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

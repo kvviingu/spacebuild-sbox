@@ -1,0 +1,78 @@
+{
+ "RootObject": {
+  "__guid": "013ac67d-69ab-5217-934f-930ce3d7f923",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Oxygen Large Tank (Phx)",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbGasTank",
+    "__guid": "7ce86469-c8c2-50aa-bb66-2c9ed92fe89b",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Oxygen Large Tank (Phx)",
+    "Volume": 46295.008,
+    "Resource": "oxygen"
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "0808bfe4-4d38-5d97-a7bc-b7fa2736327b",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/props_phx/life_support/tank_large.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "b7e8f442-7096-573b-af5f-22e8ac377d7d",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/props_phx/life_support/tank_large.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "d70949f2-2f38-549e-b6c3-dcad6afaa365",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

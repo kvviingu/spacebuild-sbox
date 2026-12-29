@@ -1,0 +1,78 @@
+{
+ "RootObject": {
+  "__guid": "4a064ad4-6381-5dcd-b76b-41c6a0c281c2",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "CS Medium Carbon Dioxide Storage",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbGasTank",
+    "__guid": "5d58f0fa-9727-5821-83b3-c30f31f31364",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "CS Medium Carbon Dioxide Storage",
+    "Volume": 2402.299,
+    "Resource": "carbon dioxide"
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "d81af9d1-e4f3-5631-a1e1-58b880af4987",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/chipstiks_ls3_models/mediumco2tank/mediumco2tank.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "270a4a0e-0673-5d89-b8ee-ac474ac0d6b2",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/chipstiks_ls3_models/mediumco2tank/mediumco2tank.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "7e874f2e-7a8e-5707-98a8-1c67c25fb71d",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

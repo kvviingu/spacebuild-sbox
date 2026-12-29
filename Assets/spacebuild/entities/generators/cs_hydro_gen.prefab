@@ -1,0 +1,156 @@
+{
+ "RootObject": {
+  "__guid": "4f5b273e-ec3f-50ec-aad1-1bedab3a9a85",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "CS Hydro Gen",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbHydroGenerator",
+    "__guid": "db8bfd62-4999-5c87-9249-365bbbd08b40",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "CS Hydro Gen",
+    "Volume": 69897.461
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "7cf25555-a49c-5a6d-bd2f-efe3a5fff2a8",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/chipstiks_ls3_models/hydrogenerator/hydrogenerator.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "3cc7fd6d-fa1e-5cb0-b270-0a88d792c4b3",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/chipstiks_ls3_models/hydrogenerator/hydrogenerator.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "4cb227ea-c93d-5501-bd1d-2d8c5659c092",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [
+   {
+    "__guid": "31a1e662-aa08-5582-a7c4-7de6b4aa22b5",
+    "__version": 2,
+    "Flags": 0,
+    "Name": "rotor0",
+    "Position": "0,0,-0.132",
+    "Rotation": "0,0,0,1",
+    "Scale": "1,1,1",
+    "Tags": "",
+    "Enabled": true,
+    "NetworkMode": 2,
+    "NetworkFlags": 0,
+    "NetworkOrphaned": 0,
+    "NetworkTransmit": true,
+    "OwnerTransfer": 1,
+    "Components": [
+     {
+      "__type": "Sandbox.ModelRenderer",
+      "__guid": "66c443c2-59e7-5235-ac0d-0ce7cd96166d",
+      "__enabled": true,
+      "Flags": 0,
+      "BodyGroups": 18446744073709551615,
+      "MaterialGroup": null,
+      "MaterialOverride": null,
+      "Model": "spacebuild/models/chipstiks_ls3_models/hydrogenerator/hydrogenerator_rotor0.vmdl",
+      "RenderType": "On",
+      "Tint": "1,1,1,1"
+     },
+     {
+      "__type": "SbRotor",
+      "__guid": "ffba5824-693e-578a-8527-efe733674133",
+      "__enabled": true,
+      "Flags": 0,
+      "Axis": "0,0,-1",
+      "Speed": 432.0
+     }
+    ],
+    "Children": []
+   },
+   {
+    "__guid": "ef950d15-5b12-5b24-a111-cc4ec3e8364b",
+    "__version": 2,
+    "Flags": 0,
+    "Name": "rotor1",
+    "Position": "0,0,38.877",
+    "Rotation": "0,0,0,1",
+    "Scale": "1,1,1",
+    "Tags": "",
+    "Enabled": true,
+    "NetworkMode": 2,
+    "NetworkFlags": 0,
+    "NetworkOrphaned": 0,
+    "NetworkTransmit": true,
+    "OwnerTransfer": 1,
+    "Components": [
+     {
+      "__type": "Sandbox.ModelRenderer",
+      "__guid": "45d1956b-86e1-5b59-998d-8a032c7ac889",
+      "__enabled": true,
+      "Flags": 0,
+      "BodyGroups": 18446744073709551615,
+      "MaterialGroup": null,
+      "MaterialOverride": null,
+      "Model": "spacebuild/models/chipstiks_ls3_models/hydrogenerator/hydrogenerator_rotor1.vmdl",
+      "RenderType": "On",
+      "Tint": "1,1,1,1"
+     },
+     {
+      "__type": "SbRotor",
+      "__guid": "9646ddd6-08e7-59eb-9391-75db5154f1cd",
+      "__enabled": true,
+      "Flags": 0,
+      "Axis": "0,0,-1",
+      "Speed": 432.0
+     }
+    ],
+    "Children": []
+   }
+  ],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

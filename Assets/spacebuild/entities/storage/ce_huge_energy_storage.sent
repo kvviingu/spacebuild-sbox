@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/storage/ce_huge_energy_storage.prefab",
+ "Title": "CE Huge Energy Storage",
+ "Description": "Stores energy.",
+ "Category": "Spacebuild Storage",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

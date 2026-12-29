@@ -1,0 +1,147 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode =
+	{
+		_class = "RootNode"
+		children =
+		[
+			{
+				_class = "MaterialGroupList"
+				children =
+				[
+					{
+						_class = "DefaultMaterialGroup"
+						remaps =
+						[
+							{ from = "blackcoating.vmat" to = "spacebuild/materials/models/lifesupport/blackcoating.vmat" },
+							{ from = "eversmart.vmat" to = "spacebuild/materials/models/lifesupport/eversmart.vmat" },
+							{ from = "tintedglass.vmat" to = "spacebuild/materials/models/lifesupport/tintedglass.vmat" },
+						]
+						use_global_default = false
+						global_default_material = "materials/default.vmat"
+					},
+				]
+			},
+			{
+				_class = "RenderMeshList"
+				children =
+				[
+					{
+						_class = "RenderMeshFile"
+						name = "body"
+						filename = "spacebuild/models/lifesupport/generators/waterairextractor.obj"
+						import_translation = [ 0.0, 0.0, 0.0 ]
+						import_rotation = [ 0.0, 0.0, 0.0 ]
+						import_scale = 1.0
+						align_origin_x_type = "None"
+						align_origin_y_type = "None"
+						align_origin_z_type = "None"
+						parent_bone = ""
+						import_filter =
+						{
+							exclude_by_default = false
+							exception_list = [  ]
+						}
+					},
+				]
+			},
+			{
+				_class = "PhysicsShapeList"
+				children =
+				[
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -6.000, -12.000, 51.610 ],
+							[ -6.000, 12.900, 51.610 ],
+							[ -5.060, -12.960, -0.180 ],
+							[ -5.060, 12.960, -0.180 ],
+							[ -4.240, -16.240, 51.610 ],
+							[ -4.240, -12.000, 55.860 ],
+							[ -4.240, 12.900, 55.860 ],
+							[ -4.240, 17.140, 51.610 ],
+							[ -3.920, 16.820, 53.910 ],
+							[ -3.000, -15.000, 55.860 ],
+							[ -3.000, 15.900, 55.860 ],
+							[ -2.300, 12.900, 57.160 ],
+							[ 0.000, -18.000, 51.610 ],
+							[ 0.000, -16.240, 55.860 ],
+							[ 0.000, -15.070, 0.120 ],
+							[ 0.000, -12.000, 57.610 ],
+							[ 0.000, 15.200, 57.160 ],
+							[ 0.000, 15.960, 0.110 ],
+							[ 0.000, 18.450, 53.910 ],
+							[ 0.000, 18.900, 51.610 ],
+							[ 2.300, 12.900, 57.160 ],
+							[ 3.000, -15.000, 55.860 ],
+							[ 3.000, 15.900, 55.860 ],
+							[ 4.240, -16.240, 51.610 ],
+							[ 4.240, -12.000, 55.860 ],
+							[ 4.240, 12.900, 55.860 ],
+							[ 4.240, 17.140, 51.610 ],
+							[ 5.060, -12.960, -0.180 ],
+							[ 5.060, 12.960, -0.180 ],
+							[ 5.540, -12.000, 53.910 ],
+							[ 6.000, -12.000, 51.610 ],
+							[ 6.000, 12.900, 51.610 ],
+						]
+					},
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -3.000, -12.000, 0.110 ],
+							[ -3.000, -12.000, 52.660 ],
+							[ -2.120, -14.120, 0.110 ],
+							[ -2.120, -14.120, 52.660 ],
+							[ -2.120, -9.880, 0.110 ],
+							[ -2.120, -9.880, 52.660 ],
+							[ 0.000, -15.000, 0.110 ],
+							[ 0.000, -15.000, 52.660 ],
+							[ 0.000, -9.000, 0.110 ],
+							[ 0.000, -9.000, 52.660 ],
+							[ 2.120, -14.120, 0.110 ],
+							[ 2.120, -14.120, 52.660 ],
+							[ 2.120, -9.880, 0.110 ],
+							[ 2.120, -9.880, 52.660 ],
+							[ 3.000, -12.000, 0.110 ],
+							[ 3.000, -12.000, 52.660 ],
+						]
+					},
+				]
+			},
+			{
+				_class = "PhysicsBodyMarkupList"
+				children =
+				[
+					{
+						_class = "PhysicsBodyMarkup"
+						target_body = ""
+						mass_override = 254.00
+						inertia_scale = 1.0
+						linear_damping = 0.0
+						angular_damping = 0.0
+						use_mass_center_override = false
+						mass_center_override = [ 0.0, 0.0, 0.0 ]
+						gravity_scale = 1.0
+					},
+				]
+			},
+		]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		base_model_name = ""
+	}
+}

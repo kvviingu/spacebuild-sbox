@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/storage/liquid_nitrogen_levy_canister.prefab",
+ "Title": "Liquid Nitrogen Levy Canister",
+ "Description": "Stores liquid nitrogen.",
+ "Category": "Spacebuild Storage",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

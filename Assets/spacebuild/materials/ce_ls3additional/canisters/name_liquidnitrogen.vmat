@@ -1,0 +1,8 @@
+Layer0
+{
+	shader "shaders/complex.shader"
+	TextureColor "spacebuild/materials/ce_ls3additional/canisters/name_liquidnitrogen_color.png"
+	TextureNormal "spacebuild/materials/ce_ls3additional/canisters/name_bump_normal.png"
+	TextureRoughness "[0.7 0.7 0.7 0]"
+	g_flMetalness "0"
+}

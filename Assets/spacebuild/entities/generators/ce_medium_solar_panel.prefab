@@ -1,0 +1,77 @@
+{
+ "RootObject": {
+  "__guid": "3b2ed8af-0366-556c-82eb-8eee374b5f87",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "CE Medium Solar Panel",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbSolarPanel",
+    "__guid": "c37ed922-c5eb-5d10-9429-bab8875061ec",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "CE Medium Solar Panel",
+    "Volume": 1071.0
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "83f4f191-8f6b-5f2b-bd7d-05f188ed3632",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/ce_ls3additional/solar_generator/solar_generator_medium.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "9d155ade-7928-51c6-84ce-db44dc1467c1",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/ce_ls3additional/solar_generator/solar_generator_medium.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "a360fa31-5515-5376-8201-a05fcc6050a2",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

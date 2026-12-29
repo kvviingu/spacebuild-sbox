@@ -1,0 +1,10 @@
+Layer0
+{
+	shader "shaders/complex.shader"
+	TextureColor "spacebuild/materials/map/cliff_color.png"
+	TextureNormal "spacebuild/materials/map/cliff_normal.png"
+	TextureRoughness "spacebuild/materials/map/cliff_rough.png"
+	TextureAmbientOcclusion "spacebuild/materials/map/cliff_ao.png"
+	g_flMetalness "0.0"
+	g_vTexCoordScale "[0.25 0.25]"
+}

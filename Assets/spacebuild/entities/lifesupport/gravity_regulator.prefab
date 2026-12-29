@@ -1,0 +1,77 @@
+{
+ "RootObject": {
+  "__guid": "d6530fd3-8352-543e-803a-e8e474719f0e",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Gravity Regulator",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbGravityRegulator",
+    "__guid": "fb264585-b4b2-5b93-bc75-1c41ffc666ad",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Gravity Regulator",
+    "Volume": 4084
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "6e1c8e79-3214-5f64-af0d-242d4b730d61",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/snakesvx/resource_node_large.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "c44b90d6-1b69-5e9e-b3de-07768b684a88",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/snakesvx/resource_node_large.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "ff85f807-ee93-54fa-b8f4-7f59e413a1be",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

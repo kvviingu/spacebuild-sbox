@@ -1,0 +1,78 @@
+{
+ "RootObject": {
+  "__guid": "271ab71d-3b0b-5abc-87d8-405f8ea50ebf",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "CS Small Curve 4 pipe 128",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbNode",
+    "__guid": "af2b1735-a86e-5ec9-b52a-0fcb1e255887",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "CS Small Curve 4 pipe 128",
+    "Volume": 13777.337,
+    "Range": 128
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "5ed9b7af-135e-5d2a-a6f2-b3c42d16565e",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/chipstiks_ls3_models/pipes/small_res_pipe_curve4_128.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "b71e9e7e-9a5d-5492-8ce1-e18d260a31c5",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/chipstiks_ls3_models/pipes/small_res_pipe_curve4_128.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "e1e7a9be-ad8a-56c4-b581-33b97b6dbb29",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

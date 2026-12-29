@@ -1,0 +1,78 @@
+{
+ "RootObject": {
+  "__guid": "7ab10b7a-3e56-5f22-9da2-14a26899217a",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Liquid Nitrogen Levy Canister",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbLiquidTank",
+    "__guid": "f43bf919-e104-5bd5-baf3-f9fc032bf78f",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Liquid Nitrogen Levy Canister",
+    "Volume": 3398857.0,
+    "Resource": "liquid nitrogen"
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "21944af5-2b62-5b16-b33e-3e296cc9191e",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/lifesupport/storage/cargocanister.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "0314fe54-2ccb-5957-9183-f64354d9db02",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/lifesupport/storage/cargocanister.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "88e08cd0-c371-5cce-b9f8-aaea215bf966",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

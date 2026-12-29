@@ -1,0 +1,15 @@
+Layer0
+{
+	shader "shaders/complex.shader"
+	F_SELF_ILLUM 1
+	TextureSelfIllumMask "spacebuild/materials/map/light_strip_illum.png"
+	g_vSelfIllumTint "[0.72 0.87 1.00 0.000000]"
+	g_flSelfIllumBrightness "-0.6"
+	g_flSelfIllumScale "1.000"
+	g_flSelfIllumAlbedoFactor "0.000"
+	TextureColor "spacebuild/materials/map/light_strip_color.png"
+	TextureNormal "spacebuild/materials/map/light_strip_normal.png"
+	TextureRoughness "[0.6 0.6 0.6 0]"
+	g_flMetalness "0.0"
+	g_vTexCoordScale "[1.0 1.0]"
+}

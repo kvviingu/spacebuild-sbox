@@ -1,0 +1,77 @@
+{
+ "RootObject": {
+  "__guid": "6f8dcb94-d600-5d6f-a500-1f268dc7161b",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Nitrogen Recycler",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbNitrogenRecycler",
+    "__guid": "1ca31a44-7476-50b6-8efa-f8ee7b45ff65",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Nitrogen Recycler",
+    "Volume": 391835.25
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "f7b4ff3f-cd0f-5f5d-a0c4-06dffab7de87",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/chipstiks_ls3_models/nitrogencompressor/nitrogencompressor.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "1150fc39-c94d-511c-a9d9-47197e2627eb",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/chipstiks_ls3_models/nitrogencompressor/nitrogencompressor.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "b5660f07-3c01-5da7-a300-6174ac5bce66",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

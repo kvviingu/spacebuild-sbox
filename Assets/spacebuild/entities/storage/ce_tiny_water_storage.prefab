@@ -1,0 +1,78 @@
+{
+ "RootObject": {
+  "__guid": "dac5f13e-b886-5db6-bed3-c049c2b0ba77",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "CE Tiny Water Storage",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbLiquidTank",
+    "__guid": "2cda31fd-e61a-5617-afec-cb412e3fd912",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "CE Tiny Water Storage",
+    "Volume": 9391.353,
+    "Resource": "water"
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "1ce6991b-41bc-5790-8269-2dcbfbe6c26f",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/ce_ls3additional/resource_tanks/resource_tank_tiny.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "76a28ed5-d8d9-55a7-897a-b8349eb64037",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/ce_ls3additional/resource_tanks/resource_tank_tiny.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "32e25a90-c4f5-570e-a8cc-a297fc371fee",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

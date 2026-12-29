@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/network/entity_valve.prefab",
+ "Title": "Entity Valve",
+ "Description": "Links one device to a node while it's open.",
+ "Category": "Spacebuild Network",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

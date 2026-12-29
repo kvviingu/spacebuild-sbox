@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/storage/water_large_tank_phx.prefab",
+ "Title": "Water Large Tank (Phx)",
+ "Description": "Stores water.",
+ "Category": "Spacebuild Storage",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

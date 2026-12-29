@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/lifesupport/air_hydroponics.prefab",
+ "Title": "Air Hydroponics",
+ "Description": "Turns carbon dioxide into oxygen. Needs water.",
+ "Category": "Spacebuild Life Support",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

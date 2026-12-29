@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/generators/ce_small_circle_solar_panel.prefab",
+ "Title": "CE Small Circle Solar Panel",
+ "Description": "Makes energy from sunlight.",
+ "Category": "Spacebuild Generators",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

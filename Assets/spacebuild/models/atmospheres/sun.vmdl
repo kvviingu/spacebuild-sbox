@@ -1,0 +1,118 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode =
+	{
+		_class = "RootNode"
+		children =
+		[
+			{
+				_class = "MaterialGroupList"
+				children =
+				[
+					{
+						_class = "DefaultMaterialGroup"
+						remaps =
+						[
+							{ from = "shell.vmat" to = "spacebuild/materials/models/atmospheres/sun/shell.vmat" },
+						]
+						use_global_default = false
+						global_default_material = "materials/default.vmat"
+					},
+				]
+			},
+			{
+				_class = "RenderMeshList"
+				children =
+				[
+					{
+						_class = "RenderMeshFile"
+						name = "body"
+						filename = "spacebuild/models/atmospheres/sun.obj"
+						import_translation = [ 0.0, 0.0, 0.0 ]
+						import_rotation = [ 0.0, 0.0, 0.0 ]
+						import_scale = 1.0
+						align_origin_x_type = "None"
+						align_origin_y_type = "None"
+						align_origin_z_type = "None"
+						parent_bone = ""
+						import_filter =
+						{
+							exclude_by_default = false
+							exception_list = [  ]
+						}
+					},
+				]
+			},
+			{
+				_class = "PhysicsShapeList"
+				children =
+				[
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ 243.364, 0.000, 1081.034 ],
+							[ -196.885, -143.045, 1081.034 ],
+							[ -196.885, 143.046, 1081.034 ],
+							[ -122.666, -377.526, 1034.547 ],
+							[ -240.920, -741.478, 787.419 ],
+							[ -405.934, -853.140, 578.990 ],
+							[ 211.101, -649.701, 872.459 ],
+							[ 146.735, -451.603, 1001.192 ],
+							[ 556.363, -235.356, 928.939 ],
+							[ 556.363, 235.357, 928.939 ],
+							[ 685.944, 649.701, 578.990 ],
+							[ 618.990, 735.814, -550.717 ],
+							[ 699.404, 853.140, -104.146 ],
+							[ 892.225, 648.239, -107.616 ],
+							[ 851.856, 618.910, 345.183 ],
+							[ 858.070, 0.000, 701.124 ],
+							[ 804.788, 753.578, 110.888 ],
+							[ 595.257, 928.808, 104.146 ],
+							[ 325.380, 1001.418, -345.182 ],
+							[ 173.056, 928.807, -578.990 ],
+							[ 1067.292, 279.106, 104.146 ],
+							[ 933.274, 231.452, 550.717 ],
+							[ 933.274, -231.452, 550.717 ],
+							[ 685.944, -649.701, 578.990 ],
+							[ 306.268, -942.596, 495.552 ],
+							[ 68.273, -959.119, 550.717 ],
+							[ 64.366, -1101.304, 104.146 ],
+							[ -208.145, -1082.700, 110.888 ],
+							[ 69.648, -1053.749, -335.592 ],
+							[ 173.056, -928.807, -578.990 ],
+							[ 311.768, -517.429, -928.939 ],
+							[ 468.002, -998.267, -110.888 ],
+						]
+					},
+				]
+			},
+			{
+				_class = "PhysicsBodyMarkupList"
+				children =
+				[
+					{
+						_class = "PhysicsBodyMarkup"
+						target_body = ""
+						mass_override = 50.00
+						inertia_scale = 1.0
+						linear_damping = 0.0
+						angular_damping = 0.0
+						use_mass_center_override = false
+						mass_center_override = [ 0.0, 0.0, 0.0 ]
+						gravity_scale = 1.0
+					},
+				]
+			},
+		]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		base_model_name = ""
+	}
+}

@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/generators/medium_wind_generator.prefab",
+ "Title": "Medium Wind Generator",
+ "Description": "Makes energy from wind. Needs an atmosphere.",
+ "Category": "Spacebuild Generators",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

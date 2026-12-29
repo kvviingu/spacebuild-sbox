@@ -1,0 +1,77 @@
+{
+ "RootObject": {
+  "__guid": "76f30111-4fba-5ee5-9a11-0522f05beb97",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "CE Medium Water Pump",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbWaterPump",
+    "__guid": "3c006d53-a6a2-587f-880a-50f41640d982",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "CE Medium Water Pump",
+    "Volume": 22158.109
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "3f9413c4-15df-5133-b26b-6590571c4963",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/ce_ls3additional/water_pump/water_pump.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "68f446ee-27e8-5c87-8dec-87e76b47446a",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/ce_ls3additional/water_pump/water_pump.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "8bb20721-d1af-5cec-86e3-fb427723f682",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

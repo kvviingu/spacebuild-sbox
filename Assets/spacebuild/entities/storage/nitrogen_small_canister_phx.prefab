@@ -1,0 +1,78 @@
+{
+ "RootObject": {
+  "__guid": "b6ad9ffc-eb6e-5807-9ba2-696560012ca6",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Nitrogen Small Canister (Phx)",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbGasTank",
+    "__guid": "15cdcd80-dad1-5fd4-87ac-2497fee81b34",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Nitrogen Small Canister (Phx)",
+    "Volume": 4083.95,
+    "Resource": "nitrogen"
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "bafc5127-54cc-5bdd-9111-177c1b6a0bb7",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": "skin1",
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/props_phx/life_support/canister_small.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "022423c0-06c6-5614-ad8d-b5eb0e2d0e15",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/props_phx/life_support/canister_small.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "fd32419e-8aa9-5c17-b96e-118a47708c5d",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

@@ -1,0 +1,77 @@
+{
+ "RootObject": {
+  "__guid": "59d23327-af36-508b-9b16-b74ef4dafc57",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "CE Huge Energy Storage",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbEnergyCell",
+    "__guid": "0a590303-e11f-5ec4-9743-cf7f79f651e9",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "CE Huge Energy Storage",
+    "Volume": 498299.562
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "5968ec67-ebba-5f8f-bc74-d741e72ed74a",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/ce_ls3additional/energy_cells/energy_cell_huge.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "073b8f25-b2c0-5593-b934-dc52bc40709b",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/ce_ls3additional/energy_cells/energy_cell_huge.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "9c2e6b20-fd6c-51e9-a2b1-01e54c8b2485",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

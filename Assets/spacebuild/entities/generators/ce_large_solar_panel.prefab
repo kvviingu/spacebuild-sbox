@@ -1,0 +1,77 @@
+{
+ "RootObject": {
+  "__guid": "3a4040fb-87e6-5da9-9b6b-d2e7d3abf420",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "CE Large Solar Panel",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbSolarPanel",
+    "__guid": "184bc60b-2661-59e5-9901-686337ea9399",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "CE Large Solar Panel",
+    "Volume": 2757.641
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "2ab3d995-d8fe-585c-8202-53652cade859",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/ce_ls3additional/solar_generator/solar_generator_large.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "1839abda-a851-5013-b6f4-395fca0a4bb7",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/ce_ls3additional/solar_generator/solar_generator_large.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "5ca6bb02-7506-5a56-9cea-2951cc592804",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

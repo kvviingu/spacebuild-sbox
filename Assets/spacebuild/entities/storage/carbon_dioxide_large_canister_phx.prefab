@@ -1,0 +1,78 @@
+{
+ "RootObject": {
+  "__guid": "8db8aed1-0eb6-5811-99d5-dd69a52d42d9",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Carbon Dioxide Large Canister (Phx)",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbGasTank",
+    "__guid": "aed43425-5644-5441-8e03-af6e57721e93",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Carbon Dioxide Large Canister (Phx)",
+    "Volume": 12209.467,
+    "Resource": "carbon dioxide"
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "f800bec0-6b54-5f3c-9372-a6edbd850fcf",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": "skin3",
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/props_phx/life_support/canister_large.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "d48a1fc5-cc63-5808-ba92-c44a47c9752b",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/props_phx/life_support/canister_large.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "37500a3f-f4bb-575f-8356-032bf0b1ce35",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

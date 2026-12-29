@@ -1,0 +1,78 @@
+{
+ "RootObject": {
+  "__guid": "db8a5afc-c123-5f5e-9b1b-15fe764141e2",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "CE Large Nitrogen Storage",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbGasTank",
+    "__guid": "2ead5670-2dff-567a-be34-2bf1161b3271",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "CE Large Nitrogen Storage",
+    "Volume": 44566.562,
+    "Resource": "nitrogen"
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "40b9f4d6-4f02-54fa-a0ee-d84991461ab3",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": "skin4",
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/ce_ls3additional/canisters/canister_large.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "cf44b8f8-f392-53e4-8b23-9af69f8bc0d3",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/ce_ls3additional/canisters/canister_large.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "6e292aad-6149-5a4c-b00b-6ff0aab8ebbc",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

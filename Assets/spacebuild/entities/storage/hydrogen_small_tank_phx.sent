@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/storage/hydrogen_small_tank_phx.prefab",
+ "Title": "Hydrogen Small Tank (Phx)",
+ "Description": "Stores hydrogen.",
+ "Category": "Spacebuild Storage",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

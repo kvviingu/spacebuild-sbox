@@ -1,0 +1,123 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode =
+	{
+		_class = "RootNode"
+		children =
+		[
+			{
+				_class = "MaterialGroupList"
+				children =
+				[
+					{
+						_class = "DefaultMaterialGroup"
+						remaps =
+						[
+							{ from = "tank.vmat" to = "spacebuild/materials/models/chipstiks_ls3_models/nitrogenliquifier/tank.vmat" },
+							{ from = "metal.vmat" to = "spacebuild/materials/models/chipstiks_ls3_models/nitrogenliquifier/metal.vmat" },
+							{ from = "pipe2.vmat" to = "spacebuild/materials/models/chipstiks_ls3_models/nitrogenliquifier/pipe2.vmat" },
+							{ from = "pipe.vmat" to = "spacebuild/materials/models/chipstiks_ls3_models/nitrogenliquifier/pipe.vmat" },
+							{ from = "sign.vmat" to = "spacebuild/materials/models/chipstiks_ls3_models/nitrogenliquifier/sign.vmat" },
+							{ from = "frontvent.vmat" to = "spacebuild/materials/models/chipstiks_ls3_models/nitrogenliquifier/frontvent.vmat" },
+						]
+						use_global_default = false
+						global_default_material = "materials/default.vmat"
+					},
+				]
+			},
+			{
+				_class = "RenderMeshList"
+				children =
+				[
+					{
+						_class = "RenderMeshFile"
+						name = "body"
+						filename = "spacebuild/models/chipstiks_ls3_models/nitrogenliquifier/nitrogenliquifier.obj"
+						import_translation = [ 0.0, 0.0, 0.0 ]
+						import_rotation = [ 0.0, 0.0, 0.0 ]
+						import_scale = 1.0
+						align_origin_x_type = "None"
+						align_origin_y_type = "None"
+						align_origin_z_type = "None"
+						parent_bone = ""
+						import_filter =
+						{
+							exclude_by_default = false
+							exception_list = [  ]
+						}
+					},
+				]
+			},
+			{
+				_class = "PhysicsShapeList"
+				children =
+				[
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -16.210, -12.680, 11.110 ],
+							[ -16.210, 13.760, 14.190 ],
+							[ -13.750, -27.460, -0.080 ],
+							[ -13.750, 26.400, -0.080 ],
+							[ -10.260, -39.660, 22.980 ],
+							[ -9.190, 39.770, 18.120 ],
+							[ -8.160, -37.770, 27.760 ],
+							[ -8.160, 36.110, 27.760 ],
+							[ -5.740, -42.940, 15.230 ],
+							[ -5.250, -44.100, 21.740 ],
+							[ -3.670, -39.660, 30.410 ],
+							[ -2.660, -42.940, 27.740 ],
+							[ -2.660, 41.280, 27.740 ],
+							[ 0.120, -45.080, 20.420 ],
+							[ 0.120, 43.420, 20.420 ],
+							[ 1.060, -42.940, 12.650 ],
+							[ 1.060, 41.280, 12.650 ],
+							[ 1.450, -37.770, 31.410 ],
+							[ 1.450, 36.110, 31.410 ],
+							[ 4.570, -42.940, 26.860 ],
+							[ 4.570, 41.280, 26.860 ],
+							[ 6.190, -39.660, 29.220 ],
+							[ 6.410, 36.110, 29.530 ],
+							[ 7.050, -42.940, 16.780 ],
+							[ 9.710, 39.770, 20.420 ],
+							[ 9.920, -37.770, 25.560 ],
+							[ 9.920, 36.110, 25.560 ],
+							[ 10.810, -39.660, 20.420 ],
+							[ 13.560, -27.460, -0.080 ],
+							[ 13.560, 26.400, -0.080 ],
+							[ 16.900, 5.430, 17.130 ],
+							[ 17.170, -5.690, 14.460 ],
+						]
+					},
+				]
+			},
+			{
+				_class = "PhysicsBodyMarkupList"
+				children =
+				[
+					{
+						_class = "PhysicsBodyMarkup"
+						target_body = ""
+						mass_override = 100.00
+						inertia_scale = 1.0
+						linear_damping = 0.0
+						angular_damping = 0.0
+						use_mass_center_override = false
+						mass_center_override = [ 0.0, 0.0, 0.0 ]
+						gravity_scale = 1.0
+					},
+				]
+			},
+		]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		base_model_name = ""
+	}
+}

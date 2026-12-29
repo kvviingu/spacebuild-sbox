@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/generators/nitrogen_recycler.prefab",
+ "Title": "Nitrogen Recycler",
+ "Description": "Turns liquid nitrogen back into nitrogen.",
+ "Category": "Spacebuild Generators",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

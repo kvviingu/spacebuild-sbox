@@ -1,0 +1,78 @@
+{
+ "RootObject": {
+  "__guid": "ec639ed9-dfd3-5179-b4cb-afa7df49a520",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "CS Small straight pipe 512",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbNode",
+    "__guid": "58e6c9b6-ed88-5f2e-8287-099d60bb553d",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "CS Small straight pipe 512",
+    "Volume": 21310.209,
+    "Range": 512
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "eacb83a2-22f0-5a85-b2cf-a98f2cf454c8",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/chipstiks_ls3_models/pipes/small_res_pipe_straight_512.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "bb627eae-983f-5d50-a749-b571f11335f2",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/chipstiks_ls3_models/pipes/small_res_pipe_straight_512.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "e0dff625-3b8e-5392-b165-66c56a32c4f3",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

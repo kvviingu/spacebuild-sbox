@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/generators/ce_large_nitrogen_compressor.prefab",
+ "Title": "CE Large Nitrogen Compressor",
+ "Description": "Makes nitrogen out of the atmosphere, using energy.",
+ "Category": "Spacebuild Generators",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

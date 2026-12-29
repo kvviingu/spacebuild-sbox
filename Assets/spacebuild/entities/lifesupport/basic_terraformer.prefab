@@ -1,0 +1,77 @@
+{
+ "RootObject": {
+  "__guid": "606f6904-489e-556c-a456-272fbde5b42e",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Basic Terraformer",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbTerraformer",
+    "__guid": "b9f414de-5b82-5315-970d-558be52760aa",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Basic Terraformer",
+    "Volume": 31332.424
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "5282ce74-e04b-57a1-8768-5c3fd3df5019",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/ce_ls3additional/plants/plantfull.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "ed2b8d70-9d83-5bd4-9462-ef43fe8ea226",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/ce_ls3additional/plants/plantfull.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "02866d0f-ae1b-5d2b-bd0f-9476c87d4d04",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

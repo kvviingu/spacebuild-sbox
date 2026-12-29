@@ -1,0 +1,77 @@
+{
+ "RootObject": {
+  "__guid": "fff28109-77ae-5386-bcc7-9fea59af45a0",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "CE Small Energy Storage",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbEnergyCell",
+    "__guid": "e8dc56db-e3d2-5bb9-b521-866103463f26",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "CE Small Energy Storage",
+    "Volume": 5204.496
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "b8fa2f51-35fa-5fb2-a082-98858b327339",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/ce_ls3additional/energy_cells/energy_cell_small.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "3b33ac5d-7997-5ed9-9696-716d1ec6d975",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/ce_ls3additional/energy_cells/energy_cell_small.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "5a057dba-1eca-5103-9faa-e6ab1e19b29f",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

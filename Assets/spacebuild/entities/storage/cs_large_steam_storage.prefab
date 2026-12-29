@@ -1,0 +1,77 @@
+{
+ "RootObject": {
+  "__guid": "adaa5188-1ada-515c-bf9f-69dc89e93024",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "CS Large Steam Storage",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbSteamTank",
+    "__guid": "12e52f24-36ee-5422-a9af-cde761524e78",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "CS Large Steam Storage",
+    "Volume": 14443.926
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "3420eb1b-6e8c-5a57-afbd-881662958a24",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/chipstiks_ls3_models/largesteamtank/largesteamtank.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "f480d793-61b0-576e-8ce7-0e8f4e119172",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/chipstiks_ls3_models/largesteamtank/largesteamtank.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "b2844b00-0544-582e-9ea7-00c70ca7eb21",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

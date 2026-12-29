@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/generators/liquid_nitrogen_recycler.prefab",
+ "Title": "Liquid Nitrogen Recycler",
+ "Description": "Cools hot liquid nitrogen back down.",
+ "Category": "Spacebuild Generators",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

@@ -1,0 +1,77 @@
+{
+ "RootObject": {
+  "__guid": "080ece0b-ab2b-591a-b619-0f7d7a01b2fa",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Levy Resource Cache",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbResourceCache",
+    "__guid": "c11aa457-6894-56c7-bb96-278eb8288247",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Levy Resource Cache",
+    "Volume": 3398857.0
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "b78ea6ad-c746-5d99-94c6-f6258bba1d88",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/lifesupport/storage/cargocanister.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "62633e1f-4b43-5fe3-b7f7-90c8c0b27bf8",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/lifesupport/storage/cargocanister.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "a9bac220-bb65-5418-8e97-3bb1a0aab674",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

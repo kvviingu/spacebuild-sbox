@@ -1,0 +1,78 @@
+{
+ "RootObject": {
+  "__guid": "aa039f69-2449-5cf2-a210-51819086e888",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "CE Small Carbon Dioxide Compressor",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbGasCompressor",
+    "__guid": "7db4f2d2-b829-53aa-aac6-11e670e12164",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "CE Small Carbon Dioxide Compressor",
+    "Volume": 19303.836,
+    "Resource": "carbon dioxide"
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "df69f30a-cb1a-5d53-8dec-f6847f1280fa",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": "skin1",
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/ce_ls3additional/compressor/compressor.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "b69e6091-cc28-583b-93c9-13139e4213fc",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/ce_ls3additional/compressor/compressor.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "a30c51dc-bc73-5c3a-b3a8-6ce8cd222f61",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

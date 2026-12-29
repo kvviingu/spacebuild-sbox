@@ -1,0 +1,422 @@
+{
+  "__guid": "c0b88ab8-5e67-4a43-8433-bb6afe5452b7",
+  "GameObjects": [
+    {
+      "__guid": "12f665f8-acb3-46e0-9be2-e8a6146378f9",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Sun light",
+      "Position": "0,0,2000",
+      "Rotation": "-0.1830127,0.5,0.1830127,0.8365163",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.DirectionalLight",
+          "__guid": "a0c2052f-29c1-4bf2-b480-c5351f2561b5",
+          "__enabled": true,
+          "Flags": 0,
+          "FogMode": "Enabled",
+          "FogStrength": 1,
+          "LightColor": "1.25,1.18,1.07,1",
+          "Shadows": true,
+          "SkyColor": "0.12,0.13,0.17,1"
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "7dfdbbe1-6000-469b-ae55-d983a17cf317",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Space sky",
+      "Position": "0,0,0",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.SkyBox2D",
+          "__guid": "fc350a23-c263-4bc9-aebc-69da9076a591",
+          "__enabled": true,
+          "Flags": 0,
+          "SkyIndirectLighting": true,
+          "SkyMaterial": "spacebuild/materials/sky/starfield.vmat",
+          "Tint": "1,1,1,1"
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "91fe7176-bb3e-4bf9-a6d7-6efa6929f7a5",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "System scene map",
+      "Position": "0,0,0",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "world",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [],
+      "Children": [
+        {
+          "__guid": "1ba80bd7-ab54-4e11-9e77-32f23b1a28b9",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "part0",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "world",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "d6e18a7e-bb97-4fef-8bd5-212b739384c6",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "spacebuild/maps/sb_brushenvtest/part0.vmdl",
+              "RenderType": "On",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            },
+            {
+              "__type": "Sandbox.ModelCollider",
+              "__guid": "1394024f-373d-4374-a13f-599b16258dd3",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "spacebuild/maps/sb_brushenvtest/part0.vmdl",
+              "Static": true,
+              "IsTrigger": false
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "6c636512-6a89-4abe-89b8-c87ce5630c0b",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "part1",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "world",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "a7ee351b-abaa-4282-89e7-816c1cd2c5b0",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "spacebuild/maps/sb_brushenvtest/part1.vmdl",
+              "RenderType": "On",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            },
+            {
+              "__type": "Sandbox.ModelCollider",
+              "__guid": "cf3b65e5-58e4-4bd0-9869-4d97f14d5c67",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "spacebuild/maps/sb_brushenvtest/part1.vmdl",
+              "Static": true,
+              "IsTrigger": false
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "552a81bd-3546-47c4-b0e5-1e9f06d62628",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "part3",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "world",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "f2dd4b15-91e9-46a2-9d74-59e4bd9cede8",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "spacebuild/maps/sb_brushenvtest/part3.vmdl",
+              "RenderType": "On",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            },
+            {
+              "__type": "Sandbox.ModelCollider",
+              "__guid": "dee955c6-6b6e-401f-a42a-842c72035d42",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "spacebuild/maps/sb_brushenvtest/part3.vmdl",
+              "Static": true,
+              "IsTrigger": false
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "58694150-9446-4717-8bfd-a6de0294f03c",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "part4",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "world",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "0bcedf89-1be0-4d71-8f6e-24b9732a5d25",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "spacebuild/maps/sb_brushenvtest/part4.vmdl",
+              "RenderType": "On",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            },
+            {
+              "__type": "Sandbox.ModelCollider",
+              "__guid": "b1f1bef4-e4e0-4b46-817e-f6860a3d3b2f",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "spacebuild/maps/sb_brushenvtest/part4.vmdl",
+              "Static": true,
+              "IsTrigger": false
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "c2289d29-a446-442a-a035-4e12818b7905",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "terrain_testplanet",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "world",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "8b31fd0d-2687-4d5b-b7e3-46035f88ccf7",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "spacebuild/maps/sb_brushenvtest/terrain_testplanet.vmdl",
+              "RenderType": "On",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            },
+            {
+              "__type": "Sandbox.ModelCollider",
+              "__guid": "4b167dc1-6e8d-4454-b716-19e437e0afd1",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "spacebuild/maps/sb_brushenvtest/terrain_testplanet.vmdl",
+              "Static": true,
+              "IsTrigger": false
+            }
+          ],
+          "Children": []
+        }
+      ]
+    },
+    {
+      "__guid": "de65d72e-38c5-407b-9d07-bd80d6298483",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Spawn",
+      "Position": "-1993.16,659.99,641",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.SpawnPoint",
+          "__guid": "f09a95a2-fc77-48cb-9a73-e8d6452b56bd",
+          "__enabled": true,
+          "Flags": 0,
+          "Color": "0.89,0.51,0.05,1"
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "00afb7c1-e6f6-46e3-99eb-8ece789b6553",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "TestPlanet",
+      "Position": "276,-936,48",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "SbPlanet",
+          "__guid": "dd598420-6e37-4da8-b1f4-f71358bbf4c9",
+          "__enabled": true,
+          "Flags": 0,
+          "EnvironmentName": "TestPlanet",
+          "Radius": 750.0,
+          "Gravity": 1.0,
+          "Atmosphere": 1.0,
+          "Pressure": -1.0,
+          "ShadeTemperature": 280.0,
+          "SunTemperature": 300.0,
+          "PlanetFlags": 0,
+          "Oxygen": 25.0,
+          "CarbonDioxide": 25.0,
+          "Nitrogen": 25.0,
+          "Hydrogen": 25.0,
+          "IsCube": false
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "dacb1b11-0e41-4e40-960f-167180c084bc",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Spacebuild rules",
+      "Position": "0,0,0",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "SbRules",
+          "__guid": "5c10b8ed-760a-45f9-9664-569804282890",
+          "__enabled": true,
+          "Flags": 0
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "72008923-6339-4cc9-9c3c-7bfeac8f8be4",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Map lighting",
+      "Position": "0,0,0",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [],
+      "Children": [
+        {
+          "__guid": "dd188402-7f86-451a-aba7-9929a4d8c30d",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Ambient light",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.AmbientLight",
+              "__guid": "7feff377-358c-4020-b356-72def55aec30",
+              "__enabled": true,
+              "Flags": 0,
+              "Color": "0.16,0.18,0.24,1"
+            }
+          ],
+          "Children": []
+        }
+      ]
+    }
+  ],
+  "SceneProperties": {
+    "NetworkInterpolation": true,
+    "TimeScale": 1,
+    "WantsSystemScene": true,
+    "Metadata": {
+      "Title": "Spacebuild: Environment Test"
+    },
+    "NavMesh": {
+      "Enabled": false
+    }
+  },
+  "ResourceVersion": 3,
+  "Title": "Spacebuild: Environment Test",
+  "Description": null,
+  "__references": [],
+  "__version": 3
+}

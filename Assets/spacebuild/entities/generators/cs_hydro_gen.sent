@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/generators/cs_hydro_gen.prefab",
+ "Title": "CS Hydro Gen",
+ "Description": "Makes energy under water.",
+ "Category": "Spacebuild Generators",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

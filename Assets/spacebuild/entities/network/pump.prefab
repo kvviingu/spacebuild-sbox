@@ -1,0 +1,77 @@
+{
+ "RootObject": {
+  "__guid": "d5c03be4-2353-5aaf-8026-42559c275c71",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Pump",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbPump",
+    "__guid": "b8243426-c45a-59ab-bffc-aef656a2dd6f",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Pump",
+    "Volume": 2272.266
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "d17f0e7d-65f1-5501-8894-e4280460f536",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/resourcepump/resourcepump.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "0cc08314-59a8-5141-a4b0-2a7cd90ca14f",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/resourcepump/resourcepump.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "64bc6341-09b4-5749-a517-43472c648a7d",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

@@ -1,0 +1,77 @@
+{
+ "RootObject": {
+  "__guid": "a0ac986e-b9ee-528a-a795-80f6bd10c8f7",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "CE Huge Liquid Nitrogen Compressor",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbNitrogenLiquifier",
+    "__guid": "093220d6-7659-5c6c-a2fb-6d69134921c6",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "CE Huge Liquid Nitrogen Compressor",
+    "Volume": 170377.062
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "184e0fa5-18de-5d2c-b9e4-9c100e0fb39c",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": "skin4",
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/ce_ls3additional/compressor/compressor_huge.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "5479914e-7ebf-5c84-983a-2daceef78410",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/ce_ls3additional/compressor/compressor_huge.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "751a9083-1b9e-5592-8a1c-bfe5928ea999",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

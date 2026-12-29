@@ -1,0 +1,117 @@
+{
+ "RootObject": {
+  "__guid": "c40f21f4-37e2-59a0-95d9-883ba0395d3c",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Medium Wind Generator",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbWindGenerator",
+    "__guid": "e1d043d5-c24a-5c7e-83a6-1f3e3b58407c",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Medium Wind Generator",
+    "Volume": 316209.906
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "14050aa7-bbd4-5cca-bfe1-3e7ddc60472f",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/ls_models/cloudstrifexiii/windmill/windmill_medium.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "2fae1b78-3264-5f95-99f0-2882a3eceec6",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/ls_models/cloudstrifexiii/windmill/windmill_medium.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "f1075e07-a195-5d76-91ad-22060845cd05",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [
+   {
+    "__guid": "8b1c115d-18a0-5238-bdab-a6f74853f7f5",
+    "__version": 2,
+    "Flags": 0,
+    "Name": "rotor0",
+    "Position": "0,0,205.785",
+    "Rotation": "0,0,0,1",
+    "Scale": "1,1,1",
+    "Tags": "",
+    "Enabled": true,
+    "NetworkMode": 2,
+    "NetworkFlags": 0,
+    "NetworkOrphaned": 0,
+    "NetworkTransmit": true,
+    "OwnerTransfer": 1,
+    "Components": [
+     {
+      "__type": "Sandbox.ModelRenderer",
+      "__guid": "93c41ddf-7417-525c-be99-f7259b439a6b",
+      "__enabled": true,
+      "Flags": 0,
+      "BodyGroups": 18446744073709551615,
+      "MaterialGroup": null,
+      "MaterialOverride": null,
+      "Model": "spacebuild/models/ls_models/cloudstrifexiii/windmill/windmill_medium_rotor0.vmdl",
+      "RenderType": "On",
+      "Tint": "1,1,1,1"
+     },
+     {
+      "__type": "SbRotor",
+      "__guid": "89a0f6a5-deb8-5ea9-8ad6-386bcb9661bf",
+      "__enabled": true,
+      "Flags": 0,
+      "Axis": "0,-1,0",
+      "Speed": 360.0
+     }
+    ],
+    "Children": []
+   }
+  ],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

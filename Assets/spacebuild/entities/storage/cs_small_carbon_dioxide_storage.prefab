@@ -1,0 +1,78 @@
+{
+ "RootObject": {
+  "__guid": "c9e6e1b9-ee76-52fd-9e84-7185408e5395",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "CS Small Carbon Dioxide Storage",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbGasTank",
+    "__guid": "be9f7787-44ba-53dd-8723-b0a2974d00b3",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "CS Small Carbon Dioxide Storage",
+    "Volume": 1006.469,
+    "Resource": "carbon dioxide"
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "b262ca13-1eb8-59fd-8d4b-02509075c1a4",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/chipstiks_ls3_models/smallco2tank/smallco2tank.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "94f61b53-131a-59d5-bc68-5c627ece565c",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/chipstiks_ls3_models/smallco2tank/smallco2tank.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "755bc7bd-ea5e-5cd1-9cbf-d07007c8c629",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

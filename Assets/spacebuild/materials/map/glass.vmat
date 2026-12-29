@@ -1,0 +1,12 @@
+Layer0
+{
+	shader "shaders/complex.shader"
+	F_TRANSLUCENT 1
+	F_RENDER_BACKFACES 1
+	TextureTranslucency "[0.28 0.28 0.28 0]"
+	TextureColor "spacebuild/materials/map/glass_color.png"
+	TextureNormal "spacebuild/materials/map/glass_normal.png"
+	TextureRoughness "spacebuild/materials/map/glass_rough.png"
+	g_flMetalness "0.0"
+	g_vTexCoordScale "[0.5 0.5]"
+}

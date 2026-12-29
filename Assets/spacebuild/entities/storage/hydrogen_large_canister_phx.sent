@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/storage/hydrogen_large_canister_phx.prefab",
+ "Title": "Hydrogen Large Canister (Phx)",
+ "Description": "Stores hydrogen.",
+ "Category": "Spacebuild Storage",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

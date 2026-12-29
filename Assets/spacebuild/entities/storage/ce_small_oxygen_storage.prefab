@@ -1,0 +1,78 @@
+{
+ "RootObject": {
+  "__guid": "afded664-f341-583d-8827-0a9ea018a92f",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "CE Small Oxygen Storage",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbGasTank",
+    "__guid": "66cebc68-b9c7-5ed4-9e5a-c56b898f46a2",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "CE Small Oxygen Storage",
+    "Volume": 26522.246,
+    "Resource": "oxygen"
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "7f24b4ad-ac12-5818-959c-ca37ef8ada35",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": "skin1",
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/ce_ls3additional/canisters/canister_small.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "e6dc9e5b-04e2-57a1-bb1c-137d8980fa5d",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/ce_ls3additional/canisters/canister_small.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "6319eda4-d29a-576c-bc06-74521170403b",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

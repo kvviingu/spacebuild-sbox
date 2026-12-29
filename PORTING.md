@@ -1,0 +1,66 @@
+# What was ported
+
+## Entities
+
+| Garry's Mod | Here |
+| --- | --- |
+| `base_sb_planet1`, `base_sb_planet2`, `base_cube_environment` | `SbPlanet` |
+| `base_sb_star1`, `base_sb_star2` | `SbStar` |
+| `base_sb_environment`, `base_rd3_entity` | `SbField`, `SbPart`, `SbDevice` |
+| `base_climate_control`, `base_gravity_control` | `SbClimateRegulator`, `SbGravityRegulator` |
+| `base_air_exchanger`, `base_temperature_exchanger` | `SbAirExchanger`, `SbTemperatureExchanger` |
+| `base_terraformer` | `SbTerraformer` |
+| `generator_energy_*` | `SbFusionReactor`, `SbHydroGenerator`, `SbSolarPanel`, `SbSteamTurbine`, `SbWindGenerator` |
+| `generator_gas`, `generator_gas_o2h_water`, `generator_gas_steam` | `SbGasCompressor`, `SbWaterSplitter`, `SbWaterHeater` |
+| `generator_liquid_water`, `generator_liquid_water2`, `generator_liquid_hvywater`, `generator_liquid_nitrogen` | `SbWaterPump`, `SbFuelCell`, `SbHeavyWaterElectrolyzer`, `SbNitrogenLiquifier` |
+| `generator_ramscoop`, `generator_recycler_*` | `SbRamScoop`, `SbNitrogenRecycler`, `SbLiquidNitrogenRecycler` |
+| `storage_*` | `SbEnergyCell`, `SbGasTank`, `SbSteamTank`, `SbLiquidTank`, `SbResourceCache` |
+| `resource_node`, `rd_pump` | `SbNode`, `SbPump` |
+| `rd_node_valve`, `rd_one_way_valve`, `rd_ent_valve` | `SbNodeValve` (with `OneWay`), `SbEntityValve` |
+| `other_*` | `SbSuitDispenser`, `SbLamp`, `SbProbe`, `SbScreen` |
+| `nature_plant`, `nature_dev_tree` | `SbPlant`, `SbDevTree` |
+
+All 215 menu entries are here, plus the two recyclers and the hot nitrogen tank, which the old menu left out.
+The dev tree and terraformer only show with developer entities switched on.
+
+## Tools
+
+| Garry's Mod | Here |
+| --- | --- |
+| Link, Valve Link, Entity Valve Link | Resource Link |
+| Smart Link | Smart Link |
+| Auto Link | Auto Link |
+| Gravity Plating | Gravity Plating |
+| Resource Debug | Device Repair (also repairs) |
+| The spawner tools | Sandbox's spawn menu |
+
+Wiremod inputs and outputs became Sandbox signals, with the same names where possible.
+
+## Different on purpose
+
+- Solar panels go by the angle to the sun. The original made nothing when a panel lay flat.
+- Storing resources reports what really didn't fit, so gas no longer disappears when a tank fills up.
+- Plants use their temperature ranges in the right order.
+- The liquid nitrogen recycler needs hot liquid nitrogen. The original gave liquid nitrogen for free.
+- Auto Link stays inside the node's range. The original went twice as far.
+- Pasted dupes start with empty tanks. Saves keep them full.
+- A build ignores gravity from its own plating and regulators, so ships don't fall. Players on board still feel it.
+
+## Stand-ins
+
+Some devices used Valve's own Half-Life 2 props, which can't be shipped. These use Spacebuild models instead:
+both air exchangers, both temperature exchangers, climate and gravity regulators, probe, suit dispenser,
+heavy water electrolyzer, the small ram scoops, lamp, spotlight and air hydroponics.
+Half-Life 2 map textures and sounds were replaced too, so the maps keep their layout, but the surfaces, terrain detail
+and lighting are new. Two sliding doors on `sb_binarysystem` are now open doorways.
+
+## Not ported
+
+- The marine player models.
+- The terraformer does nothing, same as the original.
+- Nothing makes hot liquid nitrogen, same as the original.
+
+## Licences
+
+Code, maps and sounds: Apache 2.0, the Spacebuild Development Team (`LICENSE`, `NOTICE`). This is a modified version.
+Models and textures: MIT, from github.com/spacebuild/asset_source_archive (`licenses/`).

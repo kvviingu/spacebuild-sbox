@@ -1,0 +1,78 @@
+{
+ "RootObject": {
+  "__guid": "7797ded8-d011-5f37-8a90-80c4cdce7881",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Heavy Water Small Canister (Phx)",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbLiquidTank",
+    "__guid": "1091fb4b-a833-5cfa-917e-5dd4286bcdba",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Heavy Water Small Canister (Phx)",
+    "Volume": 4083.95,
+    "Resource": "heavy water"
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "b7f8f62b-2abf-5083-bb13-6b5ef382c068",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": "skin6",
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/props_phx/life_support/canister_small.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "54d7f802-b21a-5ac4-b99b-f7722369d82e",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/props_phx/life_support/canister_small.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "c9c51d46-a4f3-5d5f-a880-fcce027cb2c7",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

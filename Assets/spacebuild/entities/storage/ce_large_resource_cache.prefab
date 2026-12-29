@@ -1,0 +1,77 @@
+{
+ "RootObject": {
+  "__guid": "24e50a6f-8ed4-5bb1-aab5-bb6b1a4dae2a",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "CE Large Resource Cache",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbResourceCache",
+    "__guid": "f2b35c52-0b9b-534e-b937-891a7a24fba6",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "CE Large Resource Cache",
+    "Volume": 1182817.75
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "e495b297-073e-52f4-8bb1-e00b2518a514",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/ce_ls3additional/resource_cache/resource_cache_large.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "32e7509b-9934-5c0b-8b21-69bd7d261d34",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/ce_ls3additional/resource_cache/resource_cache_large.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "4fce1222-9508-5a6a-af6b-7f8108d7b27a",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

@@ -1,0 +1,77 @@
+{
+ "RootObject": {
+  "__guid": "a930e2f5-8f67-5b69-a880-57b891bb7a02",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "H2O Splitter Eversmart1",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbWaterSplitter",
+    "__guid": "83858026-1e10-5131-81eb-e8e870a1f293",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "H2O Splitter Eversmart1",
+    "Volume": 24869.178
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "d227ac0c-3a60-505f-ac48-171a0a42f871",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/lifesupport/generators/waterairextractor.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "7214e490-68c2-55e7-8bd6-aa05406c8e60",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/lifesupport/generators/waterairextractor.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "528f1601-5fa8-5c3b-aa29-8a90b27939d0",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

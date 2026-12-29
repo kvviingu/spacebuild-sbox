@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/generators/levy_s_nitrogen_ram_scoop.prefab",
+ "Title": "Levy's Nitrogen Ram Scoop",
+ "Description": "Collects nitrogen while moving fast.",
+ "Category": "Spacebuild Generators",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

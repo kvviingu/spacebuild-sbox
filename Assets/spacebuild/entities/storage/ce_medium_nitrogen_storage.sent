@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/storage/ce_medium_nitrogen_storage.prefab",
+ "Title": "CE Medium Nitrogen Storage",
+ "Description": "Stores nitrogen.",
+ "Category": "Spacebuild Storage",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

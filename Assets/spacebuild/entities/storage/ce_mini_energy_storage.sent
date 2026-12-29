@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/storage/ce_mini_energy_storage.prefab",
+ "Title": "CE Mini Energy Storage",
+ "Description": "Stores energy.",
+ "Category": "Spacebuild Storage",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

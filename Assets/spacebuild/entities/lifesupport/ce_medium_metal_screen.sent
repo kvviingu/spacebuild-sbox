@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/lifesupport/ce_medium_metal_screen.prefab",
+ "Title": "CE Medium Metal Screen",
+ "Description": "Shows what is stored on its network.",
+ "Category": "Spacebuild Life Support",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

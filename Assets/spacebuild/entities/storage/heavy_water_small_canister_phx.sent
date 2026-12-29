@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/storage/heavy_water_small_canister_phx.prefab",
+ "Title": "Heavy Water Small Canister (Phx)",
+ "Description": "Stores heavy water.",
+ "Category": "Spacebuild Storage",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

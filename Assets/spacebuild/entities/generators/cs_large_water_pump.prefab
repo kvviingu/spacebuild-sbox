@@ -1,0 +1,77 @@
+{
+ "RootObject": {
+  "__guid": "ae05dccb-214a-5fc3-9d95-8afe39862e35",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "CS Large Water Pump",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbWaterPump",
+    "__guid": "bfd0cc68-9ece-5f5d-9f75-bf8a3e6d872d",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "CS Large Water Pump",
+    "Volume": 319635.312
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "9042f5b6-fb32-5290-87d1-5b86f16d5224",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/chipstiks_ls3_models/largeh2opump/largeh2opump.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "ca5e3382-b500-530f-a968-ca612a51768f",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/chipstiks_ls3_models/largeh2opump/largeh2opump.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "ffc9ae8a-c687-535b-9e83-eaa477fa4965",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

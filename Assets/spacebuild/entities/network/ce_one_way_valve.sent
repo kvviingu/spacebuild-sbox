@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/network/ce_one_way_valve.prefab",
+ "Title": "CE One-Way Valve",
+ "Description": "Joins two nodes while it's open.",
+ "Category": "Spacebuild Network",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

@@ -1,0 +1,156 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode =
+	{
+		_class = "RootNode"
+		children =
+		[
+			{
+				_class = "MaterialGroupList"
+				children =
+				[
+					{
+						_class = "DefaultMaterialGroup"
+						remaps =
+						[
+							{ from = "metal.vmat" to = "spacebuild/materials/snakesvx/metal.vmat" },
+						]
+						use_global_default = false
+						global_default_material = "materials/default.vmat"
+					},
+				]
+			},
+			{
+				_class = "RenderMeshList"
+				children =
+				[
+					{
+						_class = "RenderMeshFile"
+						name = "body"
+						filename = "spacebuild/models/snakesvx/small_res_pipe_t_128.obj"
+						import_translation = [ 0.0, 0.0, 0.0 ]
+						import_rotation = [ 0.0, 0.0, 0.0 ]
+						import_scale = 1.0
+						align_origin_x_type = "None"
+						align_origin_y_type = "None"
+						align_origin_z_type = "None"
+						parent_bone = ""
+						import_filter =
+						{
+							exclude_by_default = false
+							exception_list = [  ]
+						}
+					},
+				]
+			},
+			{
+				_class = "PhysicsShapeList"
+				children =
+				[
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -2.500, -63.500, 2.500 ],
+							[ -2.500, 63.500, 2.500 ],
+							[ -2.020, -63.500, 1.030 ],
+							[ -2.020, -63.500, 3.970 ],
+							[ -2.020, 63.500, 1.030 ],
+							[ -2.020, 63.500, 3.970 ],
+							[ -0.770, -63.500, 0.120 ],
+							[ -0.770, -63.500, 4.880 ],
+							[ -0.770, 63.500, 0.120 ],
+							[ -0.770, 63.500, 4.880 ],
+							[ 0.770, -63.500, 0.120 ],
+							[ 0.770, -63.500, 4.880 ],
+							[ 0.770, 63.500, 0.120 ],
+							[ 0.770, 63.500, 4.880 ],
+							[ 2.020, -63.500, 1.030 ],
+							[ 2.020, -63.500, 3.970 ],
+							[ 2.020, 63.500, 1.030 ],
+							[ 2.020, 63.500, 3.970 ],
+							[ 2.500, -63.500, 2.500 ],
+							[ 2.500, 63.500, 2.500 ],
+						]
+					},
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ 0.250, -2.500, 2.500 ],
+							[ 0.250, -2.020, 1.030 ],
+							[ 0.250, -2.020, 3.970 ],
+							[ 0.250, -0.770, 0.120 ],
+							[ 0.250, -0.770, 4.880 ],
+							[ 0.250, 0.770, 0.120 ],
+							[ 0.250, 0.770, 4.880 ],
+							[ 0.250, 2.020, 1.030 ],
+							[ 0.250, 2.020, 3.970 ],
+							[ 0.250, 2.500, 2.500 ],
+							[ 24.750, -2.500, 2.500 ],
+							[ 24.750, -2.020, 1.030 ],
+							[ 24.750, -2.020, 3.970 ],
+							[ 24.750, -0.770, 0.120 ],
+							[ 24.750, -0.770, 4.880 ],
+							[ 24.750, 0.770, 0.120 ],
+							[ 24.750, 0.770, 4.880 ],
+							[ 24.750, 2.020, 1.030 ],
+							[ 24.750, 2.020, 3.970 ],
+							[ 24.750, 2.500, 2.500 ],
+						]
+					},
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -17.530, -32.530, 0.120 ],
+							[ -17.530, -32.530, 5.320 ],
+							[ -17.530, 32.470, 0.120 ],
+							[ -17.530, 32.470, 5.320 ],
+							[ 17.470, -32.530, 0.120 ],
+							[ 17.470, -32.530, 5.320 ],
+							[ 17.470, 32.470, 0.120 ],
+							[ 17.470, 32.470, 5.320 ],
+						]
+					},
+				]
+			},
+			{
+				_class = "PhysicsBodyMarkupList"
+				children =
+				[
+					{
+						_class = "PhysicsBodyMarkup"
+						target_body = ""
+						mass_override = 50.00
+						inertia_scale = 1.0
+						linear_damping = 0.0
+						angular_damping = 0.0
+						use_mass_center_override = false
+						mass_center_override = [ 0.0, 0.0, 0.0 ]
+						gravity_scale = 1.0
+					},
+				]
+			},
+		]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		base_model_name = ""
+	}
+}

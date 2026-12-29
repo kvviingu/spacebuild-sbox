@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/generators/ce_small_water_heater.prefab",
+ "Title": "CE Small Water Heater",
+ "Description": "Boils water into steam, using energy.",
+ "Category": "Spacebuild Generators",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

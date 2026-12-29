@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/storage/ce_large_steam_storage.prefab",
+ "Title": "CE Large Steam Storage",
+ "Description": "Stores steam.",
+ "Category": "Spacebuild Storage",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

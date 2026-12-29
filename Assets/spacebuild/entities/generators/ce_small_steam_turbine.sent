@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/generators/ce_small_steam_turbine.prefab",
+ "Title": "CE Small Steam Turbine",
+ "Description": "Turns steam into energy and water.",
+ "Category": "Spacebuild Generators",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

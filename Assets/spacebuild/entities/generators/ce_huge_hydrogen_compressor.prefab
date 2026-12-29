@@ -1,0 +1,78 @@
+{
+ "RootObject": {
+  "__guid": "0be59be2-c90a-51fd-9f6b-c47ad6c15655",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "CE Huge Hydrogen Compressor",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbGasCompressor",
+    "__guid": "506f662a-588a-57af-8cda-ed7cb2e77e0a",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "CE Huge Hydrogen Compressor",
+    "Volume": 170377.062,
+    "Resource": "hydrogen"
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "5266d2e5-39f6-5ef1-a173-9c9d6ce3a4b7",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": "skin2",
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/ce_ls3additional/compressor/compressor_huge.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "02213dc8-0c90-5e79-b130-477b76a8213c",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/ce_ls3additional/compressor/compressor_huge.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "761c67e5-3ca9-579d-a8ba-d9e7ece57645",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

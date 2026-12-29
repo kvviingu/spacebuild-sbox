@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/generators/ce_huge_carbon_dioxide_compressor.prefab",
+ "Title": "CE Huge Carbon Dioxide Compressor",
+ "Description": "Makes carbon dioxide out of the atmosphere, using energy.",
+ "Category": "Spacebuild Generators",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

@@ -1,0 +1,10 @@
+Layer0
+{
+	shader "shaders/complex.shader"
+	TextureColor "spacebuild/materials/map/hull_dark_color.png"
+	TextureNormal "spacebuild/materials/map/hull_dark_normal.png"
+	TextureRoughness "spacebuild/materials/map/hull_dark_rough.png"
+	TextureAmbientOcclusion "spacebuild/materials/map/hull_dark_ao.png"
+	g_flMetalness "0.35"
+	g_vTexCoordScale "[0.5 0.5]"
+}

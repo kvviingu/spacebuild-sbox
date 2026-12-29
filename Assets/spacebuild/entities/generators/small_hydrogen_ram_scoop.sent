@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/generators/small_hydrogen_ram_scoop.prefab",
+ "Title": "Small Hydrogen Ram Scoop",
+ "Description": "Collects hydrogen while moving fast.",
+ "Category": "Spacebuild Generators",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

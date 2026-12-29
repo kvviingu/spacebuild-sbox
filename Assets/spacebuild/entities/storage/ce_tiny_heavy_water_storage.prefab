@@ -1,0 +1,78 @@
+{
+ "RootObject": {
+  "__guid": "09165e20-bdf5-5435-b630-ef93e5ec626b",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "CE Tiny Heavy Water Storage",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbLiquidTank",
+    "__guid": "ad2a83ae-80a2-5a32-b9a3-39e3cab2070d",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "CE Tiny Heavy Water Storage",
+    "Volume": 9391.353,
+    "Resource": "heavy water"
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "1719297d-f6d0-5d87-9e59-3cbc93eadb86",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": "skin1",
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/ce_ls3additional/resource_tanks/resource_tank_tiny.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "b23b17e1-14ba-543c-81f8-7f43011274fb",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/ce_ls3additional/resource_tanks/resource_tank_tiny.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "b5038647-0b87-5aed-abbc-f1d3a20f1a2d",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

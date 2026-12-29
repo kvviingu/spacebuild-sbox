@@ -1,0 +1,77 @@
+{
+ "RootObject": {
+  "__guid": "b0de2647-6130-5b8b-89d4-c35d0f8b8f2e",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Entity Valve",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbEntityValve",
+    "__guid": "ea38be6e-b401-5ea4-8cc7-0c3acfa6688c",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Entity Valve",
+    "Volume": 2272.266
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "d3fff334-952d-5b67-9a03-90f2e88c80ea",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/resourcepump/resourcepump.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "b8653236-f75c-5d43-87d7-3107d10077e2",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/resourcepump/resourcepump.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "9c7d1a06-4a3a-590d-81b3-26313809c706",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

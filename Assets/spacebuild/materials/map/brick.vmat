@@ -1,0 +1,10 @@
+Layer0
+{
+	shader "shaders/complex.shader"
+	TextureColor "spacebuild/materials/map/brick_color.png"
+	TextureNormal "spacebuild/materials/map/brick_normal.png"
+	TextureRoughness "spacebuild/materials/map/brick_rough.png"
+	TextureAmbientOcclusion "spacebuild/materials/map/brick_ao.png"
+	g_flMetalness "0.0"
+	g_vTexCoordScale "[1.0 1.0]"
+}

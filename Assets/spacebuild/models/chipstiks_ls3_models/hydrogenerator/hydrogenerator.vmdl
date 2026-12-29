@@ -1,0 +1,122 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode =
+	{
+		_class = "RootNode"
+		children =
+		[
+			{
+				_class = "MaterialGroupList"
+				children =
+				[
+					{
+						_class = "DefaultMaterialGroup"
+						remaps =
+						[
+							{ from = "metal.vmat" to = "spacebuild/materials/models/chipstiks_ls3_models/hydrogenerator/metal.vmat" },
+							{ from = "pipe.vmat" to = "spacebuild/materials/models/chipstiks_ls3_models/hydrogenerator/pipe.vmat" },
+							{ from = "frontpipes.vmat" to = "spacebuild/materials/models/chipstiks_ls3_models/hydrogenerator/frontpipes.vmat" },
+							{ from = "pipe2.vmat" to = "spacebuild/materials/models/chipstiks_ls3_models/hydrogenerator/pipe2.vmat" },
+							{ from = "tank.vmat" to = "spacebuild/materials/models/chipstiks_ls3_models/hydrogenerator/tank.vmat" },
+						]
+						use_global_default = false
+						global_default_material = "materials/default.vmat"
+					},
+				]
+			},
+			{
+				_class = "RenderMeshList"
+				children =
+				[
+					{
+						_class = "RenderMeshFile"
+						name = "body"
+						filename = "spacebuild/models/chipstiks_ls3_models/hydrogenerator/hydrogenerator.obj"
+						import_translation = [ 0.0, 0.0, 0.0 ]
+						import_rotation = [ 0.0, 0.0, 0.0 ]
+						import_scale = 1.0
+						align_origin_x_type = "None"
+						align_origin_y_type = "None"
+						align_origin_z_type = "None"
+						parent_bone = ""
+						import_filter =
+						{
+							exclude_by_default = false
+							exception_list = [  ]
+						}
+					},
+				]
+			},
+			{
+				_class = "PhysicsShapeList"
+				children =
+				[
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -26.590, 0.000, -0.130 ],
+							[ -25.920, 5.920, -0.130 ],
+							[ -23.950, -11.540, -0.130 ],
+							[ -20.850, 16.630, -0.130 ],
+							[ -18.690, 1.100, 41.840 ],
+							[ -17.030, -7.580, 42.160 ],
+							[ -17.030, 7.580, 42.160 ],
+							[ -16.580, -20.790, -0.130 ],
+							[ -13.990, -12.440, 41.840 ],
+							[ -12.470, 13.850, 42.160 ],
+							[ -11.540, 23.950, -0.130 ],
+							[ -9.320, -16.150, 42.160 ],
+							[ -5.920, -25.920, -0.130 ],
+							[ -2.800, 0.000, 46.060 ],
+							[ -1.950, -18.540, 42.160 ],
+							[ -1.150, 18.690, 41.840 ],
+							[ 0.000, -26.590, -0.130 ],
+							[ 0.000, 26.590, -0.130 ],
+							[ 5.760, -17.730, 42.160 ],
+							[ 5.760, 17.730, 42.160 ],
+							[ 5.920, -25.920, -0.130 ],
+							[ 11.540, 23.950, -0.130 ],
+							[ 12.470, -13.850, 42.160 ],
+							[ 12.470, 13.850, 42.160 ],
+							[ 16.580, -20.790, -0.130 ],
+							[ 16.580, 20.790, -0.130 ],
+							[ 17.030, -7.580, 42.160 ],
+							[ 17.030, 7.580, 42.160 ],
+							[ 18.640, 0.000, 42.160 ],
+							[ 23.950, -11.540, -0.130 ],
+							[ 23.950, 11.540, -0.130 ],
+							[ 26.590, 0.000, -0.130 ],
+						]
+					},
+				]
+			},
+			{
+				_class = "PhysicsBodyMarkupList"
+				children =
+				[
+					{
+						_class = "PhysicsBodyMarkup"
+						target_body = ""
+						mass_override = 200.00
+						inertia_scale = 1.0
+						linear_damping = 0.0
+						angular_damping = 0.0
+						use_mass_center_override = false
+						mass_center_override = [ 0.0, 0.0, 0.0 ]
+						gravity_scale = 1.0
+					},
+				]
+			},
+		]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		base_model_name = ""
+	}
+}

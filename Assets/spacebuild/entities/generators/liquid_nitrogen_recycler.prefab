@@ -1,0 +1,77 @@
+{
+ "RootObject": {
+  "__guid": "1d845ce6-d03b-5d6e-8d34-4daa2e764600",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Liquid Nitrogen Recycler",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbLiquidNitrogenRecycler",
+    "__guid": "f1ad09b6-c973-5967-9123-72f7dcd2e015",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Liquid Nitrogen Recycler",
+    "Volume": 59315.988
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "c3bf8ec5-dbf7-5906-ab47-08f125455607",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/chipstiks_ls3_models/nitrogenliquifier/nitrogenliquifier.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "749ada4a-ebe6-5c18-9531-e8269c96b690",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/chipstiks_ls3_models/nitrogenliquifier/nitrogenliquifier.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "1aa97b48-115a-517a-98f7-983aa64eefaa",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

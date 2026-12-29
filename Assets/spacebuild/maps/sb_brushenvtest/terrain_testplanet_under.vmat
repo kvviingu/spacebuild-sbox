@@ -1,0 +1,24 @@
+Layer0
+{
+	shader "shaders/blendable.shader"
+	F_MULTIBLEND 2
+	TextureColorA "spacebuild/materials/map/rock_color.png"
+	TextureNormalA "spacebuild/materials/map/rock_normal.png"
+	TextureRoughnessA "spacebuild/materials/map/rock_rough.png"
+	TextureAmbientOcclusionA "spacebuild/materials/map/rock_ao.png"
+	TextureColorB "spacebuild/materials/map/cliff_color.png"
+	TextureNormalB "spacebuild/materials/map/cliff_normal.png"
+	TextureRoughnessB "spacebuild/materials/map/cliff_rough.png"
+	TextureAmbientOcclusionB "spacebuild/materials/map/cliff_ao.png"
+	TextureBlendMaskB "spacebuild/maps/sb_brushenvtest/terrain_blendmask.png"
+	g_flBlendSoftnessB "0.6"
+	g_vTexCoordScale2 "[0.56 0.56]"
+	g_flTintColorB "[1.35 1.3 1.24 0]"
+	TextureColorC "spacebuild/materials/map/mud_color.png"
+	TextureNormalC "spacebuild/materials/map/mud_normal.png"
+	TextureRoughnessC "spacebuild/materials/map/mud_rough.png"
+	TextureAmbientOcclusionC "spacebuild/materials/map/mud_ao.png"
+	TextureBlendMaskC "spacebuild/maps/sb_brushenvtest/terrain_blendmask.png"
+	g_flBlendSoftnessC "0.6"
+	g_vTexCoordScale3 "[0.87 0.87]"
+}

@@ -1,0 +1,77 @@
+{
+ "RootObject": {
+  "__guid": "b98bfa21-5c38-5601-adc6-df93a048642e",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Hydrogen Fuel Cell Eversmart1",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbFuelCell",
+    "__guid": "f380dac7-b592-556c-83ca-919cfbd0351b",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Hydrogen Fuel Cell Eversmart1",
+    "Volume": 24869.178
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "8ea53285-ffce-5e9c-a51e-df48165ce689",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/lifesupport/generators/waterairextractor.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "06378295-2d51-520a-a9d7-a6f522acb313",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/lifesupport/generators/waterairextractor.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "190cc80f-ff0b-5f83-a12b-2fd764ae839e",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

@@ -1,0 +1,78 @@
+{
+ "RootObject": {
+  "__guid": "cb0d01df-8e94-59b5-868b-04c1b7b45d80",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "CS Large Oxygen Storage",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbGasTank",
+    "__guid": "1e073942-f6b0-590a-b549-f6d2a59f1184",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "CS Large Oxygen Storage",
+    "Volume": 14443.926,
+    "Resource": "oxygen"
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "20a74f34-3ae7-5994-a663-393a43853a66",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/chipstiks_ls3_models/largeoxygentank/largeoxygentank.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "3db158ae-1e73-5d64-9a1c-2da635c79738",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/chipstiks_ls3_models/largeoxygentank/largeoxygentank.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "e4b6cb39-3642-58de-a224-97f992ff661d",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

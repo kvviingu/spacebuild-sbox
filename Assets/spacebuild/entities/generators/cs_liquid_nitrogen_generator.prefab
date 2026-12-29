@@ -1,0 +1,77 @@
+{
+ "RootObject": {
+  "__guid": "ed2ae8f3-0f22-5ee6-a748-c7f14f9a72a9",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "CS Liquid Nitrogen Generator",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbNitrogenLiquifier",
+    "__guid": "a9c64296-7090-5df9-a35a-8940f75469b1",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "CS Liquid Nitrogen Generator",
+    "Volume": 391835.25
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "4f54a646-0998-5eb9-b089-2ce121d4dcc0",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/chipstiks_ls3_models/oxygencompressor/oxygencompressor.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "34e5389c-9d77-5d1b-93e8-d401692ec48e",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/chipstiks_ls3_models/oxygencompressor/oxygencompressor.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "fa910177-6a4b-5308-804d-3348f5454f3f",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

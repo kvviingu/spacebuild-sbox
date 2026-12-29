@@ -1,0 +1,11 @@
+Layer0
+{
+	shader "shaders/complex.shader"
+	F_SELF_ILLUM 1
+	TextureColor "spacebuild/materials/phoenix_storms/life_support/generator_light_color.png"
+	TextureNormal "spacebuild/materials/phoenix_storms/life_support/generator_light_normal_normal.png"
+	TextureRoughness "[0.35 0.35 0.35 0]"
+	g_flMetalness "0.4"
+	TextureSelfIllumMask "spacebuild/materials/phoenix_storms/life_support/generator_light_glow.png"
+	g_flSelfIllumScale "1.5"
+}

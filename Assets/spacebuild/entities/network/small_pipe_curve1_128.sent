@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/network/small_pipe_curve1_128.prefab",
+ "Title": "Small Pipe curve1 128",
+ "Description": "Link devices to this so they share resources.",
+ "Category": "Spacebuild Network",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

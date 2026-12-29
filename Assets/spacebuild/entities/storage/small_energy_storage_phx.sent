@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/storage/small_energy_storage_phx.prefab",
+ "Title": "Small Energy Storage (Phx)",
+ "Description": "Stores energy.",
+ "Category": "Spacebuild Storage",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

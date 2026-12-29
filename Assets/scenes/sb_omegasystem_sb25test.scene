@@ -1,0 +1,808 @@
+{
+  "__guid": "5f89092c-ca4e-48d6-98db-d38ac95a61d4",
+  "GameObjects": [
+    {
+      "__guid": "a3192c3a-9fa6-4e97-b100-3885208f1100",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Sun light",
+      "Position": "0,0,2000",
+      "Rotation": "-0.1830127,0.5,0.1830127,0.8365163",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.DirectionalLight",
+          "__guid": "7f931e1b-c397-49c8-ad2b-ed74bde9df82",
+          "__enabled": true,
+          "Flags": 0,
+          "FogMode": "Enabled",
+          "FogStrength": 1,
+          "LightColor": "1.25,1.18,1.07,1",
+          "Shadows": true,
+          "SkyColor": "0.12,0.13,0.17,1"
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "6ff8cec6-dda2-44c0-961e-c06742016593",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Space sky",
+      "Position": "0,0,0",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.SkyBox2D",
+          "__guid": "617bffdb-ec90-4b1d-8c2c-57e793115f72",
+          "__enabled": true,
+          "Flags": 0,
+          "SkyIndirectLighting": true,
+          "SkyMaterial": "spacebuild/materials/sky/starfield.vmat",
+          "Tint": "1,1,1,1"
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "ecd5d7b3-7066-434c-8650-6597d3476626",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "System scene map",
+      "Position": "0,0,0",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "world",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [],
+      "Children": [
+        {
+          "__guid": "37babdff-4c06-4e06-86e3-e25bcaf35c2e",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "part4",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "world",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "2771f1ef-a634-437b-9afc-97ba3de78e72",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "spacebuild/maps/sb_omegasystem_sb25test/part4.vmdl",
+              "RenderType": "On",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            },
+            {
+              "__type": "Sandbox.ModelCollider",
+              "__guid": "85b4342b-2ec7-4c4b-bb12-dfe40eb917fb",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "spacebuild/maps/sb_omegasystem_sb25test/part4.vmdl",
+              "Static": true,
+              "IsTrigger": false
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "966391a3-38d3-449b-ad76-fd70a9cdc2f3",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "part5",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "world",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "55aaaf19-1dce-4f30-9e23-e4549d789b5c",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "spacebuild/maps/sb_omegasystem_sb25test/part5.vmdl",
+              "RenderType": "On",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            },
+            {
+              "__type": "Sandbox.ModelCollider",
+              "__guid": "1986dc6b-85ea-4dae-8b2e-4ff663736b5a",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "spacebuild/maps/sb_omegasystem_sb25test/part5.vmdl",
+              "Static": true,
+              "IsTrigger": false
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "0155be99-3c8c-47e1-bfb5-7a20474e3876",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "water",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "3f77847f-9643-4042-9e38-490dc26705c5",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "spacebuild/maps/sb_omegasystem_sb25test/water.vmdl",
+              "RenderType": "Off",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "c8bccc7f-b5b6-4cda-b0de-e5e0073c971c",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "terrain_planet1",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "world",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "f88b8628-8b7e-4cfe-aa46-d62985c34b49",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "spacebuild/maps/sb_omegasystem_sb25test/terrain_planet1.vmdl",
+              "RenderType": "On",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            },
+            {
+              "__type": "Sandbox.ModelCollider",
+              "__guid": "eea04c35-8a0e-43de-9ba3-5710859ee696",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "spacebuild/maps/sb_omegasystem_sb25test/terrain_planet1.vmdl",
+              "Static": true,
+              "IsTrigger": false
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "52d5078c-2fb9-4d38-9403-56ab27877e37",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "terrain_planet2",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "world",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "09ccb883-1b9e-4897-9f3a-812caf38a4ae",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "spacebuild/maps/sb_omegasystem_sb25test/terrain_planet2.vmdl",
+              "RenderType": "On",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            },
+            {
+              "__type": "Sandbox.ModelCollider",
+              "__guid": "135a5bee-ca1c-4df6-83e2-b26304dbec04",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "spacebuild/maps/sb_omegasystem_sb25test/terrain_planet2.vmdl",
+              "Static": true,
+              "IsTrigger": false
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "d217a6c4-1adc-49e1-9002-f9a3768726bc",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "detail_omega",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "world",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "31358b75-5e7a-47f4-8199-0142b6c43479",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "spacebuild/maps/sb_omegasystem_sb25test/detail_omega.vmdl",
+              "RenderType": "On",
+              "Tint": "1,1,1,1",
+              "BodyGroups": 18446744073709551615
+            },
+            {
+              "__type": "Sandbox.ModelCollider",
+              "__guid": "198fb3f4-c8e5-4c72-b15b-effb3cda33ec",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": "spacebuild/maps/sb_omegasystem_sb25test/detail_omega.vmdl",
+              "Static": true,
+              "IsTrigger": false
+            }
+          ],
+          "Children": []
+        }
+      ]
+    },
+    {
+      "__guid": "72ce94be-7965-4e7f-b2f9-f5614b1def32",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Water volume",
+      "Position": "7626.5,7348,-9296",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "water",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "4c20472e-7700-4b0f-b3df-45b5c0a77d19",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,0,0",
+          "IsTrigger": true,
+          "Static": true,
+          "Scale": "4065,3880,534"
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "0d5929a5-d564-4ca7-9ec6-eb0e1139dbe1",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Planet",
+      "Position": "-11491,-11085.8,-7104",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "SbPlanet",
+          "__guid": "9d66c544-65f5-48a7-a048-9ec724703ecf",
+          "__enabled": true,
+          "Flags": 0,
+          "EnvironmentName": "Planet",
+          "Radius": 4500.0,
+          "Gravity": 1.4,
+          "Atmosphere": 1.0,
+          "Pressure": -1,
+          "ShadeTemperature": 315.0,
+          "SunTemperature": 540.0,
+          "PlanetFlags": 0,
+          "Oxygen": 0.0,
+          "CarbonDioxide": 56.0,
+          "Nitrogen": 10.0,
+          "Hydrogen": 34.0,
+          "IsCube": false
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "9fc4dc2f-7b23-4bf5-93e0-0e6dae278837",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Planet",
+      "Position": "7925,7654,-8896",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "SbPlanet",
+          "__guid": "2d9cd750-c24d-4f0c-914c-f447781bba02",
+          "__enabled": true,
+          "Flags": 0,
+          "EnvironmentName": "Planet",
+          "Radius": 6800.0,
+          "Gravity": 1.0,
+          "Atmosphere": 1.0,
+          "Pressure": -1,
+          "ShadeTemperature": 288.0,
+          "SunTemperature": 288.0,
+          "PlanetFlags": 0,
+          "Oxygen": 56.0,
+          "CarbonDioxide": 26.0,
+          "Nitrogen": 10.0,
+          "Hydrogen": 8.0,
+          "IsCube": false
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "a5ac9072-8be4-4012-8a9f-a2a605a35110",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Spawn",
+      "Position": "10161,6982,-8863",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.SpawnPoint",
+          "__guid": "b06d3321-3f92-4d70-a046-c79aa5cd3ef0",
+          "__enabled": true,
+          "Flags": 0,
+          "Color": "0.89,0.51,0.05,1"
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "0250a276-b8a6-4958-b428-bfbabe3516cd",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Spacebuild rules",
+      "Position": "0,0,0",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "SbRules",
+          "__guid": "40cd0ac7-0358-4222-ae94-a7a31f0e4c7b",
+          "__enabled": true,
+          "Flags": 0
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "0b95a4b7-1153-49e5-87b1-7d1a5824d6a4",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Map lighting",
+      "Position": "0,0,0",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [],
+      "Children": [
+        {
+          "__guid": "14c2774a-a1d1-4449-8a86-8a01aaa4cc4f",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Ambient light",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.AmbientLight",
+              "__guid": "65601a66-de45-4cec-8380-4acd4ae58b70",
+              "__enabled": true,
+              "Flags": 0,
+              "Color": "0.16,0.18,0.24,1"
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "4dd1ec80-8831-4888-8494-3e76bb71de82",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "building wall lamp",
+          "Position": "10300,7168,-8640",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.PointLight",
+              "__guid": "a56a32e7-5b8c-41cc-a0e7-a40ff51d3a31",
+              "__enabled": true,
+              "Flags": 0,
+              "LightColor": "3.2,2.3,1.35,1",
+              "Radius": 520,
+              "Shadows": false,
+              "FogMode": "Disabled"
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "96d9a189-2bd3-4a04-a037-dcbdd0279906",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "building wall lamp",
+          "Position": "10300,7884,-8640",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.PointLight",
+              "__guid": "9c05bf25-8fb1-41f6-a8d7-fb39ed387ab8",
+              "__enabled": true,
+              "Flags": 0,
+              "LightColor": "3.2,2.3,1.35,1",
+              "Radius": 520,
+              "Shadows": false,
+              "FogMode": "Disabled"
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "3754a2e6-bfb9-4d0a-814b-b34dd03fcbe2",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "building wall lamp",
+          "Position": "10750,7168,-8640",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.PointLight",
+              "__guid": "502fb37b-9b65-4b2d-ac10-74c5d32ff122",
+              "__enabled": true,
+              "Flags": 0,
+              "LightColor": "3.2,2.3,1.35,1",
+              "Radius": 520,
+              "Shadows": false,
+              "FogMode": "Disabled"
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "04f43090-a99b-4f91-ad57-8cd048309ea8",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "building wall lamp",
+          "Position": "10750,7884,-8640",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.PointLight",
+              "__guid": "b0bfe0b0-fd45-4d0b-9a16-3cda10a71214",
+              "__enabled": true,
+              "Flags": 0,
+              "LightColor": "3.2,2.3,1.35,1",
+              "Radius": 520,
+              "Shadows": false,
+              "FogMode": "Disabled"
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "dfa8127e-e7bf-4c82-9206-471a50b88e48",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "building interior",
+          "Position": "10250,7526,-8690",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.PointLight",
+              "__guid": "31843283-48f6-4e5a-ad29-1365b149be29",
+              "__enabled": true,
+              "Flags": 0,
+              "LightColor": "2.2,2.3,2.5,1",
+              "Radius": 620,
+              "Shadows": false,
+              "FogMode": "Disabled"
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "c0da6e3a-088d-4700-a37d-e419a44d2016",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "building interior",
+          "Position": "10800,7526,-8690",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.PointLight",
+              "__guid": "7f3cdfe5-a551-427a-a91f-ce67a22b41b2",
+              "__enabled": true,
+              "Flags": 0,
+              "LightColor": "2.2,2.3,2.5,1",
+              "Radius": 620,
+              "Shadows": false,
+              "FogMode": "Disabled"
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "b9673f3e-c5f8-488f-a25a-eae8aa1261a2",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "runway light",
+          "Position": "10105,6200,-8814",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.PointLight",
+              "__guid": "e6b41e6b-6027-454f-9965-90335f5b1d4b",
+              "__enabled": true,
+              "Flags": 0,
+              "LightColor": "1.7,2.2,3,1",
+              "Radius": 420,
+              "Shadows": false,
+              "FogMode": "Disabled"
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "ab85da7a-6c00-4842-b8e4-0ec14123fd9b",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "runway light",
+          "Position": "10982,6200,-8814",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.PointLight",
+              "__guid": "d4321850-3b76-4f99-9426-7d4759b461c3",
+              "__enabled": true,
+              "Flags": 0,
+              "LightColor": "1.7,2.2,3,1",
+              "Radius": 420,
+              "Shadows": false,
+              "FogMode": "Disabled"
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "afc29681-eb47-4f2a-9838-fc3b323016cd",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "runway light",
+          "Position": "10105,8900,-8814",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.PointLight",
+              "__guid": "f92c3da4-40c4-4108-85b8-cbf501f3b09c",
+              "__enabled": true,
+              "Flags": 0,
+              "LightColor": "1.7,2.2,3,1",
+              "Radius": 420,
+              "Shadows": false,
+              "FogMode": "Disabled"
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "b6f3ea26-05e5-4f57-ab30-f0dd6cea3325",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "runway light",
+          "Position": "10982,8900,-8814",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.PointLight",
+              "__guid": "6f5c951a-8233-4f35-a880-69fce818b81a",
+              "__enabled": true,
+              "Flags": 0,
+              "LightColor": "1.7,2.2,3,1",
+              "Radius": 420,
+              "Shadows": false,
+              "FogMode": "Disabled"
+            }
+          ],
+          "Children": []
+        }
+      ]
+    }
+  ],
+  "SceneProperties": {
+    "NetworkInterpolation": true,
+    "TimeScale": 1,
+    "WantsSystemScene": true,
+    "Metadata": {
+      "Title": "Spacebuild: Omega System"
+    },
+    "NavMesh": {
+      "Enabled": false
+    }
+  },
+  "ResourceVersion": 3,
+  "Title": "Spacebuild: Omega System",
+  "Description": null,
+  "__references": [],
+  "__version": 3
+}

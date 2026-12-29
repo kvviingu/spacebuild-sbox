@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/generators/cs_large_water_pump.prefab",
+ "Title": "CS Large Water Pump",
+ "Description": "Pumps water, using energy. Has to be under water.",
+ "Category": "Spacebuild Generators",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

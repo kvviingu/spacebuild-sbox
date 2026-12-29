@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/storage/liquid_nitrogen_medium_tank_phx.prefab",
+ "Title": "Liquid Nitrogen Medium Tank (Phx)",
+ "Description": "Stores liquid nitrogen.",
+ "Category": "Spacebuild Storage",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

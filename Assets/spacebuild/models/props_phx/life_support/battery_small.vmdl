@@ -1,0 +1,114 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode =
+	{
+		_class = "RootNode"
+		children =
+		[
+			{
+				_class = "MaterialGroupList"
+				children =
+				[
+					{
+						_class = "DefaultMaterialGroup"
+						remaps =
+						[
+							{ from = "canister_valve.vmat" to = "spacebuild/materials/phoenix_storms/life_support/canister_valve.vmat" },
+							{ from = "small_battery.vmat" to = "spacebuild/materials/phoenix_storms/life_support/small_battery.vmat" },
+							{ from = "battery_label2.vmat" to = "spacebuild/materials/phoenix_storms/life_support/battery_label2.vmat" },
+							{ from = "black_border.vmat" to = "spacebuild/materials/phoenix_storms/life_support/black_border.vmat" },
+							{ from = "fsd_logo.vmat" to = "spacebuild/materials/phoenix_storms/life_support/fsd_logo.vmat" },
+							{ from = "panel_small_back.vmat" to = "spacebuild/materials/phoenix_storms/life_support/panel_small_back.vmat" },
+							{ from = "tank_truss.vmat" to = "spacebuild/materials/phoenix_storms/life_support/tank_truss.vmat" },
+						]
+						use_global_default = false
+						global_default_material = "materials/default.vmat"
+					},
+				]
+			},
+			{
+				_class = "RenderMeshList"
+				children =
+				[
+					{
+						_class = "RenderMeshFile"
+						name = "body"
+						filename = "spacebuild/models/props_phx/life_support/battery_small.obj"
+						import_translation = [ 0.0, 0.0, 0.0 ]
+						import_rotation = [ 0.0, 0.0, 0.0 ]
+						import_scale = 1.0
+						align_origin_x_type = "None"
+						align_origin_y_type = "None"
+						align_origin_z_type = "None"
+						parent_bone = ""
+						import_filter =
+						{
+							exclude_by_default = false
+							exception_list = [  ]
+						}
+					},
+				]
+			},
+			{
+				_class = "PhysicsShapeList"
+				children =
+				[
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -11.010, -7.190, 0.070 ],
+							[ -11.010, -7.190, 17.600 ],
+							[ -11.010, -6.350, 18.750 ],
+							[ -11.010, -4.770, 19.680 ],
+							[ -11.010, -2.650, 20.290 ],
+							[ -11.010, -0.240, 20.510 ],
+							[ -11.010, 2.180, 20.290 ],
+							[ -11.010, 4.300, 19.680 ],
+							[ -11.010, 5.880, 18.750 ],
+							[ -11.010, 6.720, 0.090 ],
+							[ -11.010, 6.720, 17.600 ],
+							[ 11.020, -7.190, 0.070 ],
+							[ 11.020, -7.190, 17.600 ],
+							[ 11.020, -6.350, 18.750 ],
+							[ 11.020, -4.770, 19.680 ],
+							[ 11.020, -2.650, 20.290 ],
+							[ 11.020, -0.240, 20.510 ],
+							[ 11.020, 2.180, 20.290 ],
+							[ 11.020, 4.300, 19.680 ],
+							[ 11.020, 5.880, 18.750 ],
+							[ 11.020, 6.720, 0.090 ],
+							[ 11.020, 6.720, 17.600 ],
+						]
+					},
+				]
+			},
+			{
+				_class = "PhysicsBodyMarkupList"
+				children =
+				[
+					{
+						_class = "PhysicsBodyMarkup"
+						target_body = ""
+						mass_override = 10.00
+						inertia_scale = 1.0
+						linear_damping = 0.0
+						angular_damping = 0.0
+						use_mass_center_override = false
+						mass_center_override = [ 0.0, 0.0, 0.0 ]
+						gravity_scale = 1.0
+					},
+				]
+			},
+		]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		base_model_name = ""
+	}
+}

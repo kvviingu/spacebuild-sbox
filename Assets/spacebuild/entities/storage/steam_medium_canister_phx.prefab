@@ -1,0 +1,77 @@
+{
+ "RootObject": {
+  "__guid": "3d551486-137b-5da9-9387-d189c1ffc750",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Steam Medium Canister (Phx)",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbSteamTank",
+    "__guid": "032771ce-723a-5217-b477-2f31174a00c1",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Steam Medium Canister (Phx)",
+    "Volume": 7334.135
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "285a1ec5-2696-5d1e-b75b-0d0241795c15",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": "skin5",
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/props_phx/life_support/canister_medium.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "847ef4de-ce95-585b-92a4-96d3d7fc011f",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/props_phx/life_support/canister_medium.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "ebaccead-15d0-5c6a-b11f-d29568af1609",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

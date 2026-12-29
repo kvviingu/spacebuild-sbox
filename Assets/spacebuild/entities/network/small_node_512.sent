@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/network/small_node_512.prefab",
+ "Title": "Small node 512",
+ "Description": "Link devices to this so they share resources.",
+ "Category": "Spacebuild Network",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

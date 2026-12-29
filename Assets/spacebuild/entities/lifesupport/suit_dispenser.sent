@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/lifesupport/suit_dispenser.prefab",
+ "Title": "Suit Dispenser",
+ "Description": "Refills your suit with air, energy and coolant.",
+ "Category": "Spacebuild Life Support",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

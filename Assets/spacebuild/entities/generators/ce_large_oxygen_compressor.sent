@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/generators/ce_large_oxygen_compressor.prefab",
+ "Title": "CE Large Oxygen Compressor",
+ "Description": "Makes oxygen out of the atmosphere, using energy.",
+ "Category": "Spacebuild Generators",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

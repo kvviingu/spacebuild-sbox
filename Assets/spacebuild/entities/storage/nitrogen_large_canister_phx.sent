@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/storage/nitrogen_large_canister_phx.prefab",
+ "Title": "Nitrogen Large Canister (Phx)",
+ "Description": "Stores nitrogen.",
+ "Category": "Spacebuild Storage",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

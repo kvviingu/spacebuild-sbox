@@ -1,0 +1,10 @@
+Layer0
+{
+	shader "shaders/complex.shader"
+	TextureColor "spacebuild/materials/map/grass_rocky_color.png"
+	TextureNormal "spacebuild/materials/map/grass_rocky_normal.png"
+	TextureRoughness "spacebuild/materials/map/grass_rocky_rough.png"
+	TextureAmbientOcclusion "spacebuild/materials/map/grass_rocky_ao.png"
+	g_flMetalness "0.0"
+	g_vTexCoordScale "[0.2 0.2]"
+}

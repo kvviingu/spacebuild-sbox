@@ -1,0 +1,10 @@
+Layer0
+{
+	shader "shaders/complex.shader"
+	TextureColor "spacebuild/materials/map/default_color.png"
+	TextureNormal "spacebuild/materials/map/default_normal.png"
+	TextureRoughness "spacebuild/materials/map/default_rough.png"
+	TextureAmbientOcclusion "spacebuild/materials/map/default_ao.png"
+	g_flMetalness "0.0"
+	g_vTexCoordScale "[0.5 0.5]"
+}

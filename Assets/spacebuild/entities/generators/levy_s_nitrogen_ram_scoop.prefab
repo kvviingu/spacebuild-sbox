@@ -1,0 +1,78 @@
+{
+ "RootObject": {
+  "__guid": "1fd6bd1b-48d3-5d62-9105-e9ade3377e07",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Levy's Nitrogen Ram Scoop",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbRamScoop",
+    "__guid": "029bea3f-49db-5034-9d32-c6d0a7baa186",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Levy's Nitrogen Ram Scoop",
+    "Volume": 19076.326,
+    "Resource": "nitrogen"
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "db29463d-928f-53f8-bd10-e7cdf7b87e67",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/lifesupport/generators/ramscoop.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "59e50669-c3c1-5e88-ac12-1aa44f15088a",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/lifesupport/generators/ramscoop.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "aa319802-75de-5e03-b0a2-4c601bb1400a",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

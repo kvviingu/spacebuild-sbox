@@ -1,0 +1,79 @@
+{
+ "RootObject": {
+  "__guid": "20df366d-c566-5507-a5cd-eb221cc0c140",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Tiny Screen",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbScreen",
+    "__guid": "23a264e3-bf81-579a-b4df-16455b01332d",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Tiny Screen",
+    "Volume": 2957.5,
+    "ScreenCenter": "0,0,5.324443",
+    "ScreenSize": "29.25,14.875003"
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "ad7d9816-4483-583e-bdea-9c0f706c11f5",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/snakesvx/s_small_screen_ls_1.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "4abbbef0-626a-5e68-bf8f-182f69dbb093",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/snakesvx/s_small_screen_ls_1.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "0d188a7b-7014-53e9-a53e-69872b6359cd",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

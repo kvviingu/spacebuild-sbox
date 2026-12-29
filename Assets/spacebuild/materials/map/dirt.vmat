@@ -1,0 +1,10 @@
+Layer0
+{
+	shader "shaders/complex.shader"
+	TextureColor "spacebuild/materials/map/dirt_color.png"
+	TextureNormal "spacebuild/materials/map/dirt_normal.png"
+	TextureRoughness "spacebuild/materials/map/dirt_rough.png"
+	TextureAmbientOcclusion "spacebuild/materials/map/dirt_ao.png"
+	g_flMetalness "0.0"
+	g_vTexCoordScale "[0.25 0.25]"
+}

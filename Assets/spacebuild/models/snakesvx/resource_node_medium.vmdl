@@ -1,0 +1,118 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode =
+	{
+		_class = "RootNode"
+		children =
+		[
+			{
+				_class = "MaterialGroupList"
+				children =
+				[
+					{
+						_class = "DefaultMaterialGroup"
+						remaps =
+						[
+							{ from = "chrome.vmat" to = "spacebuild/materials/phoenix_storms/life_support/chrome.vmat" },
+						]
+						use_global_default = false
+						global_default_material = "materials/default.vmat"
+					},
+				]
+			},
+			{
+				_class = "RenderMeshList"
+				children =
+				[
+					{
+						_class = "RenderMeshFile"
+						name = "body"
+						filename = "spacebuild/models/snakesvx/resource_node_medium.obj"
+						import_translation = [ 0.0, 0.0, 0.0 ]
+						import_rotation = [ 0.0, 0.0, 0.0 ]
+						import_scale = 1.0
+						align_origin_x_type = "None"
+						align_origin_y_type = "None"
+						align_origin_z_type = "None"
+						parent_bone = ""
+						import_filter =
+						{
+							exclude_by_default = false
+							exception_list = [  ]
+						}
+					},
+				]
+			},
+			{
+				_class = "PhysicsShapeList"
+				children =
+				[
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -30.000, 0.000, 5.000 ],
+							[ -27.560, -10.030, 2.500 ],
+							[ -25.840, 9.410, 9.330 ],
+							[ -25.000, 0.000, 0.000 ],
+							[ -23.820, -13.750, 9.330 ],
+							[ -23.820, 13.750, 0.670 ],
+							[ -22.980, 19.280, 5.000 ],
+							[ -19.280, -22.980, 5.000 ],
+							[ -17.680, -21.070, 0.670 ],
+							[ -13.750, 23.820, 9.330 ],
+							[ -10.260, 28.190, 5.000 ],
+							[ -10.030, -27.560, 2.500 ],
+							[ -9.410, -25.840, 9.330 ],
+							[ -9.410, 25.840, 0.670 ],
+							[ -4.340, -24.620, 0.000 ],
+							[ 0.000, -30.000, 5.000 ],
+							[ 0.000, 0.000, 17.500 ],
+							[ 0.000, 30.000, 5.000 ],
+							[ 8.550, 23.490, 0.000 ],
+							[ 9.410, -25.840, 0.670 ],
+							[ 9.410, -25.840, 9.330 ],
+							[ 10.030, 27.560, 2.500 ],
+							[ 10.260, -28.190, 5.000 ],
+							[ 13.750, 23.820, 9.330 ],
+							[ 19.280, -22.980, 5.000 ],
+							[ 22.980, 19.280, 5.000 ],
+							[ 23.490, -8.550, 0.000 ],
+							[ 23.820, -13.750, 9.330 ],
+							[ 25.840, 9.410, 0.670 ],
+							[ 25.840, 9.410, 9.330 ],
+							[ 27.560, -10.030, 2.500 ],
+							[ 30.000, 0.000, 5.000 ],
+						]
+					},
+				]
+			},
+			{
+				_class = "PhysicsBodyMarkupList"
+				children =
+				[
+					{
+						_class = "PhysicsBodyMarkup"
+						target_body = ""
+						mass_override = 100.00
+						inertia_scale = 1.0
+						linear_damping = 0.0
+						angular_damping = 0.0
+						use_mass_center_override = false
+						mass_center_override = [ 0.0, 0.0, 0.0 ]
+						gravity_scale = 1.0
+					},
+				]
+			},
+		]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		base_model_name = ""
+	}
+}

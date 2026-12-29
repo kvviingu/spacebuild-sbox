@@ -1,0 +1,13 @@
+Layer0
+{
+	shader "shaders/complex.shader"
+	F_SELF_ILLUM 1
+	F_TRANSLUCENT 1
+	TextureColor "spacebuild/materials/models/lifesupport/tintedglass2_color.png"
+	TextureNormal "materials/default/default_normal.tga"
+	TextureRoughness "[0.7 0.7 0.7 0]"
+	g_flMetalness "0"
+	TextureTranslucency "spacebuild/materials/models/lifesupport/tintedglass2_trans.png"
+	TextureSelfIllumMask "spacebuild/materials/models/lifesupport/tintedglass2_glow.png"
+	g_flSelfIllumScale "1.5"
+}

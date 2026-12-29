@@ -1,0 +1,126 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode =
+	{
+		_class = "RootNode"
+		children =
+		[
+			{
+				_class = "MaterialGroupList"
+				children =
+				[
+					{
+						_class = "DefaultMaterialGroup"
+						remaps =
+						[
+							{ from = "metal.vmat" to = "spacebuild/materials/models/chipstiks_ls3_models/terraformer/metal.vmat" },
+							{ from = "tank.vmat" to = "spacebuild/materials/models/chipstiks_ls3_models/terraformer/tank.vmat" },
+							{ from = "pipe.vmat" to = "spacebuild/materials/models/chipstiks_ls3_models/terraformer/pipe.vmat" },
+							{ from = "screen.vmat" to = "spacebuild/materials/models/chipstiks_ls3_models/terraformer/screen.vmat" },
+							{ from = "grey.vmat" to = "spacebuild/materials/models/chipstiks_ls3_models/terraformer/grey.vmat" },
+							{ from = "white.vmat" to = "spacebuild/materials/models/chipstiks_ls3_models/terraformer/white.vmat" },
+							{ from = "darkwhite.vmat" to = "spacebuild/materials/models/chipstiks_ls3_models/terraformer/darkwhite.vmat" },
+							{ from = "name.vmat" to = "spacebuild/materials/models/chipstiks_ls3_models/terraformer/name.vmat" },
+							{ from = "signcheckpoint001b.vmat" to = "spacebuild/materials/models/chipstiks_ls3_models/terraformer/signcheckpoint001b.vmat" },
+						]
+						use_global_default = false
+						global_default_material = "materials/default.vmat"
+					},
+				]
+			},
+			{
+				_class = "RenderMeshList"
+				children =
+				[
+					{
+						_class = "RenderMeshFile"
+						name = "body"
+						filename = "spacebuild/models/chipstiks_ls3_models/terraformer/terraformer.obj"
+						import_translation = [ 0.0, 0.0, 0.0 ]
+						import_rotation = [ 0.0, 0.0, 0.0 ]
+						import_scale = 1.0
+						align_origin_x_type = "None"
+						align_origin_y_type = "None"
+						align_origin_z_type = "None"
+						parent_bone = ""
+						import_filter =
+						{
+							exclude_by_default = false
+							exception_list = [  ]
+						}
+					},
+				]
+			},
+			{
+				_class = "PhysicsShapeList"
+				children =
+				[
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -77.870, -11.000, 0.460 ],
+							[ -76.640, 8.580, 1.370 ],
+							[ -70.580, -39.420, 1.370 ],
+							[ -70.580, 27.240, 0.450 ],
+							[ -65.840, -48.030, 0.460 ],
+							[ -53.330, -63.150, 0.460 ],
+							[ -53.330, 50.980, 1.370 ],
+							[ -45.760, 57.250, 0.450 ],
+							[ -37.460, -74.690, 0.460 ],
+							[ -33.370, 40.670, 74.350 ],
+							[ -28.560, -78.870, 1.370 ],
+							[ -28.560, 66.700, 1.370 ],
+							[ -9.560, 71.580, 1.370 ],
+							[ -0.130, -6.480, 185.270 ],
+							[ 0.250, -84.370, 0.460 ],
+							[ 0.250, 72.200, 0.450 ],
+							[ 19.720, -81.910, 1.370 ],
+							[ 19.720, 69.740, 0.450 ],
+							[ 29.070, -78.870, 0.460 ],
+							[ 29.070, 66.700, 1.370 ],
+							[ 30.480, 40.670, 74.360 ],
+							[ 46.270, -69.420, 1.370 ],
+							[ 46.270, 57.250, 0.450 ],
+							[ 53.840, -63.150, 0.460 ],
+							[ 53.840, 50.980, 1.370 ],
+							[ 60.570, -55.990, 1.370 ],
+							[ 60.570, 43.810, 0.450 ],
+							[ 71.090, -39.420, 0.460 ],
+							[ 71.090, 27.240, 1.370 ],
+							[ 74.870, -29.630, 1.570 ],
+							[ 77.150, 8.580, 1.370 ],
+							[ 78.380, -11.000, 0.450 ],
+						]
+					},
+				]
+			},
+			{
+				_class = "PhysicsBodyMarkupList"
+				children =
+				[
+					{
+						_class = "PhysicsBodyMarkup"
+						target_body = ""
+						mass_override = 200.00
+						inertia_scale = 1.0
+						linear_damping = 0.0
+						angular_damping = 0.0
+						use_mass_center_override = false
+						mass_center_override = [ 0.0, 0.0, 0.0 ]
+						gravity_scale = 1.0
+					},
+				]
+			},
+		]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		base_model_name = ""
+	}
+}

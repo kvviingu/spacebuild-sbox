@@ -1,0 +1,314 @@
+//
+// Nodes, valves and pumps. Ported from lua/entities/resource_node and lua/entities/rd_*.
+//
+
+/// <summary>
+/// The hub everything links to. Devices within range share one pool of resources.
+/// </summary>
+[Title( "Resource Node" ), Category( "Spacebuild" ), Icon( "hub" ), Pip( PipCategory.Device )]
+public sealed class SbNode : SbDevice
+{
+	/// <summary>
+	/// How far cables from this node reach.
+	/// </summary>
+	[Property] public float Range { get; set; } = 512f;
+
+	[Property, Sync, ClientEditable, Group( "Node" )] public string NodeName { get; set; } = "";
+
+	/// <summary>
+	/// The pool. Only filled in on the host.
+	/// </summary>
+	public SbNet Net = new SbNet();
+
+	public override string DisplayName => string.IsNullOrWhiteSpace( NodeName ) ? Title : NodeName;
+	protected override bool IsUsable => false;
+	protected override float BaseVolume => 2958f;
+	protected override float BaseMass => 20f;
+	protected override float BaseHealth => 300f;
+
+	public override void UpdateReadout()
+	{
+		var text = Net.Holders.Count.ToString() + " linked, range " + Range.ToString( "0" );
+		var resources = new List<string>();
+		foreach ( var net in Net.Reachable() )
+		{
+			foreach ( var pair in net.Stores )
+				if ( pair.Value.Max > 0f && !resources.Contains( pair.Key ) ) resources.Add( pair.Key );
+		}
+		foreach ( var resource in resources )
+			text += "\n" + SbRes.Title( resource ) + ": " + MathF.Round( Net.Amount( resource ) ).ToString( "N0" ) + " / " + MathF.Round( Net.Capacity( resource ) ).ToString( "N0" );
+		if ( Readout != text ) Readout = text;
+	}
+
+	protected override void OnDestroy()
+	{
+		if ( Networking.IsHost ) Net.Clear();
+		base.OnDestroy();
+	}
+}
+
+/// <summary>
+/// Shared by the three kinds of valve.
+/// </summary>
+[Hide]
+public class SbValve : SbDevice
+{
+	[Property, Sync( SyncFlags.FromHost ), Hide, SignalOutput.Bool( Default = true ), Title( "Open" )]
+	public SignalOutput OpenOutput { get; set; } = new SignalOutput();
+
+	protected override float BaseVolume => 2272f;
+	protected override float BaseMass => 10f;
+	protected override float BaseHealth => 50f;
+	protected override string UseIcon => "valve";
+
+	/// <summary>
+	/// Whether both sides are connected.
+	/// </summary>
+	public virtual bool IsConnected => false;
+
+	protected override string StateText => !IsConnected ? "Not connected" : Active ? "Open" : "Closed";
+
+	[SignalInput.Bool( Default = true, Id = "Open" ), Title( "Open" )]
+	public void OpenSignal( bool value ) => SetActive( value );
+
+	protected virtual void Open() { }
+	protected virtual void Close() { }
+
+	public override void TurnOn()
+	{
+		if ( Active || !IsConnected ) return;
+		Active = true;
+		Open();
+	}
+
+	public override void TurnOff()
+	{
+		if ( !Active ) return;
+		Close();
+		Active = false;
+	}
+
+	public override void Think()
+	{
+		if ( Active && !IsConnected ) TurnOff();
+		OpenOutput.Emit( this, Active );
+	}
+
+	protected override void OnDestroy()
+	{
+		if ( Networking.IsHost && Active ) Close();
+		base.OnDestroy();
+	}
+}
+
+/// <summary>
+/// Joins two nodes while it's open, one way or both ways.
+/// </summary>
+[Title( "Node Valve" ), Category( "Spacebuild" ), Icon( "valve" ), Pip( PipCategory.Control )]
+public sealed class SbNodeValve : SbValve
+{
+	/// <summary>
+	/// The input node can use the output node, but not the other way around.
+	/// </summary>
+	[Property] public bool OneWay { get; set; }
+
+	SbNode _input;
+	SbNode _output;
+	SbNet _joinedInput;
+	SbNet _joinedOutput;
+	bool _wasOpen;
+
+	public override bool IsConnected => _input.IsValid() && _output.IsValid();
+
+	protected override void Setup()
+	{
+		base.Setup();
+		// A pasted or loaded valve that was open opens again once its cables are back
+		_wasOpen = Active;
+		Active = false;
+	}
+
+	protected override void Open()
+	{
+		_joinedInput = _input.Net;
+		_joinedOutput = _output.Net;
+		_joinedInput.Join( _joinedOutput, OneWay );
+	}
+
+	protected override void Close()
+	{
+		if ( _joinedInput != null ) _joinedInput.Part( _joinedOutput, OneWay );
+		_joinedInput = null;
+		_joinedOutput = null;
+	}
+
+	public override void OnLinked( SbPart other, SbLinkKind kind )
+	{
+		if ( kind == SbLinkKind.ValveInput ) _input = other as SbNode;
+		if ( kind == SbLinkKind.ValveOutput ) _output = other as SbNode;
+		if ( _wasOpen && IsConnected )
+		{
+			_wasOpen = false;
+			TurnOn();
+		}
+	}
+
+	public override void OnUnlinked( SbPart other, SbLinkKind kind )
+	{
+		TurnOff();
+		if ( kind == SbLinkKind.ValveInput ) _input = null;
+		if ( kind == SbLinkKind.ValveOutput ) _output = null;
+	}
+}
+
+/// <summary>
+/// Links one device to a node while it's open.
+/// </summary>
+[Title( "Entity Valve" ), Category( "Spacebuild" ), Icon( "valve" ), Pip( PipCategory.Control )]
+public sealed class SbEntityValve : SbValve
+{
+	SbNode _node;
+	SbPart _device;
+	SbHolder _linked;
+	bool _wasOpen;
+
+	public override bool IsConnected => _node.IsValid() && _device.IsValid();
+
+	protected override void Setup()
+	{
+		base.Setup();
+		_wasOpen = Active;
+		Active = false;
+	}
+
+	protected override void Open()
+	{
+		_linked = _device.Holder;
+		_linked.Link( _node.Net );
+	}
+
+	protected override void Close()
+	{
+		if ( _linked != null ) _linked.Unlink();
+		_linked = null;
+	}
+
+	public override void OnLinked( SbPart other, SbLinkKind kind )
+	{
+		if ( kind == SbLinkKind.ValveInput ) _node = other as SbNode;
+		if ( kind == SbLinkKind.ValveDevice ) _device = other;
+		if ( _wasOpen && IsConnected )
+		{
+			_wasOpen = false;
+			TurnOn();
+		}
+	}
+
+	public override void OnUnlinked( SbPart other, SbLinkKind kind )
+	{
+		TurnOff();
+		if ( kind == SbLinkKind.ValveInput ) _node = null;
+		if ( kind == SbLinkKind.ValveDevice ) _device = null;
+	}
+}
+
+/// <summary>
+/// Sends resources to another pump, for example between two docked ships. Link each pump to a node, link the two
+/// pumps to each other, then choose how much of each resource to send every second in the inspector.
+/// </summary>
+[Title( "Resource Pump" ), Category( "Spacebuild" ), Icon( "sync_alt" ), Pip( PipCategory.Control )]
+public sealed class SbPump : SbDevice
+{
+	[Property, Sync, ClientEditable, Group( "Pump" )] public string PumpName { get; set; } = "";
+	[Property, Sync, ClientEditable, Group( "Send per second" ), Range( 0, 10000 )] public float Energy { get; set; }
+	[Property, Sync, ClientEditable, Group( "Send per second" ), Range( 0, 10000 )] public float Oxygen { get; set; }
+	[Property, Sync, ClientEditable, Group( "Send per second" ), Range( 0, 10000 )] public float CarbonDioxide { get; set; }
+	[Property, Sync, ClientEditable, Group( "Send per second" ), Range( 0, 10000 )] public float Nitrogen { get; set; }
+	[Property, Sync, ClientEditable, Group( "Send per second" ), Range( 0, 10000 )] public float Hydrogen { get; set; }
+	[Property, Sync, ClientEditable, Group( "Send per second" ), Range( 0, 10000 )] public float Water { get; set; }
+	[Property, Sync, ClientEditable, Group( "Send per second" ), Range( 0, 10000 )] public float HeavyWater { get; set; }
+	[Property, Sync, ClientEditable, Group( "Send per second" ), Range( 0, 10000 )] public float Steam { get; set; }
+	[Property, Sync, ClientEditable, Group( "Send per second" ), Range( 0, 10000 )] public float LiquidNitrogen { get; set; }
+
+	[Property, Sync( SyncFlags.FromHost ), Hide, SignalOutput.Bool( Default = true ), Title( "On" )]
+	public SignalOutput OnOutput { get; set; } = new SignalOutput();
+	[Property, Sync( SyncFlags.FromHost ), Hide, SignalOutput.Bool, Title( "Connected" )]
+	public SignalOutput ConnectedOutput { get; set; } = new SignalOutput();
+
+	SbNode _node;
+	SbPump _other;
+
+	public override string DisplayName => string.IsNullOrWhiteSpace( PumpName ) ? Title : PumpName;
+	protected override float BaseVolume => 2272f;
+	protected override float BaseMass => 10f;
+	protected override float BaseHealth => 50f;
+
+	[SignalInput.Bool( Default = true, Id = "On" ), Title( "On" )]
+	public void OnSignal( bool value ) => SetActive( value );
+
+	[SignalInput( Id = "Disconnect" ), Title( "Disconnect" )]
+	public void DisconnectSignal()
+	{
+		if ( !Networking.IsHost ) return;
+		foreach ( var link in SbLink.On( this ) )
+			if ( link.Kind == SbLinkKind.Pumps ) link.Cut();
+	}
+
+	public override void OnLinked( SbPart other, SbLinkKind kind )
+	{
+		if ( kind == SbLinkKind.PumpNode ) _node = other as SbNode;
+		if ( kind != SbLinkKind.Pumps ) return;
+		_other = other as SbPump;
+		PlaySound( SbSounds.Connect );
+	}
+
+	public override void OnUnlinked( SbPart other, SbLinkKind kind )
+	{
+		if ( kind == SbLinkKind.PumpNode ) _node = null;
+		if ( kind != SbLinkKind.Pumps ) return;
+		_other = null;
+		if ( IsValid ) PlaySound( SbSounds.Disconnect );
+	}
+
+	void Send( string resource, float rate )
+	{
+		if ( rate <= 0f ) return;
+		var amount = MathF.Min( rate, _node.Net.Amount( resource ) );
+		if ( amount <= 0f ) return;
+		var left = _other._node.Net.Supply( resource, amount );
+		_node.Net.Consume( resource, amount - left );
+	}
+
+	public override void Think()
+	{
+		if ( Active && !_other.IsValid() )
+		{
+			Active = false;
+			PlaySound( SbSounds.Refuse );
+		}
+
+		if ( Active && _node.IsValid() && _other._node.IsValid() )
+		{
+			Send( SbRes.Energy, Energy );
+			Send( SbRes.Oxygen, Oxygen );
+			Send( SbRes.CarbonDioxide, CarbonDioxide );
+			Send( SbRes.Nitrogen, Nitrogen );
+			Send( SbRes.Hydrogen, Hydrogen );
+			Send( SbRes.Water, Water );
+			Send( SbRes.HeavyWater, HeavyWater );
+			Send( SbRes.Steam, Steam );
+			Send( SbRes.LiquidNitrogen, LiquidNitrogen );
+		}
+
+		OnOutput.Emit( this, Active );
+		ConnectedOutput.Emit( this, _other.IsValid() );
+	}
+
+	public override void UpdateReadout()
+	{
+		var text = Active ? "Pumping" : "Off";
+		text += _other.IsValid() ? "\nConnected to " + _other.DisplayName : "\nNo other pump";
+		text += _node.IsValid() ? "\nOn " + _node.DisplayName : "\nNo node";
+		if ( Readout != text ) Readout = text;
+	}
+}

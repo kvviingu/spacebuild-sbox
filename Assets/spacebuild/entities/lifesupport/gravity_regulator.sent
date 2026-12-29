@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/lifesupport/gravity_regulator.prefab",
+ "Title": "Gravity Regulator",
+ "Description": "Makes gravity around it, using energy.",
+ "Category": "Spacebuild Life Support",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

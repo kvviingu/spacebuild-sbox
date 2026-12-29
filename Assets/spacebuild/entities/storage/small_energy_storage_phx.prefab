@@ -1,0 +1,77 @@
+{
+ "RootObject": {
+  "__guid": "6f1e278c-ba1a-58e8-9b4c-6cd86a44ef0b",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Small Energy Storage (Phx)",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbEnergyCell",
+    "__guid": "6168bb0a-9e94-5cb9-a5b0-227819978e44",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Small Energy Storage (Phx)",
+    "Volume": 6020.735
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "9549b5d0-b3c6-59b3-a033-fb95020a5d66",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/props_phx/life_support/battery_small.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "9090a060-7991-58fa-9d8c-5e7203c23cd9",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/props_phx/life_support/battery_small.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "bb1c08c8-6ea5-55e6-963e-04d1151b51f3",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

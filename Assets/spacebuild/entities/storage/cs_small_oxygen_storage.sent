@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/storage/cs_small_oxygen_storage.prefab",
+ "Title": "CS Small Oxygen Storage",
+ "Description": "Stores oxygen.",
+ "Category": "Spacebuild Storage",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

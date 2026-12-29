@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/generators/medium_solar_panel_phx.prefab",
+ "Title": "Medium Solar Panel (phx)",
+ "Description": "Makes energy from sunlight.",
+ "Category": "Spacebuild Generators",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

@@ -1,0 +1,156 @@
+{
+ "RootObject": {
+  "__guid": "4559f3a5-e4aa-533e-a351-61e8ce9ceac2",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Phx Water Pump",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbWaterPump",
+    "__guid": "a20e4b49-65a4-560b-b59a-221e98b48738",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Phx Water Pump",
+    "Volume": 22507.318
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "4e1e4e8a-989e-54ba-aecb-b89996812d69",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/props_phx/life_support/gen_water.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "95e2cf31-6cef-5c2d-846f-63c1487adfd2",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/props_phx/life_support/gen_water.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "637eb7e7-4d00-5314-af8b-4950e40f27a5",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [
+   {
+    "__guid": "add94f29-5cec-5a38-9a44-2328b579ae5e",
+    "__version": 2,
+    "Flags": 0,
+    "Name": "rotor0",
+    "Position": "0,-0.004,8.619",
+    "Rotation": "0,0,0,1",
+    "Scale": "1,1,1",
+    "Tags": "",
+    "Enabled": true,
+    "NetworkMode": 2,
+    "NetworkFlags": 0,
+    "NetworkOrphaned": 0,
+    "NetworkTransmit": true,
+    "OwnerTransfer": 1,
+    "Components": [
+     {
+      "__type": "Sandbox.ModelRenderer",
+      "__guid": "351f945e-b673-5e7c-af3e-7b33103357cc",
+      "__enabled": true,
+      "Flags": 0,
+      "BodyGroups": 18446744073709551615,
+      "MaterialGroup": null,
+      "MaterialOverride": null,
+      "Model": "spacebuild/models/props_phx/life_support/gen_water_rotor0.vmdl",
+      "RenderType": "On",
+      "Tint": "1,1,1,1"
+     },
+     {
+      "__type": "SbRotor",
+      "__guid": "bcbb9e6f-e12b-544e-972d-2e0a24fa7d4e",
+      "__enabled": true,
+      "Flags": 0,
+      "Axis": "0,0,1",
+      "Speed": 284.21
+     }
+    ],
+    "Children": []
+   },
+   {
+    "__guid": "6db9c69f-0c72-5e47-bd5e-836d0b8496ae",
+    "__version": 2,
+    "Flags": 0,
+    "Name": "rotor1",
+    "Position": "0,-0.002,36.159",
+    "Rotation": "0,0,0,1",
+    "Scale": "1,1,1",
+    "Tags": "",
+    "Enabled": true,
+    "NetworkMode": 2,
+    "NetworkFlags": 0,
+    "NetworkOrphaned": 0,
+    "NetworkTransmit": true,
+    "OwnerTransfer": 1,
+    "Components": [
+     {
+      "__type": "Sandbox.ModelRenderer",
+      "__guid": "cf66fe2a-0264-5afe-a096-55ef4ad12c5b",
+      "__enabled": true,
+      "Flags": 0,
+      "BodyGroups": 18446744073709551615,
+      "MaterialGroup": null,
+      "MaterialOverride": null,
+      "Model": "spacebuild/models/props_phx/life_support/gen_water_rotor1.vmdl",
+      "RenderType": "On",
+      "Tint": "1,1,1,1"
+     },
+     {
+      "__type": "SbRotor",
+      "__guid": "7100230e-5613-5fdf-93ce-86a7271be6f8",
+      "__enabled": true,
+      "Flags": 0,
+      "Axis": "0,0,1",
+      "Speed": 284.21
+     }
+    ],
+    "Children": []
+   }
+  ],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

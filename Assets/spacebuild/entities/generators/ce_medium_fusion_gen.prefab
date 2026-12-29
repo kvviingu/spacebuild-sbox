@@ -1,0 +1,77 @@
+{
+ "RootObject": {
+  "__guid": "902b876b-ae44-5f78-a2e4-49de264b41d7",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "CE Medium Fusion Gen",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbFusionReactor",
+    "__guid": "d1381e93-f19a-5e6a-92cc-daa22955a62d",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "CE Medium Fusion Gen",
+    "Volume": 2441701.75
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "03bf1449-c629-5739-9fa4-3f05e76b2b26",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/ce_ls3additional/fusion_generator/fusion_generator_medium.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "18dce5b2-0954-5d8d-a7f1-0008947155de",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/ce_ls3additional/fusion_generator/fusion_generator_medium.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "87ec9039-e911-511b-b80e-d2862ddf120a",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

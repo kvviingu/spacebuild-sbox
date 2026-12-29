@@ -1,0 +1,79 @@
+{
+ "RootObject": {
+  "__guid": "b917a0b6-6ebf-527f-aa8e-037393abb28a",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "CE Small Metal Screen",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbScreen",
+    "__guid": "b44f5cc7-3e36-58f2-87b0-ad67f6e273a4",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "CE Small Metal Screen",
+    "Volume": 9735.403,
+    "ScreenCenter": "0,0,5.47693",
+    "ScreenSize": "63,34.000007"
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "9936c0cc-63af-5358-a9cc-f97ed25735d2",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": "skin1",
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/ce_ls3additional/screens/small_screen.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "b69415b6-10cb-57fa-ac9d-bf2946a47179",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/ce_ls3additional/screens/small_screen.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "4f808869-3f30-5197-965d-6a5b5fb3ce73",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

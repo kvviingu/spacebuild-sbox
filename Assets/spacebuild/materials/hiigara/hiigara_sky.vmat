@@ -1,0 +1,10 @@
+Layer0
+{
+	shader "shaders/complex.shader"
+	F_TRANSLUCENT 1
+	TextureColor "spacebuild/materials/hiigara/hiigara_color.png"
+	TextureNormal "materials/default/default_normal.tga"
+	TextureRoughness "[0.7 0.7 0.7 0]"
+	g_flMetalness "0"
+	TextureTranslucency "spacebuild/materials/hiigara/hiigara_trans.png"
+}

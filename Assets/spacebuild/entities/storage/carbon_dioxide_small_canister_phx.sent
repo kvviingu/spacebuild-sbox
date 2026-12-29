@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/storage/carbon_dioxide_small_canister_phx.prefab",
+ "Title": "Carbon Dioxide Small Canister (Phx)",
+ "Description": "Stores carbon dioxide.",
+ "Category": "Spacebuild Storage",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

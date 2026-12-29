@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/storage/ce_small_resource_cache.prefab",
+ "Title": "CE Small Resource Cache",
+ "Description": "Stores a bit of everything.",
+ "Category": "Spacebuild Storage",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

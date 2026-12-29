@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/storage/cs_small_nitrogen_storage.prefab",
+ "Title": "CS Small Nitrogen Storage",
+ "Description": "Stores nitrogen.",
+ "Category": "Spacebuild Storage",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

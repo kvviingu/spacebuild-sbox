@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/storage/ce_medium_heavy_water_storage.prefab",
+ "Title": "CE Medium Heavy Water Storage",
+ "Description": "Stores heavy water.",
+ "Category": "Spacebuild Storage",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

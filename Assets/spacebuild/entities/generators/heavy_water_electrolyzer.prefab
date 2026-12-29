@@ -1,0 +1,77 @@
+{
+ "RootObject": {
+  "__guid": "3a2cbc63-d3b0-5657-b6e1-88fd33fd4780",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Heavy Water Electrolyzer",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbHeavyWaterElectrolyzer",
+    "__guid": "0306e2de-b98c-56a7-820d-ee57ca7b2d44",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Heavy Water Electrolyzer",
+    "Volume": 284267
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "27bfa9bc-f37b-5db2-bb9f-17f4a1dedf80",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/ce_ls3additional/water_pump/water_pump.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "106e865f-d010-5382-ab74-54fbb22ab881",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/ce_ls3additional/water_pump/water_pump.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "53e137eb-0314-58a9-89db-29a2204d2987",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

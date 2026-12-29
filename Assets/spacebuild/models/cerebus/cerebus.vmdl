@@ -1,0 +1,120 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode =
+	{
+		_class = "RootNode"
+		children =
+		[
+			{
+				_class = "MaterialGroupList"
+				children =
+				[
+					{
+						_class = "DefaultMaterialGroup"
+						remaps =
+						[
+							{ from = "cerebus.vmat" to = "spacebuild/materials/cerebus/cerebus.vmat" },
+							{ from = "cerebus_atmo.vmat" to = "spacebuild/materials/cerebus/cerebus_atmo.vmat" },
+							{ from = "cerebus_sky.vmat" to = "spacebuild/materials/cerebus/cerebus_sky.vmat" },
+						]
+						use_global_default = false
+						global_default_material = "materials/default.vmat"
+					},
+				]
+			},
+			{
+				_class = "RenderMeshList"
+				children =
+				[
+					{
+						_class = "RenderMeshFile"
+						name = "body"
+						filename = "spacebuild/models/cerebus/cerebus.obj"
+						import_translation = [ 0.0, 0.0, 0.0 ]
+						import_rotation = [ 0.0, 0.0, 0.0 ]
+						import_scale = 1.0
+						align_origin_x_type = "None"
+						align_origin_y_type = "None"
+						align_origin_z_type = "None"
+						parent_bone = ""
+						import_filter =
+						{
+							exclude_by_default = false
+							exception_list = [  ]
+						}
+					},
+				]
+			},
+			{
+				_class = "PhysicsShapeList"
+				children =
+				[
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ 0.000, 0.000, -5140.879 ],
+							[ 835.256, -555.181, -5042.099 ],
+							[ 1096.945, -1633.124, -4749.554 ],
+							[ 4.761, -1967.323, -4749.554 ],
+							[ -193.282, -984.134, -5042.099 ],
+							[ 2802.581, -550.420, -4274.485 ],
+							[ 1967.323, 4.758, -4749.554 ],
+							[ 2378.610, -1581.023, -4274.485 ],
+							[ 1592.518, -2370.929, -4274.485 ],
+							[ -550.421, -2802.580, -4274.485 ],
+							[ 3361.799, -1382.979, -3635.150 ],
+							[ 2576.654, -2564.211, -3635.150 ],
+							[ -700.553, -3567.008, -3635.151 ],
+							[ 4194.358, -823.761, -2856.119 ],
+							[ 3635.140, 8.791, -3635.150 ],
+							[ 3953.057, -1626.212, -2856.119 ],
+							[ 3029.824, -3015.194, -2856.119 ],
+							[ 2383.372, -3548.347, -2856.119 ],
+							[ 717.809, -3563.576, -3635.151 ],
+							[ 10.344, -4274.473, -2856.119 ],
+							[ 844.054, -4190.322, -2856.119 ],
+							[ -823.764, -4194.358, -2856.119 ],
+							[ 4749.540, 11.486, -1967.329 ],
+							[ 4392.401, -1806.950, -1967.329 ],
+							[ 3955.484, -2629.145, -1967.329 ],
+							[ 1828.189, -4383.604, -1967.329 ],
+							[ 11.493, -4749.540, -1967.329 ],
+							[ -915.317, -4660.521, -1967.329 ],
+							[ 4947.583, -971.693, -1002.935 ],
+							[ 4662.949, -1918.248, -1002.935 ],
+							[ 4199.120, -2791.086, -1002.935 ],
+							[ 3573.921, -3556.664, -1002.935 ],
+						]
+					},
+				]
+			},
+			{
+				_class = "PhysicsBodyMarkupList"
+				children =
+				[
+					{
+						_class = "PhysicsBodyMarkup"
+						target_body = ""
+						mass_override = 50.00
+						inertia_scale = 1.0
+						linear_damping = 0.0
+						angular_damping = 0.0
+						use_mass_center_override = false
+						mass_center_override = [ 0.0, 0.0, 0.0 ]
+						gravity_scale = 1.0
+					},
+				]
+			},
+		]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		base_model_name = ""
+	}
+}

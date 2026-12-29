@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/storage/nitrogen_large_tank_phx.prefab",
+ "Title": "Nitrogen Large Tank (Phx)",
+ "Description": "Stores nitrogen.",
+ "Category": "Spacebuild Storage",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

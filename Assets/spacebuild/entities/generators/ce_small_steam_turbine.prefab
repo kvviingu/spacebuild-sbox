@@ -1,0 +1,77 @@
+{
+ "RootObject": {
+  "__guid": "ee093d7d-ba63-5d8b-92df-ba1c563c2bfd",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "CE Small Steam Turbine",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbSteamTurbine",
+    "__guid": "4251b8cb-23f4-51c7-b693-1eb628fa0fba",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "CE Small Steam Turbine",
+    "Volume": 19288.043
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "69675d97-8142-514b-8b90-ef136bac8017",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/ce_ls3additional/water_heater/water_heater.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "425780de-377d-5787-8385-aedd0d82904e",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/ce_ls3additional/water_heater/water_heater.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "5b64531a-07ca-5103-9d30-1482b80c2983",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

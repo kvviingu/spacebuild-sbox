@@ -1,0 +1,25 @@
+# Normalise line endings for text files
+* text=auto
+
+# Scripts and code
+*.csx text diff=csharp
+*.cs text diff=csharp
+
+# s&box assets stored as text
+*.sbproj text
+*.scene text
+*.prefab text
+*.sent text
+*.sound text
+*.vmdl text
+*.vmat text
+*.meta text
+*.obj text
+
+# Binary
+*.png binary
+*.tga binary
+*.jpg binary
+*.wav binary
+*_c binary
+*.dmx -text

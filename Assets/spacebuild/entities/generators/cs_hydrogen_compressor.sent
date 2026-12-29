@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/generators/cs_hydrogen_compressor.prefab",
+ "Title": "CS Hydrogen Compressor",
+ "Description": "Makes hydrogen out of the atmosphere, using energy.",
+ "Category": "Spacebuild Generators",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

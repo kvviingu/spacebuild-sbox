@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/network/node_valve.prefab",
+ "Title": "Node Valve",
+ "Description": "Joins two nodes while it's open.",
+ "Category": "Spacebuild Network",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

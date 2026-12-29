@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/lifesupport/basic_terraformer.prefab",
+ "Title": "Basic Terraformer",
+ "Description": "Unfinished in the original too: it runs, but changes nothing.",
+ "Category": "Spacebuild Life Support",
+ "IncludeCode": false,
+ "Developer": true,
+ "__references": [],
+ "__version": 0
+}

@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/lifesupport/climate_regulator.prefab",
+ "Title": "Climate Regulator",
+ "Description": "Fills a bubble with breathable, comfortable air. Needs energy, oxygen, and water or nitrogen.",
+ "Category": "Spacebuild Life Support",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

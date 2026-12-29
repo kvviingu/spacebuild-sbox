@@ -1,0 +1,77 @@
+{
+ "RootObject": {
+  "__guid": "9b98da78-b1ca-5be6-90f2-6dc7d0eeafd8",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Levy Pulsing Fusion Gen",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbFusionReactor",
+    "__guid": "677cb22c-073c-582c-8c47-6319a93de8da",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Levy Pulsing Fusion Gen",
+    "Volume": 72368312.0
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "4a45291a-1e92-5516-82b7-f806007d93fb",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": "skin1",
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/lifesupport/generators/fusiongen.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "797d376d-ce88-54ff-94d9-64e86b41453f",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/lifesupport/generators/fusiongen.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "f668f538-5834-506c-9a92-cb2df47c6ec0",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

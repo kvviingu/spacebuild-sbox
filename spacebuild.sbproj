@@ -1,0 +1,23 @@
+{
+  "Title": "Spacebuild",
+  "Type": "addon",
+  "Org": "local",
+  "OrgTitle": null,
+  "Ident": "spacebuild",
+  "Schema": 1,
+  "IncludeSourceFiles": false,
+  "Resources": null,
+  "PublishUsedAssetsOnly": false,
+  "PackageReferences": [],
+  "EditorReferences": null,
+  "Mounts": null,
+  "IsStandaloneOnly": false,
+  "AI": {
+    "EnableMcpCommunication": true
+  },
+  "Metadata": {
+    "Summary": "Planets, life support and resource networks for Sandbox",
+    "StartupScene": "scenes/sb_binarysystem.scene",
+    "ParentPackage": "facepunch.sandbox"
+  }
+}

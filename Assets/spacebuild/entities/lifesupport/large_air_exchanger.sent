@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/lifesupport/large_air_exchanger.prefab",
+ "Title": "Large Air Exchanger",
+ "Description": "Gives players nearby air to breathe, using energy and oxygen.",
+ "Category": "Spacebuild Life Support",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

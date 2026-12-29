@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/network/large_node_2048.prefab",
+ "Title": "Large Node 2048",
+ "Description": "Link devices to this so they share resources.",
+ "Category": "Spacebuild Network",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

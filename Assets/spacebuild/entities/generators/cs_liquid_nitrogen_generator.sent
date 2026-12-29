@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/generators/cs_liquid_nitrogen_generator.prefab",
+ "Title": "CS Liquid Nitrogen Generator",
+ "Description": "Turns nitrogen into liquid nitrogen, using energy.",
+ "Category": "Spacebuild Generators",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

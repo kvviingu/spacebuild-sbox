@@ -1,0 +1,78 @@
+{
+ "RootObject": {
+  "__guid": "f13c7a81-db9e-55c0-bf5f-f7a739d9b29d",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Small Temperature Exchanger",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbTemperatureExchanger",
+    "__guid": "a584dff6-3279-521d-89b6-80fa58ad3315",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Small Temperature Exchanger",
+    "Volume": 4084,
+    "Range": 256
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "2ea883af-4207-5e97-b1f4-0d92550d2e75",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/ce_ls3additional/water_heater/water_heater.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "7ef3a958-9b44-5bb7-b9d1-a2562f6872e9",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/ce_ls3additional/water_heater/water_heater.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "51e66a59-b5db-5aeb-8429-4b6b8570d850",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

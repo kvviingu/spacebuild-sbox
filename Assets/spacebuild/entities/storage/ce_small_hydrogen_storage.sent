@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/storage/ce_small_hydrogen_storage.prefab",
+ "Title": "CE Small Hydrogen Storage",
+ "Description": "Stores hydrogen.",
+ "Category": "Spacebuild Storage",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

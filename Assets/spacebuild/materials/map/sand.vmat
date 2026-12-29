@@ -1,0 +1,10 @@
+Layer0
+{
+	shader "shaders/complex.shader"
+	TextureColor "spacebuild/materials/map/sand_color.png"
+	TextureNormal "spacebuild/materials/map/sand_normal.png"
+	TextureRoughness "spacebuild/materials/map/sand_rough.png"
+	TextureAmbientOcclusion "spacebuild/materials/map/sand_ao.png"
+	g_flMetalness "0.0"
+	g_vTexCoordScale "[0.25 0.25]"
+}

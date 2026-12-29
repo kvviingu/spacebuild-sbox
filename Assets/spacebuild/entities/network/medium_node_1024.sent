@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/network/medium_node_1024.prefab",
+ "Title": "Medium Node 1024",
+ "Description": "Link devices to this so they share resources.",
+ "Category": "Spacebuild Network",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

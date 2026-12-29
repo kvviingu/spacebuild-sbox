@@ -1,0 +1,78 @@
+{
+ "RootObject": {
+  "__guid": "6c59bd43-d91f-574d-ba7f-ecdca2cfff30",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "CE Node Valve",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbNodeValve",
+    "__guid": "b0a2bfb0-9fcb-504c-8d3d-ec2fa5aef41d",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "CE Node Valve",
+    "Volume": 1910.545,
+    "OneWay": false
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "00a74f11-63c4-5d0d-84ba-e9771d4a0832",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/ce_ls3additional/resource_pump/resource_pump.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "cc1946bf-6b26-560a-bce2-60e0b2c5e72c",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/ce_ls3additional/resource_pump/resource_pump.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "b6de6e75-135a-526d-9e44-953958061655",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

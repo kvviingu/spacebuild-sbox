@@ -1,0 +1,77 @@
+{
+ "RootObject": {
+  "__guid": "8ffe31fd-fba3-5abb-a65f-e433af93d399",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "CE Giant Energy Storage",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbEnergyCell",
+    "__guid": "fc1a9df1-f07f-5184-a394-57cea6db475b",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "CE Giant Energy Storage",
+    "Volume": 940321.688
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "0c7bc402-5e44-5c90-bc00-cc1bcf1536fa",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/ce_ls3additional/energy_cells/energy_cell_giant.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "69a7550e-eb4c-5a96-bddd-5174725f742d",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/ce_ls3additional/energy_cells/energy_cell_giant.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "42b68c50-5e58-52db-8d09-ab154c3e49af",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

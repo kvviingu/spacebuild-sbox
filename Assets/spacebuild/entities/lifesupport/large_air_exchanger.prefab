@@ -1,0 +1,78 @@
+{
+ "RootObject": {
+  "__guid": "00d1c2bb-234c-55be-a931-9fdd3fc5deb4",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Large Air Exchanger",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbAirExchanger",
+    "__guid": "044cda87-64c6-5993-9378-605d83ccd1ba",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Large Air Exchanger",
+    "Volume": 4084,
+    "Range": 768
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "550f7ca1-df3a-54aa-9ec7-986805bc3eee",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/snakesvx/resource_node_medium.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "32035d8a-b184-59ed-98a6-0d9f28ddc453",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/snakesvx/resource_node_medium.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "18aedb8c-dd86-52bb-8dd5-15b3a91de912",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

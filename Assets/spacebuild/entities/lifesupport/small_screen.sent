@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/lifesupport/small_screen.prefab",
+ "Title": "Small Screen",
+ "Description": "Shows what is stored on its network.",
+ "Category": "Spacebuild Life Support",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

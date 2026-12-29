@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/lifesupport/block_plant.prefab",
+ "Title": "Block Plant",
+ "Description": "Keeps a planet's air fresh, for map makers.",
+ "Category": "Spacebuild Life Support",
+ "IncludeCode": false,
+ "Developer": true,
+ "__references": [],
+ "__version": 0
+}

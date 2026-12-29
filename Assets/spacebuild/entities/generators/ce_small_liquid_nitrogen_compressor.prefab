@@ -1,0 +1,77 @@
+{
+ "RootObject": {
+  "__guid": "e3e4364a-0831-57cc-b8d8-b13fe089da7b",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "CE Small Liquid Nitrogen Compressor",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbNitrogenLiquifier",
+    "__guid": "75a01516-efa1-5c4a-83a1-91b82450e4d8",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "CE Small Liquid Nitrogen Compressor",
+    "Volume": 19303.836
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "ca6875b2-8bbb-51f6-8ffd-615f8496dc6e",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": "skin4",
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/ce_ls3additional/compressor/compressor.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "bdd1a60e-cfc6-54fe-bfaf-f50214ce6ec2",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/ce_ls3additional/compressor/compressor.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "3bcb8970-98be-5fa7-831b-05852a5c8b1c",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

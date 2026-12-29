@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/lifesupport/atmospheric_probe.prefab",
+ "Title": "Atmospheric Probe",
+ "Description": "Measures the air, pressure, temperature and gravity around it.",
+ "Category": "Spacebuild Life Support",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

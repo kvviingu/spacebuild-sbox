@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/storage/steam_small_tank_phx.prefab",
+ "Title": "Steam Small Tank (Phx)",
+ "Description": "Stores steam.",
+ "Category": "Spacebuild Storage",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/network/tiny_node_256.prefab",
+ "Title": "Tiny node 256",
+ "Description": "Link devices to this so they share resources.",
+ "Category": "Spacebuild Network",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

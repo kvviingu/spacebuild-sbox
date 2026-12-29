@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/storage/hot_liquid_nitrogen_tank.prefab",
+ "Title": "Hot Liquid Nitrogen Tank",
+ "Description": "Stores hot liquid nitrogen.",
+ "Category": "Spacebuild Storage",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

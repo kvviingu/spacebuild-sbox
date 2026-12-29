@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/storage/ce_small_water_storage.prefab",
+ "Title": "CE Small Water Storage",
+ "Description": "Stores water.",
+ "Category": "Spacebuild Storage",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

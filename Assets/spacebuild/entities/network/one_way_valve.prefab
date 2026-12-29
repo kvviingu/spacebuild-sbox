@@ -1,0 +1,78 @@
+{
+ "RootObject": {
+  "__guid": "c9f84d3a-0134-5b94-bb65-c9cf3154b794",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "One-Way Valve",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbNodeValve",
+    "__guid": "71e88239-1483-52fe-a4fa-2543a0661511",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "One-Way Valve",
+    "Volume": 2272.266,
+    "OneWay": true
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "c9991a78-5b47-5bc5-97d2-fdfd6e67ad24",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/resourcepump/resourcepump.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "34d9e32e-c247-5037-8e5d-9a4108bf5a29",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/resourcepump/resourcepump.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "43092708-7d2e-5431-bf6c-5646f8c9ada1",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

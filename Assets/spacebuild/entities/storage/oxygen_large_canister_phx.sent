@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/storage/oxygen_large_canister_phx.prefab",
+ "Title": "Oxygen Large Canister (Phx)",
+ "Description": "Stores oxygen.",
+ "Category": "Spacebuild Storage",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

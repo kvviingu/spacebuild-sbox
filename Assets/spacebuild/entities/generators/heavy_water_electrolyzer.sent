@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/generators/heavy_water_electrolyzer.prefab",
+ "Title": "Heavy Water Electrolyzer",
+ "Description": "Concentrates water into heavy water, using lots of energy.",
+ "Category": "Spacebuild Generators",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/generators/ce_large_liquid_nitrogen_compressor.prefab",
+ "Title": "CE Large Liquid Nitrogen Compressor",
+ "Description": "Turns nitrogen into liquid nitrogen, using energy.",
+ "Category": "Spacebuild Generators",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

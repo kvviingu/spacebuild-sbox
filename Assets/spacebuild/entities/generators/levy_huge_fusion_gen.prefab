@@ -1,0 +1,77 @@
+{
+ "RootObject": {
+  "__guid": "d7526792-e74c-5cb1-b645-c6df0bc6e774",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Levy Huge Fusion Gen",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbFusionReactor",
+    "__guid": "3e3a9f02-283a-5cfa-ac6f-97e7579743fd",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Levy Huge Fusion Gen",
+    "Volume": 72368312.0
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "a3249086-ec55-5b38-b41a-5afb8123c857",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/lifesupport/generators/fusiongen.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "ee82df9a-a7fc-5961-859e-7a79556a9a87",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/lifesupport/generators/fusiongen.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "20295089-f9db-5eba-9dac-a69efb81bd44",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

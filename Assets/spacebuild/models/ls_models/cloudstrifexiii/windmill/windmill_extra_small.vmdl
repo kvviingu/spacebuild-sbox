@@ -1,0 +1,125 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode =
+	{
+		_class = "RootNode"
+		children =
+		[
+			{
+				_class = "MaterialGroupList"
+				children =
+				[
+					{
+						_class = "DefaultMaterialGroup"
+						remaps =
+						[
+							{ from = "debugwhite.vmat" to = "spacebuild/materials/missing/debugwhite.vmat" },
+						]
+						use_global_default = false
+						global_default_material = "materials/default.vmat"
+					},
+				]
+			},
+			{
+				_class = "RenderMeshList"
+				children =
+				[
+					{
+						_class = "RenderMeshFile"
+						name = "body"
+						filename = "spacebuild/models/ls_models/cloudstrifexiii/windmill/windmill_extra_small.obj"
+						import_translation = [ 0.0, 0.0, 0.0 ]
+						import_rotation = [ 0.0, 0.0, 0.0 ]
+						import_scale = 1.0
+						align_origin_x_type = "None"
+						align_origin_y_type = "None"
+						align_origin_z_type = "None"
+						parent_bone = ""
+						import_filter =
+						{
+							exclude_by_default = false
+							exception_list = [  ]
+						}
+					},
+				]
+			},
+			{
+				_class = "PhysicsShapeList"
+				children =
+				[
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -3.850, -1.860, -0.000 ],
+							[ -3.850, -1.860, 53.560 ],
+							[ -3.850, 1.840, -0.000 ],
+							[ -3.850, 1.840, 53.560 ],
+							[ -0.950, -4.170, 0.000 ],
+							[ -0.950, -4.170, 53.560 ],
+							[ -0.950, 4.150, -0.000 ],
+							[ -0.950, 4.150, 53.560 ],
+							[ 2.660, -3.350, 0.000 ],
+							[ 2.660, -3.350, 53.560 ],
+							[ 2.660, 3.330, 0.000 ],
+							[ 2.660, 3.330, 53.560 ],
+							[ 4.270, -0.010, 0.000 ],
+							[ 4.270, -0.010, 53.560 ],
+						]
+					},
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -24.550, -6.150, 39.290 ],
+							[ -24.550, -6.150, 63.030 ],
+							[ -24.550, -5.050, 39.290 ],
+							[ -24.550, -5.050, 63.030 ],
+							[ -5.990, -6.150, 24.480 ],
+							[ -5.990, -6.150, 77.840 ],
+							[ -5.990, -5.050, 24.480 ],
+							[ -5.990, -5.050, 77.840 ],
+							[ 17.160, -6.150, 29.770 ],
+							[ 17.160, -6.150, 72.550 ],
+							[ 17.160, -5.050, 29.770 ],
+							[ 17.160, -5.050, 72.550 ],
+							[ 27.460, -6.150, 51.160 ],
+							[ 27.460, -5.050, 51.160 ],
+						]
+					},
+				]
+			},
+			{
+				_class = "PhysicsBodyMarkupList"
+				children =
+				[
+					{
+						_class = "PhysicsBodyMarkup"
+						target_body = ""
+						mass_override = 2000.00
+						inertia_scale = 1.0
+						linear_damping = 0.0
+						angular_damping = 0.0
+						use_mass_center_override = false
+						mass_center_override = [ 0.0, 0.0, 0.0 ]
+						gravity_scale = 1.0
+					},
+				]
+			},
+		]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		base_model_name = ""
+	}
+}

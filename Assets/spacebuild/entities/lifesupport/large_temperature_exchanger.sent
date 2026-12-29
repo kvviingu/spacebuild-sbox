@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/lifesupport/large_temperature_exchanger.prefab",
+ "Title": "Large Temperature Exchanger",
+ "Description": "Keeps players nearby at a comfortable temperature, using energy and water.",
+ "Category": "Spacebuild Life Support",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

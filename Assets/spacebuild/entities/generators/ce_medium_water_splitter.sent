@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/generators/ce_medium_water_splitter.prefab",
+ "Title": "CE Medium Water Splitter",
+ "Description": "Splits water into oxygen and hydrogen, using energy.",
+ "Category": "Spacebuild Generators",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

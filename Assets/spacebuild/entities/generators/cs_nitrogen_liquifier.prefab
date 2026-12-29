@@ -1,0 +1,77 @@
+{
+ "RootObject": {
+  "__guid": "3c5e2cb8-2f94-5849-bc9e-2aedc3bfa8de",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "CS Nitrogen Liquifier",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbNitrogenLiquifier",
+    "__guid": "675904ca-f5f2-52e9-a430-bc6b6fca5ea5",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "CS Nitrogen Liquifier",
+    "Volume": 59315.988
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "6eba5519-7e46-5a46-b6b6-f3f9b1d3dced",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/chipstiks_ls3_models/nitrogenliquifier/nitrogenliquifier.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "50841819-7961-5942-aff7-831d7c3e7f74",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/chipstiks_ls3_models/nitrogenliquifier/nitrogenliquifier.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "deee1dd7-76c0-52b3-a767-676b46e87c2a",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/lifesupport/ce_tiny_black_screen.prefab",
+ "Title": "CE Tiny Black Screen",
+ "Description": "Shows what is stored on its network.",
+ "Category": "Spacebuild Life Support",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

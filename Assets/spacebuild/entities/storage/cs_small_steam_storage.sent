@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/storage/cs_small_steam_storage.prefab",
+ "Title": "CS Small Steam Storage",
+ "Description": "Stores steam.",
+ "Category": "Spacebuild Storage",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

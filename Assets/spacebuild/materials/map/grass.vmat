@@ -1,0 +1,10 @@
+Layer0
+{
+	shader "shaders/complex.shader"
+	TextureColor "spacebuild/materials/map/grass_color.png"
+	TextureNormal "spacebuild/materials/map/grass_normal.png"
+	TextureRoughness "spacebuild/materials/map/grass_rough.png"
+	TextureAmbientOcclusion "spacebuild/materials/map/grass_ao.png"
+	g_flMetalness "0.0"
+	g_vTexCoordScale "[0.22 0.22]"
+}

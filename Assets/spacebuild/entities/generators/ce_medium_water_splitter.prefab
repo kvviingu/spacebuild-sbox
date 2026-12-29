@@ -1,0 +1,77 @@
+{
+ "RootObject": {
+  "__guid": "715b607c-3b24-5a0c-ad9e-1c48b2b3627f",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "CE Medium Water Splitter",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbWaterSplitter",
+    "__guid": "7fa44695-2696-5de4-be47-ac8f679da66a",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "CE Medium Water Splitter",
+    "Volume": 3450.194
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "1a7cf98e-bf7b-5c50-9e0a-17ac575af9a2",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/ce_ls3additional/water_air_extractor/water_air_extractor.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "9a13b90c-d57e-5e08-a516-860cf3c1196b",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/ce_ls3additional/water_air_extractor/water_air_extractor.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "12504055-4d76-5fdc-9c20-1f706fb0c377",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

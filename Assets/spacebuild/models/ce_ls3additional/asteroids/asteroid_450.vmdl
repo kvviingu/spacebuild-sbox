@@ -1,0 +1,118 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode =
+	{
+		_class = "RootNode"
+		children =
+		[
+			{
+				_class = "MaterialGroupList"
+				children =
+				[
+					{
+						_class = "DefaultMaterialGroup"
+						remaps =
+						[
+							{ from = "asteroid_small.vmat" to = "spacebuild/materials/ce_ls3additional/asteroids/asteroid_small.vmat" },
+						]
+						use_global_default = false
+						global_default_material = "materials/default.vmat"
+					},
+				]
+			},
+			{
+				_class = "RenderMeshList"
+				children =
+				[
+					{
+						_class = "RenderMeshFile"
+						name = "body"
+						filename = "spacebuild/models/ce_ls3additional/asteroids/asteroid_450.obj"
+						import_translation = [ 0.0, 0.0, 0.0 ]
+						import_rotation = [ 0.0, 0.0, 0.0 ]
+						import_scale = 1.0
+						align_origin_x_type = "None"
+						align_origin_y_type = "None"
+						align_origin_z_type = "None"
+						parent_bone = ""
+						import_filter =
+						{
+							exclude_by_default = false
+							exception_list = [  ]
+						}
+					},
+				]
+			},
+			{
+				_class = "PhysicsShapeList"
+				children =
+				[
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -732.760, 41.690, -92.200 ],
+							[ -644.760, 41.690, 172.210 ],
+							[ -547.210, 41.690, -318.200 ],
+							[ -454.700, -497.750, -92.200 ],
+							[ -446.440, 367.730, -92.200 ],
+							[ -388.110, 107.600, -415.750 ],
+							[ -387.850, -466.100, 172.210 ],
+							[ -350.520, -375.980, -318.200 ],
+							[ -299.490, 250.860, 298.050 ],
+							[ -285.130, -91.930, 415.750 ],
+							[ -158.720, 445.680, -172.210 ],
+							[ -158.720, 506.200, 190.950 ],
+							[ -112.380, -527.580, -172.210 ],
+							[ -112.380, -527.580, 172.210 ],
+							[ -112.380, -430.040, -318.200 ],
+							[ -112.380, -430.040, 318.200 ],
+							[ -65.900, 159.100, 415.750 ],
+							[ 0.000, 0.000, -450.000 ],
+							[ 0.000, 0.000, 450.000 ],
+							[ 196.220, -454.400, -172.210 ],
+							[ 285.520, -295.300, 379.070 ],
+							[ 300.690, 470.930, -172.210 ],
+							[ 300.690, 531.450, 190.950 ],
+							[ 312.880, -295.300, -348.010 ],
+							[ 381.440, 563.100, 70.190 ],
+							[ 389.990, 288.150, 358.920 ],
+							[ 417.350, 311.830, -348.010 ],
+							[ 422.960, -388.500, 51.440 ],
+							[ 607.300, 54.100, 379.070 ],
+							[ 634.660, 54.100, -348.010 ],
+							[ 749.080, 226.300, 51.440 ],
+							[ 783.340, 54.100, 51.440 ],
+						]
+					},
+				]
+			},
+			{
+				_class = "PhysicsBodyMarkupList"
+				children =
+				[
+					{
+						_class = "PhysicsBodyMarkup"
+						target_body = ""
+						mass_override = 1900.00
+						inertia_scale = 1.0
+						linear_damping = 0.0
+						angular_damping = 0.0
+						use_mass_center_override = false
+						mass_center_override = [ 0.0, 0.0, 0.0 ]
+						gravity_scale = 1.0
+					},
+				]
+			},
+		]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		base_model_name = ""
+	}
+}
