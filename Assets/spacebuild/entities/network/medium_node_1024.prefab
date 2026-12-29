@@ -22,7 +22,9 @@
     "Flags": 0,
     "Title": "Medium Node 1024",
     "Volume": 27907.287,
-    "Range": 1024
+    "Range": 1024,
+    "ScreenCenter": "0,0,10.3",
+    "ScreenWidth": 62.5
    },
    {
     "__type": "Sandbox.ModelRenderer",

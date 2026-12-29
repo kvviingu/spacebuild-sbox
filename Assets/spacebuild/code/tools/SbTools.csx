@@ -49,6 +49,42 @@ public static class SbToolHelpers
 	}
 
 	/// <summary>
+	/// A message only the player using the tool sees. Call it on their side, not the host's.
+	/// </summary>
+	public static void TellMe( string message ) => Sandbox.UI.Notices.AddNotice( "error", Color.Red, message, 6f );
+
+	public const string NeedsNode = "No resource node reaches this. Place one from the spawn menu: Entities > Spacebuild Network.";
+
+	/// <summary>
+	/// The node closest to these parts that reaches the most of them, or null when none reaches any.
+	/// </summary>
+	public static SbNode FindNodeFor( Scene scene, List<GameObject> targets, Connection user )
+	{
+		SbNode best = null;
+		var bestCount = 0;
+		var bestDistance = 0f;
+		foreach ( var node in scene.GetAllComponents<SbNode>() )
+		{
+			if ( !IsMine( node.GameObject, user ) ) continue;
+			var count = 0;
+			var distance = 0f;
+			foreach ( var target in targets )
+			{
+				if ( !target.IsValid() ) continue;
+				var away = (target.WorldPosition - node.WorldPosition).Length;
+				if ( away > node.Range ) continue;
+				count++;
+				distance += away;
+			}
+			if ( count == 0 || count < bestCount || (count == bestCount && distance >= bestDistance) ) continue;
+			best = node;
+			bestCount = count;
+			bestDistance = distance;
+		}
+		return best;
+	}
+
+	/// <summary>
 	/// Work out what cable goes between two parts. Returns false when they can't be connected.
 	/// </summary>
 	public static bool FindKind( SbPart first, SbPart second, bool valveOutput, out SbLinkKind kind )
@@ -237,6 +273,7 @@ public sealed class SbSmartLinkTool : ToolMode
 	[Property, Title( "Cable Width" ), Range( 0.5f, 8f ), Step( 0.5f )] public float Width { get; set; } = 2f;
 
 	readonly List<GameObject> _picked = new List<GameObject>();
+	bool _onNode;
 	int _batch;
 
 	public override string Description => "Link many devices to one node at once";
@@ -244,8 +281,8 @@ public sealed class SbSmartLinkTool : ToolMode
 	protected override void OnStart()
 	{
 		base.OnStart();
-		RegisterAction( ToolInput.Primary, () => "Pick or unpick a device", OnPick );
-		RegisterAction( ToolInput.Secondary, () => "Link " + _picked.Count.ToString() + " picked to this node", OnLink );
+		RegisterAction( ToolInput.Primary, () => _onNode && _picked.Count > 0 ? "Link " + _picked.Count.ToString() + " picked to this node" : "Pick or unpick a device", OnPick );
+		RegisterAction( ToolInput.Secondary, () => "Link " + _picked.Count.ToString() + (_onNode ? " picked to this node" : " picked to the nearest node"), OnLink );
 		RegisterAction( ToolInput.Reload, () => "Forget picked", OnForget );
 	}
 
@@ -259,6 +296,7 @@ public sealed class SbSmartLinkTool : ToolMode
 	{
 		var hit = TraceSelect();
 		IsValidState = hit.IsValid() && SbToolHelpers.IsLinkable( hit.GameObject );
+		_onNode = hit.IsValid() && SbToolHelpers.FindPart( hit.GameObject ) is SbNode;
 		base.OnControl();
 
 		_picked.RemoveAll( x => !x.IsValid() );
@@ -270,6 +308,12 @@ public sealed class SbSmartLinkTool : ToolMode
 		var hit = TraceSelect();
 		if ( !hit.IsValid() || !SbToolHelpers.IsLinkable( hit.GameObject ) ) return;
 		var part = SbToolHelpers.FindPart( hit.GameObject );
+		if ( part is SbNode )
+		{
+			if ( _picked.Count == 0 ) SbToolHelpers.TellMe( "Click the devices first, then the node." );
+			else LinkTo( part, hit );
+			return;
+		}
 		var target = part.IsValid() ? part.GameObject : hit.GameObject;
 		if ( !_picked.Remove( target ) ) _picked.Add( target );
 		ShootEffects( hit );
@@ -277,31 +321,75 @@ public sealed class SbSmartLinkTool : ToolMode
 
 	void OnLink()
 	{
+		if ( _picked.Count == 0 )
+		{
+			SbToolHelpers.TellMe( "Nothing picked yet. Click the devices first." );
+			return;
+		}
+
 		var hit = TraceSelect();
-		if ( !hit.IsValid() || !(SbToolHelpers.FindPart( hit.GameObject ) is SbNode) ) return;
-		_batch++;
-		foreach ( var target in _picked )
-			if ( target.IsValid() ) RequestLink( target, hit.GameObject, Tint, Width, _batch );
+		SbPart node = hit.IsValid() ? SbToolHelpers.FindPart( hit.GameObject ) as SbNode : null;
+		if ( !node.IsValid() ) node = SbToolHelpers.FindNodeFor( Scene, _picked, Player.Network.Owner );
+		if ( !node.IsValid() )
+		{
+			SbToolHelpers.TellMe( SbToolHelpers.NeedsNode );
+			return;
+		}
+		LinkTo( node, hit );
+	}
+
+	void LinkTo( SbPart node, SelectionPoint hit )
+	{
+		RequestLink( new List<GameObject>( _picked ), node.GameObject, Tint, Width );
 		_picked.Clear();
-		ShootEffects( hit );
+		if ( hit.IsValid() ) ShootEffects( hit );
 	}
 
 	void OnForget() => _picked.Clear();
 
 	[Rpc.Host( NetFlags.OwnerOnly )]
-	void RequestLink( GameObject target, GameObject node, Color tint, float width, int batch )
+	void RequestLink( List<GameObject> targets, GameObject target, Color tint, float width )
 	{
-		if ( !target.IsValid() || !node.IsValid() || !CanTarget( target ) || !CanTarget( node ) ) return;
+		var node = SbToolHelpers.FindPart( target ) as SbNode;
+		if ( targets == null || !node.IsValid() || !CanTarget( target ) ) return;
 		if ( !FireToolAction( ToolInput.Secondary ) ) return;
 
-		var first = SbToolHelpers.FindOrMakePart( target );
-		var second = SbToolHelpers.FindPart( node );
-		if ( !first.IsValid() || !second.IsValid() ) return;
-		var link = SbToolHelpers.Connect( Player, first, second, first.WorldPosition, second.WorldPosition, false, tint, Math.Clamp( width, 0.5f, 8f ), false );
-		if ( !link.IsValid() ) return;
+		// One undo takes back the whole batch
+		_batch++;
+		var linked = 0;
+		var far = 0;
+		var failed = 0;
+		foreach ( var picked in targets )
+		{
+			if ( !picked.IsValid() ) continue;
+			var part = CanTarget( picked ) ? SbToolHelpers.FindOrMakePart( picked ) : null;
+			SbLinkKind kind;
+			if ( !SbToolHelpers.FindKind( part, node, false, out kind ) )
+			{
+				failed++;
+				continue;
+			}
+			if ( (part.WorldPosition - node.WorldPosition).Length > SbLink.Reach( part, node, kind ) )
+			{
+				far++;
+				continue;
+			}
 
-		AddUndoObject( link.GameObject, "Smart Link", batch );
-		Track( link.GameObject );
+			var link = SbToolHelpers.Connect( Player, part, node, part.WorldPosition, node.WorldPosition, false, tint, Math.Clamp( width, 0.5f, 8f ), true );
+			if ( !link.IsValid() )
+			{
+				failed++;
+				continue;
+			}
+			AddUndoObject( link.GameObject, "Smart Link", _batch );
+			Track( link.GameObject );
+			linked++;
+		}
+
+		var message = "Linked " + linked.ToString() + (linked == 1 ? " device" : " devices");
+		if ( far > 0 ) message += ", " + far.ToString() + " too far away (this node reaches " + node.Range.ToString( "0" ) + ")";
+		if ( failed > 0 ) message += ", " + failed.ToString() + " can't be linked";
+		SbToolHelpers.Tell( Player, message, far > 0 || failed > 0 );
 		FirePostToolAction( ToolInput.Secondary );
 	}
 }
@@ -315,6 +403,7 @@ public sealed class SbAutoLinkTool : ToolMode
 	[Property, Title( "Cable Colour" )] public Color Tint { get; set; } = new Color( 0.35f, 0.65f, 1f );
 	[Property, Title( "Cable Width" ), Range( 0.5f, 8f ), Step( 0.5f )] public float Width { get; set; } = 2f;
 
+	bool _onNode;
 	int _batch;
 
 	public override string Description => "Link everything you own near a node";
@@ -322,21 +411,35 @@ public sealed class SbAutoLinkTool : ToolMode
 	protected override void OnStart()
 	{
 		base.OnStart();
-		RegisterAction( ToolInput.Primary, () => "Link everything in range of this node", OnLink );
+		RegisterAction( ToolInput.Primary, () => _onNode ? "Link everything in range of this node" : "Link everything near the closest node", OnLink );
 	}
 
 	public override void OnControl()
 	{
 		var hit = TraceSelect();
-		IsValidState = hit.IsValid() && SbToolHelpers.FindPart( hit.GameObject ) is SbNode;
+		_onNode = hit.IsValid() && SbToolHelpers.FindPart( hit.GameObject ) is SbNode;
+		IsValidState = hit.IsValid() && SbToolHelpers.FindPart( hit.GameObject ).IsValid();
 		base.OnControl();
 	}
 
 	void OnLink()
 	{
 		var hit = TraceSelect();
-		if ( !hit.IsValid() || !(SbToolHelpers.FindPart( hit.GameObject ) is SbNode) ) return;
-		RequestAutoLink( hit.GameObject, Tint, Width );
+		if ( !hit.IsValid() ) return;
+		var part = SbToolHelpers.FindPart( hit.GameObject );
+		if ( !part.IsValid() )
+		{
+			SbToolHelpers.TellMe( "Aim at a resource node, or at a device near one." );
+			return;
+		}
+		SbPart node = part as SbNode;
+		if ( !node.IsValid() ) node = SbToolHelpers.FindNodeFor( Scene, new List<GameObject> { part.GameObject }, Player.Network.Owner );
+		if ( !node.IsValid() )
+		{
+			SbToolHelpers.TellMe( SbToolHelpers.NeedsNode );
+			return;
+		}
+		RequestAutoLink( node.GameObject, Tint, Width );
 		ShootEffects( hit );
 	}
 

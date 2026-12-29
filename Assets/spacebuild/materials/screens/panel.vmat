@@ -1,0 +1,14 @@
+// Matte white, tinted by the panels drawn on nodes and screens
+
+Layer0
+{
+	shader "shaders/complex.shader"
+
+	F_SPECULAR 0
+	g_vColorTint "[1.000000 1.000000 1.000000 0.000000]"
+	TextureColor "[1.000000 1.000000 1.000000 0.000000]"
+	TextureNormal "[0.501961 0.501961 1.000000 0.000000]"
+	TextureRoughness "[1.000000 1.000000 1.000000 0.000000]"
+	TextureAmbientOcclusion "[1.000000 1.000000 1.000000 0.000000]"
+	g_flMetalness "0.000"
+}

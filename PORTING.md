@@ -64,3 +64,9 @@ and lighting are new. Two sliding doors on `sb_binarysystem` are now open doorwa
 
 Code, maps and sounds: Apache 2.0, the Spacebuild Development Team (`LICENSE`, `NOTICE`). This is a modified version.
 Models and textures: MIT, from github.com/spacebuild/asset_source_archive (`licenses/`).
+
+## Screens, linking and damage
+
+- Small, medium and large nodes draw the original's panel on top: network number, owner, name, range, joined networks and resources. The Life Support Screen draws its own version, with this network first and other networks in brackets. Both show within 512 units. Tiny nodes and pipes only have the look-at text, same as before.
+- Devices link to a resource node, not to each other. With Smart Link, left-click each device, then click the node. Right-click finishes on the nearest node in reach.
+- Weapons, explosions and hard crashes damage devices. Looking at a damaged one shows its health, and Device Repair fixes it.

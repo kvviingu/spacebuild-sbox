@@ -115,7 +115,11 @@ public static class SbHud
 		var part = trace.GameObject.GetComponentInParent<SbPart>();
 		if ( !part.IsValid() ) return;
 
-		var lines = part.Readout.Split( '\n' );
+		var text = part.Readout;
+		var device = part as SbDevice;
+		if ( device != null && device.MaxHealth > 0f && device.Health < device.MaxHealth )
+			text = "Health: " + MathF.Ceiling( device.Health / device.MaxHealth * 100f ).ToString( "0" ) + "%" + (text.Length > 0 ? "\n" + text : "");
+		var lines = text.Split( '\n' );
 		var height = (34f + lines.Length * 20f) * scale;
 		var width = 270f * scale;
 		var left = Screen.Width * 0.5f + 48f * scale;

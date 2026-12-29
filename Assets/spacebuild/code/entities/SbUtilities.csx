@@ -184,6 +184,104 @@ public sealed class SbProbe : SbDevice
 }
 
 /// <summary>
+/// The panel drawn on nodes and screens. Same size, colours and spacing as the original: 1250 by 675 pixels,
+/// with a 60 pixel title and 40 pixel lines.
+/// </summary>
+public sealed class SbPanel
+{
+	const float PixelsWide = 1250f;
+	const float PixelsHigh = 675f;
+	const float Border = 5f;
+	const float Distance = 512f;
+	public const int LineLength = 47;
+
+	GameObject _root;
+	readonly List<TextRenderer> _rows = new List<TextRenderer>();
+	string _shown;
+
+	/// <summary>
+	/// Call this every frame. Nothing shows when the text is empty or the camera is far away.
+	/// </summary>
+	public void Draw( GameObject owner, Vector3 center, float width, Color border, bool title, string text )
+	{
+		var camera = owner.Scene.Camera;
+		var visible = !string.IsNullOrEmpty( text ) && camera.IsValid() && (camera.WorldPosition - owner.WorldPosition).Length < Distance;
+		if ( !_root.IsValid() )
+		{
+			if ( !visible ) return;
+			Build( owner, center, width / PixelsWide, border );
+		}
+		if ( _root.Enabled != visible ) _root.Enabled = visible;
+		if ( !visible || _shown == text ) return;
+		_shown = text;
+
+		var lines = text.Split( '\n' );
+		var top = 10f;
+		var spacing = 70f;
+		if ( lines.Length > 1 ) spacing = MathF.Min( 70f, (PixelsHigh - 20f - (title ? 70f : 0f)) / (lines.Length - (title ? 1 : 0)) );
+		for ( int i = 0; i < Math.Max( lines.Length, _rows.Count ); i++ )
+		{
+			if ( i == _rows.Count ) _rows.Add( AddRow() );
+			var row = _rows[i];
+			row.GameObject.Enabled = i < lines.Length;
+			if ( i >= lines.Length ) continue;
+
+			var isTitle = title && i == 0;
+			row.FontSize = isTitle ? 60f : MathF.Min( MathF.Min( 40f, spacing ), 1900f / Math.Max( 1, lines[i].Length ) );
+			row.Color = isTitle ? Color.White : new Color( 0.784f, 0.784f, 1f );
+			row.Text = lines[i];
+			row.GameObject.LocalPosition = At( 15f, top, 0.004f * PixelsWide );
+			top += isTitle ? 70f : spacing;
+		}
+	}
+
+	// Pixels from the top left corner. The panel lies flat and its top points forward.
+	static Vector3 At( float x, float y, float up ) => new Vector3( PixelsHigh * 0.5f - y, PixelsWide * 0.5f - x, up );
+
+	void Build( GameObject owner, Vector3 center, float scale, Color border )
+	{
+		_rows.Clear();
+		_shown = null;
+		_root = new GameObject( owner, true, "panel" );
+		_root.NetworkMode = NetworkMode.Never;
+		_root.Flags |= GameObjectFlags.NotSaved | GameObjectFlags.NotNetworked;
+		_root.LocalPosition = center;
+		_root.LocalScale = new Vector3( scale, scale, scale );
+
+		AddBox( 0f, 0f, PixelsWide, PixelsHigh, 4f, Color.Black );
+		AddBox( -Border, -Border, PixelsWide + Border * 2f, Border, 6f, border );
+		AddBox( -Border, PixelsHigh, PixelsWide + Border * 2f, Border, 6f, border );
+		AddBox( -Border, 0f, Border, PixelsHigh, 6f, border );
+		AddBox( PixelsWide, 0f, Border, PixelsHigh, 6f, border );
+	}
+
+	void AddBox( float left, float top, float width, float height, float thick, Color color )
+	{
+		var go = new GameObject( _root, true, "box" );
+		var box = go.AddComponent<ModelRenderer>();
+		box.Model = Model.Load( "models/dev/box.vmdl" );
+		box.MaterialOverride = Material.Load( "spacebuild/materials/screens/panel.vmat" );
+		box.Tint = color;
+		var size = box.Model.Bounds.Size;
+		go.LocalPosition = At( left + width * 0.5f, top + height * 0.5f, 0f );
+		go.LocalScale = new Vector3( height / size.x, width / size.y, thick / size.z );
+	}
+
+	TextRenderer AddRow()
+	{
+		var go = new GameObject( _root, true, "row" );
+		go.LocalRotation = Rotation.LookAt( Vector3.Down, Vector3.Forward );
+		var row = go.AddComponent<TextRenderer>();
+		row.FontFamily = "Verdana";
+		row.FontWeight = 600;
+		row.Scale = 1f;
+		row.HorizontalAlignment = TextRenderer.HAlignment.Left;
+		row.VerticalAlignment = TextRenderer.VAlignment.Top;
+		return row;
+	}
+}
+
+/// <summary>
 /// Shows what's on its network. Pick what to show in the inspector, or leave that empty to show everything.
 /// </summary>
 [Title( "Life Support Screen" ), Category( "Spacebuild" ), Icon( "monitor" ), Pip( PipCategory.Device )]
@@ -200,7 +298,12 @@ public sealed class SbScreen : SbDevice
 	[Property] public Vector3 ScreenCenter { get; set; }
 	[Property] public Vector2 ScreenSize { get; set; } = new Vector2( 48f, 24f );
 
-	TextRenderer _text;
+	/// <summary>
+	/// What the screen says.
+	/// </summary>
+	[Sync( SyncFlags.FromHost )] public string ScreenText { get; set; } = "";
+
+	SbPanel _panel;
 
 	protected override float BaseVolume => 11829f;
 	protected override float BaseMass => 20f;
@@ -252,29 +355,36 @@ public sealed class SbScreen : SbDevice
 		PlaySound( SbSounds.Warning );
 	}
 
+	public override void UpdateReadout()
+	{
+		base.UpdateReadout();
+
+		var text = "Resource: amount/maxamount   [amount/maxamount in other nodes]";
+		var shown = ShownResources;
+		foreach ( var resource in shown )
+		{
+			var here = 0f;
+			var hereMax = 0f;
+			SbStore store;
+			if ( Holder.Net != null && Holder.Net.Stores.TryGetValue( resource, out store ) )
+			{
+				here = store.Value;
+				hereMax = store.Max;
+			}
+			var other = Holder.Net != null ? Holder.Net.Amount( resource ) - here : 0f;
+			var otherMax = Holder.Net != null ? Holder.Net.Capacity( resource ) - hereMax : 0f;
+			text += "\n" + SbRes.Title( resource ) + ": " + MathF.Round( here ).ToString( "0" ) + "/" + MathF.Round( hereMax ).ToString( "0" )
+				+ "   [" + MathF.Round( other ).ToString( "0" ) + "/" + MathF.Round( otherMax ).ToString( "0" ) + "]";
+		}
+		if ( shown.Count == 0 ) text += "\nNo resources Selected";
+		if ( ScreenText != text ) ScreenText = text;
+	}
+
 	protected override void OnUpdate()
 	{
 		base.OnUpdate();
-
-		if ( !_text.IsValid() )
-		{
-			if ( !Active ) return;
-			var go = new GameObject( GameObject, true, "screen text" );
-			go.NetworkMode = NetworkMode.Never;
-			go.Flags |= GameObjectFlags.NotSaved | GameObjectFlags.NotNetworked;
-			go.LocalPosition = ScreenCenter + Vector3.Up * 0.3f;
-			go.LocalRotation = Rotation.LookAt( Vector3.Up, Vector3.Forward );
-			_text = go.AddComponent<TextRenderer>();
-			_text.Color = new Color( 0.55f, 0.9f, 1f );
-			_text.FontSize = 64f;
-		}
-
-		_text.Enabled = Active;
-		if ( !Active ) return;
-
-		var lines = Math.Max( 4, Readout.Split( '\n' ).Length + 1 );
-		_text.Scale = ScreenSize.y / (lines * 80f);
-		if ( _text.Text != Readout ) _text.Text = Readout;
+		if ( _panel == null ) _panel = new SbPanel();
+		_panel.Draw( GameObject, ScreenCenter + Vector3.Up * 0.3f, ScreenSize.x, new Color( 0.608f, 0.608f, 1f ), false, Active ? ScreenText : "" );
 	}
 }
 

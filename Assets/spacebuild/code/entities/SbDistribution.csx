@@ -16,6 +16,24 @@ public sealed class SbNode : SbDevice
 	[Property, Sync, ClientEditable, Group( "Node" )] public string NodeName { get; set; } = "";
 
 	/// <summary>
+	/// The middle of the screen on top and how wide it is. Pipes and tiny nodes have none, same as the original.
+	/// </summary>
+	[Property] public Vector3 ScreenCenter { get; set; }
+	[Property] public float ScreenWidth { get; set; }
+
+	/// <summary>
+	/// The number of this node's network, for telling nodes apart.
+	/// </summary>
+	[Sync( SyncFlags.FromHost )] public int NetId { get; set; }
+
+	/// <summary>
+	/// What the screen says. The first line is the title.
+	/// </summary>
+	[Sync( SyncFlags.FromHost )] public string ScreenText { get; set; } = "";
+
+	SbPanel _panel;
+
+	/// <summary>
 	/// The pool. Only filled in on the host.
 	/// </summary>
 	public SbNet Net = new SbNet();
@@ -38,6 +56,64 @@ public sealed class SbNode : SbDevice
 		foreach ( var resource in resources )
 			text += "\n" + SbRes.Title( resource ) + ": " + MathF.Round( Net.Amount( resource ) ).ToString( "N0" ) + " / " + MathF.Round( Net.Capacity( resource ) ).ToString( "N0" );
 		if ( Readout != text ) Readout = text;
+		if ( ScreenWidth > 0f ) UpdateScreenText( resources );
+	}
+
+	/// <summary>
+	/// The original's overlay text, line by line.
+	/// </summary>
+	void UpdateScreenText( List<string> resources )
+	{
+		var nodes = Scene.GetAllComponents<SbNode>().ToList();
+		if ( NetId == 0 )
+		{
+			var last = 0;
+			foreach ( var node in nodes ) last = Math.Max( last, node.NetId );
+			NetId = last + 1;
+		}
+
+		var ownable = GameObject.Root.GetComponent<Ownable>( true );
+		var owner = ownable.IsValid() ? ownable.Owner : null;
+		var text = "Network " + NetId.ToString();
+		text += "\nOwner: " + (owner != null ? owner.DisplayName : "World");
+		if ( !string.IsNullOrWhiteSpace( NodeName ) ) text += "\nNodename: " + NodeName;
+		text += "\nRange: " + Range.ToString( "0" );
+
+		var connected = "";
+		foreach ( var node in nodes )
+			if ( node != this && Net.Links.Contains( node.Net ) ) connected += node.NetId.ToString() + " ";
+		if ( connected.Length > 0 ) text += "\nConnected to networks: " + connected;
+
+		if ( resources.Count == 0 ) text += "\nNo resources connected";
+		else
+		{
+			// Up to three to a line, as long as they fit
+			text += "\nResources: ";
+			var line = "";
+			var count = 0;
+			foreach ( var resource in resources )
+			{
+				var item = "[" + SbRes.Title( resource ) + ": " + MathF.Round( Net.Amount( resource ) ).ToString( "0" ) + "/" + MathF.Round( Net.Capacity( resource ) ).ToString( "0" ) + "] ";
+				if ( count == 3 || (count > 0 && line.Length + item.Length > SbPanel.LineLength) )
+				{
+					text += "\n   " + line;
+					line = "";
+					count = 0;
+				}
+				line += item;
+				count++;
+			}
+			text += "\n   " + line;
+		}
+		if ( ScreenText != text ) ScreenText = text;
+	}
+
+	protected override void OnUpdate()
+	{
+		base.OnUpdate();
+		if ( ScreenWidth <= 0f ) return;
+		if ( _panel == null ) _panel = new SbPanel();
+		_panel.Draw( GameObject, ScreenCenter, ScreenWidth, new Color( 0.608f, 0.608f, 0.608f ), true, ScreenText );
 	}
 
 	protected override void OnDestroy()
