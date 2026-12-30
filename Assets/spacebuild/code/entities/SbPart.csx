@@ -206,4 +206,8 @@ public static class SbSounds
 	public const string RiftOpen = "spacebuild/sounds/rift_open.sound";
 	public const string RiftClose = "spacebuild/sounds/rift_close.sound";
 	public const string RiftTravel = "spacebuild/sounds/rift_travel.sound";
+	public const string Fold = "spacebuild/sounds/fold.sound";
+	public const string ShieldUp = "spacebuild/sounds/shield_up.sound";
+	public const string ShieldDown = "spacebuild/sounds/shield_down.sound";
+	public const string ShieldHit = "spacebuild/sounds/shield_hit.sound";
 }

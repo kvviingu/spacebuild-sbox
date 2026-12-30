@@ -1,0 +1,13 @@
+// Pale folded plates of the fold pad and the ship shield
+
+Layer0
+{
+	shader "shaders/complex.shader"
+
+	g_vColorTint "[1.000000 1.000000 1.000000 0.000000]"
+	TextureColor "[0.550000 0.600000 0.580000 0.000000]"
+	TextureNormal "[0.501961 0.501961 1.000000 0.000000]"
+	TextureAmbientOcclusion "[1.000000 1.000000 1.000000 0.000000]"
+	TextureRoughness "[0.400000 0.400000 0.400000 0.000000]"
+	g_flMetalness "0.200"
+}

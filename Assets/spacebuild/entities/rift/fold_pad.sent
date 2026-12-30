@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/rift/fold_pad.prefab",
+ "Title": "Fold Pad",
+ "Description": "Swaps what stands on it with what stands on another Fold Pad. Pick which one on its screen.",
+ "Category": "Spacebuild Rift",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

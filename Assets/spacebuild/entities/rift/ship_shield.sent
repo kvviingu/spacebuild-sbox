@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/rift/ship_shield.prefab",
+ "Title": "Ship Shield",
+ "Description": "Wraps the ship it is on in a shield that soaks up damage and throws back what flies at it. Needs energy.",
+ "Category": "Spacebuild Rift",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

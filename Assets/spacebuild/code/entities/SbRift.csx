@@ -10,10 +10,92 @@ public enum SbRiftState
 }
 
 /// <summary>
+/// A device that puts things somewhere else.
+/// </summary>
+[Hide]
+public class SbTransporter : SbDevice
+{
+	/// <summary>
+	/// A name nobody else has. A copy of "Europa 2" is "Europa 3", not "Europa 2 1".
+	/// </summary>
+	public static string FreeName( string name, List<string> taken, string fallback )
+	{
+		if ( !string.IsNullOrEmpty( name ) && !taken.Contains( name ) ) return name;
+		var start = string.IsNullOrEmpty( name ) ? fallback : name;
+		var cut = start.LastIndexOf( ' ' );
+		int old;
+		if ( !string.IsNullOrEmpty( name ) && cut > 0 && int.TryParse( start.Substring( cut + 1 ), out old ) ) start = start.Substring( 0, cut );
+		var number = 1;
+		while ( taken.Contains( start + " " + number.ToString() ) ) number++;
+		return start + " " + number.ToString();
+	}
+
+	/// <summary>
+	/// Everything that moves together with a body, through any kind of joint. Null if part of it can't move.
+	/// </summary>
+	public static List<Rigidbody> Group( Rigidbody start )
+	{
+		var found = new List<Rigidbody>();
+		var waiting = new List<Rigidbody> { start };
+		while ( waiting.Count > 0 )
+		{
+			var body = waiting[waiting.Count - 1];
+			waiting.RemoveAt( waiting.Count - 1 );
+			if ( !body.IsValid() || found.Contains( body ) ) continue;
+			if ( !body.MotionEnabled ) return null;
+			found.Add( body );
+			foreach ( var joint in body.Joints )
+			{
+				if ( !joint.IsValid() || !joint.Enabled ) continue;
+				waiting.Add( SbShip.BodyOf( joint.GameObject ) );
+				if ( joint.Body.IsValid() ) waiting.Add( SbShip.BodyOf( joint.Body ) );
+			}
+		}
+		return found;
+	}
+
+	public static Vector3 Middle( List<Rigidbody> bodies )
+	{
+		var sum = Vector3.Zero;
+		var mass = 0f;
+		foreach ( var body in bodies )
+		{
+			var weight = MathF.Max( body.Mass, 1f );
+			sum += (SbShip.IsPlayers( body ) ? body.WorldPosition + Vector3.Up * 36f : body.WorldTransform.PointToWorld( body.MassCenter )) * weight;
+			mass += weight;
+		}
+		return sum / mass;
+	}
+
+	/// <summary>
+	/// Whoever simulates an object has to move it.
+	/// </summary>
+	[Rpc.Broadcast( NetFlags.HostOnly )]
+	public void Move( GameObject target, Vector3 position, Rotation rotation, Vector3 velocity, Vector3 spin, Rotation turn )
+	{
+		if ( !target.IsValid() || target.IsProxy ) return;
+		target.WorldPosition = position;
+		target.WorldRotation = rotation;
+		target.Transform.ClearInterpolation();
+		target.Network.ClearInterpolation();
+		var body = target.GetComponent<Rigidbody>( true );
+		if ( body.IsValid() )
+		{
+			body.Velocity = velocity;
+			body.AngularVelocity = spin;
+		}
+		var controller = target.GetComponent<PlayerController>( true );
+		if ( !controller.IsValid() ) return;
+		var ahead = turn * controller.EyeAngles.ToRotation().Forward;
+		controller.EyeAngles = Rotation.LookAt( ahead ).Angles().WithRoll( 0f );
+	}
+}
+
+/// <summary>
 /// A gate that opens a way to another one. Players, props and whole ships go through, in both directions.
 /// </summary>
 [Title( "Rift Gate" ), Category( "Spacebuild" ), Icon( "door_sliding" )]
-public sealed class SbRiftGate : SbDevice
+public sealed class SbRiftGate : SbTransporter
 {
 	/// <summary>
 	/// How much bigger than the small gate this one is.
@@ -140,32 +222,9 @@ public sealed class SbRiftGate : SbDevice
 	protected override void OnStart()
 	{
 		base.OnStart();
-		if ( Networking.IsHost ) NameIt();
-	}
-
-	/// <summary>
-	/// Every gate gets a name of its own, also a pasted one. Host only.
-	/// </summary>
-	void NameIt()
-	{
-		var others = Scene.GetAllComponents<SbRiftGate>().Where( x => x != this ).Select( x => x.GateName ).ToList();
-		if ( !string.IsNullOrEmpty( GateName ) && !others.Contains( GateName ) ) return;
-		var start = GateName;
-		if ( string.IsNullOrEmpty( start ) )
-		{
-			var field = World.FindField( WorldPosition );
-			start = field != null && !string.IsNullOrEmpty( field.Name ) ? field.Name : "Gate";
-		}
-		else
-		{
-			// A copy of "Europa 2" is "Europa 3", not "Europa 2 1"
-			var cut = start.LastIndexOf( ' ' );
-			int old;
-			if ( cut > 0 && int.TryParse( start.Substring( cut + 1 ), out old ) ) start = start.Substring( 0, cut );
-		}
-		var number = 1;
-		while ( others.Contains( start + " " + number.ToString() ) ) number++;
-		GateName = start + " " + number.ToString();
+		if ( !Networking.IsHost ) return;
+		var field = World.FindField( WorldPosition );
+		GateName = FreeName( GateName, Scene.GetAllComponents<SbRiftGate>().Where( x => x != this ).Select( x => x.GateName ).ToList(), field != null && !string.IsNullOrEmpty( field.Name ) ? field.Name : "Gate" );
 	}
 
 	// ------------------------------------------------------------------ opening
@@ -311,43 +370,9 @@ public sealed class SbRiftGate : SbDevice
 	Vector3 FromGate( Vector3 place ) => WorldPosition + WorldRotation * ((place + Vector3.Up * Floor) * Size);
 
 	/// <summary>
-	/// Everything that moves together with a body, through any kind of joint. Null if part of it can't move or is a gate in use.
+	/// Whether one of the two gates is on this, which can't go through itself.
 	/// </summary>
-	List<Rigidbody> Group( Rigidbody start )
-	{
-		var found = new List<Rigidbody>();
-		var waiting = new List<Rigidbody> { start };
-		while ( waiting.Count > 0 )
-		{
-			var body = waiting[waiting.Count - 1];
-			waiting.RemoveAt( waiting.Count - 1 );
-			if ( !body.IsValid() || found.Contains( body ) ) continue;
-			if ( !body.MotionEnabled ) return null;
-			found.Add( body );
-			foreach ( var gate in body.GetComponentsInChildren<SbRiftGate>( true ) )
-				if ( gate == this || gate == Target ) return null;
-			foreach ( var joint in body.Joints )
-			{
-				if ( !joint.IsValid() || !joint.Enabled ) continue;
-				waiting.Add( SbShip.BodyOf( joint.GameObject ) );
-				if ( joint.Body.IsValid() ) waiting.Add( SbShip.BodyOf( joint.Body ) );
-			}
-		}
-		return found;
-	}
-
-	static Vector3 Middle( List<Rigidbody> bodies )
-	{
-		var sum = Vector3.Zero;
-		var mass = 0f;
-		foreach ( var body in bodies )
-		{
-			var weight = MathF.Max( body.Mass, 1f );
-			sum += (SbShip.IsPlayers( body ) ? body.WorldPosition + Vector3.Up * 36f : body.WorldTransform.PointToWorld( body.MassCenter )) * weight;
-			mass += weight;
-		}
-		return sum / mass;
-	}
+	bool IsEnd( Rigidbody body ) => body.GetComponentsInChildren<SbRiftGate>( true ).Any( x => x == this || x == Target );
 
 	/// <summary>
 	/// Look for things around the gate now and then. Going through all joints every tick would be slow.
@@ -362,7 +387,7 @@ public sealed class SbRiftGate : SbDevice
 			// Someone in a seat goes with the seat
 			if ( body.GameObject.Parent.IsValid() && !(body.GameObject.Parent is Scene) ) continue;
 			var bodies = Group( body );
-			if ( bodies == null ) continue;
+			if ( bodies == null || bodies.Any( IsEnd ) ) continue;
 			done.AddRange( bodies );
 			var id = bodies.Select( x => x.Id ).Min();
 			Traveler traveler;
@@ -461,29 +486,6 @@ public sealed class SbRiftGate : SbDevice
 		from.PlaySound( SbSounds.RiftTravel );
 		Flash();
 		from.Flash();
-	}
-
-	/// <summary>
-	/// Whoever simulates an object has to move it.
-	/// </summary>
-	[Rpc.Broadcast( NetFlags.HostOnly )]
-	public void Move( GameObject target, Vector3 position, Rotation rotation, Vector3 velocity, Vector3 spin, Rotation turn )
-	{
-		if ( !target.IsValid() || target.IsProxy ) return;
-		target.WorldPosition = position;
-		target.WorldRotation = rotation;
-		target.Transform.ClearInterpolation();
-		target.Network.ClearInterpolation();
-		var body = target.GetComponent<Rigidbody>( true );
-		if ( body.IsValid() )
-		{
-			body.Velocity = velocity;
-			body.AngularVelocity = spin;
-		}
-		var controller = target.GetComponent<PlayerController>( true );
-		if ( !controller.IsValid() ) return;
-		var ahead = turn * controller.EyeAngles.ToRotation().Forward;
-		controller.EyeAngles = Rotation.LookAt( ahead ).Angles().WithRoll( 0f );
 	}
 
 	[Rpc.Broadcast( NetFlags.HostOnly )]
@@ -604,26 +606,10 @@ public sealed class SbRiftConsole : SbDevice
 	public SbRiftGate Gate => Scene.GetAllComponents<SbRiftGate>().Where( x => (x.WorldPosition - WorldPosition).Length < Reach )
 		.OrderBy( x => (x.WorldPosition - WorldPosition).Length ).FirstOrDefault();
 
-	/// <summary>
-	/// The line of the screen someone looks at, from 0, or -1. The spacing is <see cref="SbPanel"/>'s for eight lines.
-	/// </summary>
-	int LineAt( Vector3 eye, Vector3 look )
-	{
-		var screen = Screen;
-		if ( !screen.IsValid() ) return -1;
-		var from = screen.WorldRotation.Inverse * (eye - screen.WorldPosition);
-		var along = screen.WorldRotation.Inverse * look;
-		if ( from.z <= 0f || along.z >= -0.01f ) return -1;
-		var hit = (from + along * (from.z / -along.z)) * (1250f / ScreenWidth);
-		if ( MathF.Abs( hit.y ) > 625f || MathF.Abs( hit.x ) > 337f ) return -1;
-		var top = 337.5f - hit.x - 10f;
-		return top < 70f ? 0 : Math.Min( 7, 1 + (int)((top - 70f) / 70f) );
-	}
-
 	protected override void OnUsed( Player player )
 	{
 		var eye = player.EyeTransform;
-		Pick( LineAt( eye.Position, eye.Rotation.Forward ) );
+		Pick( SbPanel.LineAt( Screen, ScreenWidth, eye.Position, eye.Rotation.Forward ) );
 	}
 
 	/// <summary>
@@ -701,18 +687,7 @@ public sealed class SbRiftConsole : SbDevice
 		if ( !screen.IsValid() || !camera.IsValid() ) return;
 		if ( _panel == null ) _panel = new SbPanel();
 
-		var text = ScreenText;
-		if ( (camera.WorldPosition - screen.WorldPosition).Length < 120f )
-		{
-			var line = LineAt( camera.WorldPosition, camera.WorldRotation.Forward );
-			var lines = text.Split( '\n' );
-			if ( line >= 1 && line < lines.Length && lines[line].Trim().Length > 0 )
-			{
-				lines[line] = "> " + lines[line];
-				text = string.Join( "\n", lines );
-			}
-		}
-		_panel.Draw( screen, Vector3.Zero, ScreenWidth, new Color( 1f, 0.46f, 0.1f ), true, text );
+		_panel.Draw( screen, Vector3.Zero, ScreenWidth, new Color( 1f, 0.46f, 0.1f ), true, SbPanel.Mark( screen, ScreenWidth, ScreenText ) );
 	}
 }
 

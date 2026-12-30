@@ -1,0 +1,77 @@
+{
+ "RootObject": {
+  "__guid": "9aacdd4b-a7b8-51cb-8772-8f33e2f58c72",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Ship Shield",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbShipShield",
+    "__guid": "dc4c0977-4d02-5b23-8767-a0d9b7e6863d",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Ship Shield",
+    "Volume": 4084
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "2fd46a84-36e8-5d6f-9dd5-4221ff207722",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/fold/shield_emitter.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "c304fcb6-2bd6-5b40-831a-b55f38d83de3",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/fold/shield_emitter.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "ee752206-6ff9-54cd-8649-89d297e127a8",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

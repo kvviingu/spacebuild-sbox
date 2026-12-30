@@ -264,8 +264,14 @@ public sealed class SbPanel
 		{
 			if ( i == _rows.Count ) _rows.Add( AddRow() );
 			var row = _rows[i];
-			row.GameObject.Enabled = i < lines.Length;
-			if ( i >= lines.Length ) continue;
+			// A row that was never given any text shows the engine's own
+			var blank = i >= lines.Length || lines[i].Trim().Length == 0;
+			row.GameObject.Enabled = !blank;
+			if ( blank )
+			{
+				top += title && i == 0 ? 70f : spacing;
+				continue;
+			}
 
 			var isTitle = title && i == 0;
 			row.FontSize = isTitle ? 60f : MathF.Min( MathF.Min( 40f, spacing ), 1900f / Math.Max( 1, lines[i].Length ) );
@@ -274,6 +280,35 @@ public sealed class SbPanel
 			row.GameObject.LocalPosition = At( 15f, top, 0.004f * PixelsWide );
 			top += isTitle ? 70f : spacing;
 		}
+	}
+
+	/// <summary>
+	/// The line of an eight line panel with a title that someone looks at, from 0, or -1.
+	/// </summary>
+	public static int LineAt( GameObject screen, float width, Vector3 eye, Vector3 look )
+	{
+		if ( !screen.IsValid() ) return -1;
+		var from = screen.WorldRotation.Inverse * (eye - screen.WorldPosition);
+		var along = screen.WorldRotation.Inverse * look;
+		if ( from.z <= 0f || along.z >= -0.01f ) return -1;
+		var hit = (from + along * (from.z / -along.z)) * (PixelsWide / width);
+		if ( MathF.Abs( hit.y ) > PixelsWide * 0.5f || MathF.Abs( hit.x ) > PixelsHigh * 0.5f ) return -1;
+		var top = PixelsHigh * 0.5f - hit.x - 10f;
+		return top < 70f ? 0 : Math.Min( 7, 1 + (int)((top - 70f) / 70f) );
+	}
+
+	/// <summary>
+	/// The text with an arrow in front of the line the player looks at.
+	/// </summary>
+	public static string Mark( GameObject screen, float width, string text )
+	{
+		var camera = screen.Scene.Camera;
+		if ( !camera.IsValid() || (camera.WorldPosition - screen.WorldPosition).Length > 120f ) return text;
+		var line = LineAt( screen, width, camera.WorldPosition, camera.WorldRotation.Forward );
+		var lines = text.Split( '\n' );
+		if ( line < 1 || line >= lines.Length || lines[line].Trim().Length == 0 ) return text;
+		lines[line] = "> " + lines[line];
+		return string.Join( "\n", lines );
 	}
 
 	// Pixels from the top left corner. The panel lies flat and its top points forward.

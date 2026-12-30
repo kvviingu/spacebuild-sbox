@@ -1,0 +1,96 @@
+{
+ "RootObject": {
+  "__guid": "ecf09ac2-68ea-561a-856e-614a58dc70e3",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Fold Pad",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbFoldPad",
+    "__guid": "c168f150-6a69-58f7-9803-8b2c431cb6a9",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Fold Pad",
+    "Volume": 4084
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "0dae4eff-e74e-5ff9-882d-d59fc4e70454",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/fold/fold_pad.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "fcf5c205-00e4-5bc3-acce-b0a22407fc22",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/fold/fold_pad.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "02bf8db7-fe44-525b-b96c-6f62c0b5ad47",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [
+   {
+    "__guid": "4e7bb907-eb8f-5ff5-aac5-a264a67af8a1",
+    "__version": 2,
+    "Flags": 0,
+    "Name": "screen",
+    "Position": "-56.7702,0.0000,40.1928",
+    "Rotation": "0.422618,0.000000,0.906308,0.000000",
+    "Scale": "1,1,1",
+    "Tags": "",
+    "Enabled": true,
+    "NetworkMode": 2,
+    "NetworkFlags": 0,
+    "NetworkOrphaned": 0,
+    "NetworkTransmit": true,
+    "OwnerTransfer": 1,
+    "Components": [],
+    "Children": []
+   }
+  ],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

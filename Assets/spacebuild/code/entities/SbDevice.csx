@@ -201,7 +201,7 @@ public class SbDevice : SbPart, Component.IPressable
 		// The relay must never break by itself
 		var prop = GetComponent<Prop>( true );
 		if ( prop.IsValid() ) prop.Health = RelayHealth;
-		TakeDamage( damage.Damage );
+		TakeDamage( SbShipShield.Guard( GameObject, damage, damage.Damage ) );
 	}
 
 	/// <summary>
