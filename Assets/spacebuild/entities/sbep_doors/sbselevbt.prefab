@@ -1,0 +1,89 @@
+{
+ "RootObject": {
+  "__guid": "5049f275-917e-59fa-a107-c84091ee4cc1",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "SBSelevBT",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbDoor",
+    "__guid": "70130c40-aa88-512f-b469-561076ab42bb",
+    "__enabled": true,
+    "Flags": 0,
+    "OpensByHand": true
+   },
+   {
+    "__type": "Sandbox.Prop",
+    "__guid": "1c8a35bc-06a2-57a8-afbb-8b066dbb512b",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "Health": 0,
+    "IsStatic": false,
+    "MaterialGroup": null,
+    "Model": "spacebuild/models/sbep/smallbridge/elevators_small/sbselevbt.vmdl",
+    "StartAsleep": false,
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "065d5b9d-8d4a-5be8-833e-41c0493dd400",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/sbep/smallbridge/elevators_small/sbselevbt.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "f0eb02d6-da50-5e4c-ae2f-86d80e7911de",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/sbep/smallbridge/elevators_small/sbselevbt.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "0070d3e2-1e25-50d2-a816-03c10fc626ca",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

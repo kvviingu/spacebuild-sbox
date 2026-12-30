@@ -1,0 +1,89 @@
+{
+ "RootObject": {
+  "__guid": "ec1b400e-1c97-5968-a29c-ca62dc9ff228",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Doublehatch",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbDoor",
+    "__guid": "bda69013-c4a2-5531-b6f3-4c45e67e3ee1",
+    "__enabled": true,
+    "Flags": 0,
+    "OpensByHand": true
+   },
+   {
+    "__type": "Sandbox.Prop",
+    "__guid": "0bb35094-742a-55b5-a465-382a52648626",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "Health": 0,
+    "IsStatic": false,
+    "MaterialGroup": null,
+    "Model": "spacebuild/models/sbep/slyfo/doublehatch.vmdl",
+    "StartAsleep": false,
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "0c1c6eac-186c-554a-a039-f5e749d171c1",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/sbep/slyfo/doublehatch.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "3096c1d1-25e5-5b60-8066-01bb73972ff8",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/sbep/slyfo/doublehatch.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "af030a1b-c5b6-5da2-910b-cc30ac7302c8",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

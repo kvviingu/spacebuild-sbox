@@ -30,7 +30,7 @@
 					{
 						_class = "RenderMeshFile"
 						name = "body"
-						filename = "spacebuild/models/sbep/cerus/modbridge/misc/doors/door13a_anim.obj"
+						filename = "spacebuild/models/sbep/cerus/modbridge/misc/doors/door13a_anim.dmx"
 						import_translation = [ 0.0, 0.0, 0.0 ]
 						import_rotation = [ 0.0, 0.0, 0.0 ]
 						import_scale = 1.0
@@ -45,6 +45,49 @@
 						}
 					},
 				]
+			},
+			{
+				_class = "AnimationList"
+				children =
+				[
+					{
+						_class = "AnimFile"
+						name = "open"
+						source_filename = "spacebuild/models/sbep/cerus/modbridge/misc/doors/door13a_anim_open.dmx"
+						activity_name = ""
+						activity_weight = 1
+						fade_in_time = 0.0
+						fade_out_time = 0.0
+						looping = false
+						delta = false
+						worldSpace = false
+						hidden = false
+						start_frame = -1
+						end_frame = -1
+						framerate = -1.0
+						take = 0
+						reverse = false
+					},
+					{
+						_class = "AnimFile"
+						name = "close"
+						source_filename = "spacebuild/models/sbep/cerus/modbridge/misc/doors/door13a_anim_close.dmx"
+						activity_name = ""
+						activity_weight = 1
+						fade_in_time = 0.0
+						fade_out_time = 0.0
+						looping = false
+						delta = false
+						worldSpace = false
+						hidden = false
+						start_frame = -1
+						end_frame = -1
+						framerate = -1.0
+						take = 0
+						reverse = false
+					},
+				]
+				default_root_bone_name = ""
 			},
 			{
 				_class = "PhysicsShapeList"

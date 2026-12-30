@@ -1,0 +1,89 @@
+{
+ "RootObject": {
+  "__guid": "d1445b49-0e18-5dfd-8455-b1829767aef9",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "SBpanelDoorSquaredw",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbDoor",
+    "__guid": "86bba559-51da-50c6-ad47-caf50134bfb8",
+    "__enabled": true,
+    "Flags": 0,
+    "OpensByHand": true
+   },
+   {
+    "__type": "Sandbox.Prop",
+    "__guid": "b8df6d57-13f9-5e2a-9c88-edad151716f7",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "Health": 0,
+    "IsStatic": false,
+    "MaterialGroup": null,
+    "Model": "spacebuild/models/sbep/smallbridge/panels/sbpaneldoorsquaredw.vmdl",
+    "StartAsleep": false,
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "d8e99ae6-18d2-5ef6-8e0a-97be9a173b21",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/sbep/smallbridge/panels/sbpaneldoorsquaredw.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "5f0e7239-ff16-5a47-a33f-7510688a8d26",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/sbep/smallbridge/panels/sbpaneldoorsquaredw.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "45fcdc6a-bf4e-5175-8c07-c826e9db2342",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

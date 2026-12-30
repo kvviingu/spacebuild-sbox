@@ -176,4 +176,8 @@ public static class SbSounds
 	public const string Snap = "spacebuild/sounds/snap.sound";
 	public const string Spark = "spacebuild/sounds/spark.sound";
 	public const string Fire = "spacebuild/sounds/fire.sound";
+	public const string DoorMove = "spacebuild/sounds/door_move.sound";
+	public const string DoorKnock = "spacebuild/sounds/door_knock.sound";
+	public const string DoorEnd = "spacebuild/sounds/door_end.sound";
+	public const string DoorField = "spacebuild/sounds/door_field.sound";
 }

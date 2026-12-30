@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/sbep_doors/sbselevbt.prefab",
+ "Title": "SBSelevBT",
+ "Description": "A lift shaft section with 4 working doors and hatches. Press use to open or close.",
+ "Category": "SBEP Lifts, small",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

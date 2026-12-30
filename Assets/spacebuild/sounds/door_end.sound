@@ -1,0 +1,70 @@
+{
+ "UI": false,
+ "Volume": "0.6",
+ "Pitch": "0.8",
+ "Decibels": 75,
+ "SelectionMode": "Random",
+ "Sounds": [
+  {
+   "Id": "ed29ecdd-8015-5154-942c-c5ba971ae956",
+   "Path": "sounds/physics/phys-impact-metal-deep-001.vsnd"
+  },
+  {
+   "Id": "e97db4f0-45ef-50a3-b2f1-25a2c3123041",
+   "Path": "sounds/physics/phys-impact-metal-deep-002.vsnd"
+  },
+  {
+   "Id": "613e8c37-0dcf-5222-a08f-1a2f5b076dcb",
+   "Path": "sounds/physics/phys-impact-metal-deep-003.vsnd"
+  },
+  {
+   "Id": "aaa6a30a-41ff-5657-953f-7d1390cbdf88",
+   "Path": "sounds/physics/phys-impact-metal-deep-004.vsnd"
+  }
+ ],
+ "OcclusionEnabled": true,
+ "Occlusion": true,
+ "ReverbEnabled": true,
+ "Reflections": true,
+ "AirAbsorption": true,
+ "Transmission": true,
+ "OcclusionRadius": 64,
+ "DistanceAttenuation": true,
+ "Distance": 3000,
+ "Falloff": [
+  {
+   "x": 0,
+   "y": 1,
+   "in": 0,
+   "out": -1.8,
+   "mode": "Mirrored"
+  },
+  {
+   "x": 0.05,
+   "y": 0.22,
+   "in": 3.5,
+   "out": -3.5,
+   "mode": "Mirrored"
+  },
+  {
+   "x": 0.2,
+   "y": 0.04,
+   "in": 0.16,
+   "out": -0.16,
+   "mode": "Mirrored"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "in": 0,
+   "out": 0,
+   "mode": "Mirrored"
+  }
+ ],
+ "DefaultMixer": {
+  "Name": "unknown",
+  "Id": "00000000-0000-0000-0000-000000000000"
+ },
+ "__references": [],
+ "__version": 1
+}

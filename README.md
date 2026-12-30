@@ -8,8 +8,8 @@ store and move resources over networks you link up yourself.
 
 > **Work in progress.** Tested in single player on s&box 26.12.26.
 >
-> - **Checked in game:** all 4 maps load, all 218 devices spawn and run, all 5 tools work, and so do the suit in space, pumps and valves,
->   damage, leaks, explosions, burning in a star, and saving and loading.
+> - **Checked in game:** all 4 maps load, all 218 devices spawn and run, all 7 tools work, and so do the suit in space, pumps and valves,
+>   ship doors, damage, leaks, explosions, burning in a star, and saving and loading.
 > - **Maps:** terrain, buildings, textures and lighting were reworked, and collision was checked on all 4.
 > - **Not tested:** multiplayer, drowning, and long flights with a welded ship.
 
@@ -19,7 +19,8 @@ store and move resources over networks you link up yourself.
 - Resource networks: nodes, links, valves and pumps
 - 219 spawn menu devices: generators, storage, network parts and life support (2 are developer-only)
 - Repair droids that fly out and fix a damaged ship, for a price
-- 5 tools: Resource Link, Smart Link, Auto Link, Gravity Plating and Device Repair
+- 7 tools: Resource Link, Smart Link, Auto Link, Gravity Plating, Device Repair, Part Assembler and Ship Doors
+- Ship parts from the Spacebuild Enhancement Pack that snap together, with 70 parts whose doors and hatches work
 - 4 maps
 
 [PORTING.md](PORTING.md) lists what was ported, what behaves differently from Garry's Mod and what is missing.

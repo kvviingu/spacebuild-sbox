@@ -1,0 +1,1375 @@
+<!-- dmx encoding keyvalues2 1 format model 22 -->
+"DmElement"
+{
+"id" "elementid" "ebbbfee2-9e44-50ea-b463-4aef00dfc7f6"
+"name" "string" "root"
+"skeleton" "DmeModel"
+{
+"id" "elementid" "5b801047-8deb-5111-aed8-aff4a79f4ecd"
+"name" "string" "door"
+"transform" "DmeTransform"
+{
+"id" "elementid" "206d1684-4bca-557a-82c8-4f821c60cec1"
+"name" "string" "door"
+"position" "vector3" "0 0 0"
+"orientation" "quaternion" "0 0 0 1"
+}
+"shape" "element" ""
+"visible" "bool" "1"
+"axisSystem" "DmeAxisSystem"
+{
+"id" "elementid" "5959a3ff-0ec5-59df-a501-fe59851ac176"
+"name" "string" "axis"
+"upAxis" "int" "3"
+"forwardParity" "int" "1"
+"coordSys" "int" "0"
+}
+"children" "element_array"
+[
+"DmeJoint"
+{
+"id" "elementid" "b6099e52-7cdf-5e12-9a30-ed031881e090"
+"name" "string" "Door1-BoneTop1"
+"transform" "DmeTransform"
+{
+"id" "elementid" "eee705f9-6551-593b-93ec-52e06d3394d0"
+"name" "string" "Door1-BoneTop1"
+"position" "vector3" "-72.46315 0.00396 120.85458"
+"orientation" "quaternion" "-0.1710948 0.6860954 0.6860868 0.1711276"
+}
+"shape" "element" ""
+"visible" "bool" "1"
+"children" "element_array"
+[
+
+]
+},
+"DmeJoint"
+{
+"id" "elementid" "b7a74dc6-66cc-5164-b239-0ac16c66d612"
+"name" "string" "Door1-BoneLow1"
+"transform" "DmeTransform"
+{
+"id" "elementid" "5fce8fc4-17d9-5172-9347-bcb726990406"
+"name" "string" "Door1-BoneLow1"
+"position" "vector3" "-190.10415 0.00848 -127.64568"
+"orientation" "quaternion" "-0.4999998 -0.5 -0.5 0.5000002"
+}
+"shape" "element" ""
+"visible" "bool" "1"
+"children" "element_array"
+[
+
+]
+},
+"DmeJoint"
+{
+"id" "elementid" "da47b0d7-f456-5841-9e2c-e20bd8361b80"
+"name" "string" "Door1-BoneTop2"
+"transform" "DmeTransform"
+{
+"id" "elementid" "f43df33c-d517-5706-a8ba-ffc4bc66681f"
+"name" "string" "Door1-BoneTop2"
+"position" "vector3" "-192.08743 0.00208 57.44864"
+"orientation" "quaternion" "-0.686279 -0.1703554 -0.1703553 0.6862792"
+}
+"shape" "element" ""
+"visible" "bool" "1"
+"children" "element_array"
+[
+
+]
+},
+"DmeJoint"
+{
+"id" "elementid" "533d9c0b-e4e3-5d34-8b04-a2c0272aa743"
+"name" "string" "Door1-BoneLow2"
+"transform" "DmeTransform"
+{
+"id" "elementid" "289b71c7-c024-582d-b4eb-04ebe98d76d6"
+"name" "string" "Door1-BoneLow2"
+"position" "vector3" "-190.10417 0.0085 64.16369"
+"orientation" "quaternion" "-0.4999998 0.5 0.5 0.5000002"
+}
+"shape" "element" ""
+"visible" "bool" "1"
+"children" "element_array"
+[
+
+]
+},
+"DmeJoint"
+{
+"id" "elementid" "6c13bb82-2937-5ee1-b76a-0b5942414df6"
+"name" "string" "Door1-BoneLow03"
+"transform" "DmeTransform"
+{
+"id" "elementid" "e71d9f8d-007d-5b41-af68-aea55e194fda"
+"name" "string" "Door1-BoneLow03"
+"position" "vector3" "190.1036 -0.00003 -127.64569"
+"orientation" "quaternion" "0.4999998 -0.5 0.5 0.5000002"
+}
+"shape" "element" ""
+"visible" "bool" "1"
+"children" "element_array"
+[
+
+]
+},
+"DmeJoint"
+{
+"id" "elementid" "c8aa586b-e835-532b-9de8-484b2e5601e9"
+"name" "string" "Door1-BoneTop03"
+"transform" "DmeTransform"
+{
+"id" "elementid" "540ac258-5168-5c41-b72e-6ac6868e5df7"
+"name" "string" "Door1-BoneTop03"
+"position" "vector3" "192.08702 0 57.44862"
+"orientation" "quaternion" "0.1703552 -0.6862791 0.6862792 0.1703556"
+}
+"shape" "element" ""
+"visible" "bool" "1"
+"children" "element_array"
+[
+
+]
+},
+"DmeJoint"
+{
+"id" "elementid" "156fbd79-4164-54e3-a078-d026cdd51a43"
+"name" "string" "Door1-BoneLow04"
+"transform" "DmeTransform"
+{
+"id" "elementid" "41ffff73-41d3-5943-b50f-87cf2b4dd042"
+"name" "string" "Door1-BoneLow04"
+"position" "vector3" "190.1036 -0.00003 64.16368"
+"orientation" "quaternion" "0.5000121 0.4999877 -0.5000122 0.4999879"
+}
+"shape" "element" ""
+"visible" "bool" "1"
+"children" "element_array"
+[
+
+]
+},
+"DmeJoint"
+{
+"id" "elementid" "32bf3f2c-7ce4-50d2-a026-cccec87248bd"
+"name" "string" "Door1-BoneTop04"
+"transform" "DmeTransform"
+{
+"id" "elementid" "51b06929-fffc-51f4-b729-c48f947ec7f2"
+"name" "string" "Door1-BoneTop04"
+"position" "vector3" "72.46311 -0.00285 120.85457"
+"orientation" "quaternion" "0.6860955 0.1710943 -0.1711281 0.6860866"
+}
+"shape" "element" ""
+"visible" "bool" "1"
+"children" "element_array"
+[
+
+]
+}
+]
+"jointList" "element_array"
+[
+"element" "b6099e52-7cdf-5e12-9a30-ed031881e090",
+"element" "b7a74dc6-66cc-5164-b239-0ac16c66d612",
+"element" "da47b0d7-f456-5841-9e2c-e20bd8361b80",
+"element" "533d9c0b-e4e3-5d34-8b04-a2c0272aa743",
+"element" "6c13bb82-2937-5ee1-b76a-0b5942414df6",
+"element" "c8aa586b-e835-532b-9de8-484b2e5601e9",
+"element" "156fbd79-4164-54e3-a078-d026cdd51a43",
+"element" "32bf3f2c-7ce4-50d2-a026-cccec87248bd"
+]
+"baseStates" "element_array"
+[
+"DmeTransformList"
+{
+"id" "elementid" "630f6fab-ba78-5201-a8b8-458a0116ce9d"
+"name" "string" "bind"
+"transforms" "element_array"
+[
+"DmeTransform"
+{
+"id" "elementid" "1d29cb73-add4-55db-84af-0d8780d4b13a"
+"name" "string" "Door1-BoneTop1"
+"position" "vector3" "-72.46315 0.00396 120.85458"
+"orientation" "quaternion" "-0.1710948 0.6860954 0.6860868 0.1711276"
+},
+"DmeTransform"
+{
+"id" "elementid" "17435c38-0eb6-589f-ae6e-5d1bade3661b"
+"name" "string" "Door1-BoneLow1"
+"position" "vector3" "-190.10415 0.00848 -127.64568"
+"orientation" "quaternion" "-0.4999998 -0.5 -0.5 0.5000002"
+},
+"DmeTransform"
+{
+"id" "elementid" "b8585f5a-ca1d-589f-a8df-0c4304ddfdb8"
+"name" "string" "Door1-BoneTop2"
+"position" "vector3" "-192.08743 0.00208 57.44864"
+"orientation" "quaternion" "-0.686279 -0.1703554 -0.1703553 0.6862792"
+},
+"DmeTransform"
+{
+"id" "elementid" "8ab839a1-5e58-59ac-8eff-cb7b60b7588a"
+"name" "string" "Door1-BoneLow2"
+"position" "vector3" "-190.10417 0.0085 64.16369"
+"orientation" "quaternion" "-0.4999998 0.5 0.5 0.5000002"
+},
+"DmeTransform"
+{
+"id" "elementid" "490aed11-0e56-5e67-9e6b-c5210ff74240"
+"name" "string" "Door1-BoneLow03"
+"position" "vector3" "190.1036 -0.00003 -127.64569"
+"orientation" "quaternion" "0.4999998 -0.5 0.5 0.5000002"
+},
+"DmeTransform"
+{
+"id" "elementid" "1613aa21-5ced-560f-a5a5-175f5ca82c37"
+"name" "string" "Door1-BoneTop03"
+"position" "vector3" "192.08702 0 57.44862"
+"orientation" "quaternion" "0.1703552 -0.6862791 0.6862792 0.1703556"
+},
+"DmeTransform"
+{
+"id" "elementid" "65207470-0da1-505a-8ce1-9eb86dca9fb1"
+"name" "string" "Door1-BoneLow04"
+"position" "vector3" "190.1036 -0.00003 64.16368"
+"orientation" "quaternion" "0.5000121 0.4999877 -0.5000122 0.4999879"
+},
+"DmeTransform"
+{
+"id" "elementid" "9a7d56eb-65f5-5e0f-be19-30b9becfbc13"
+"name" "string" "Door1-BoneTop04"
+"position" "vector3" "72.46311 -0.00285 120.85457"
+"orientation" "quaternion" "0.6860955 0.1710943 -0.1711281 0.6860866"
+}
+]
+}
+]
+}
+"model" "element" "5b801047-8deb-5111-aed8-aff4a79f4ecd"
+"animationList" "DmeAnimationList"
+{
+"id" "elementid" "c220540f-7b65-5b9f-91ce-c5cef1ee0ed0"
+"name" "string" "anims"
+"animations" "element_array"
+[
+"DmeChannelsClip"
+{
+"id" "elementid" "3dbf4795-8e57-57d3-90c2-75ba9e10c4e3"
+"name" "string" "anim"
+"timeFrame" "DmeTimeFrame"
+{
+"id" "elementid" "459399a0-aca8-5d26-a81e-46afc6cd61ce"
+"name" "string" "tf"
+"start" "time" "0.0000"
+"duration" "time" "2.0000"
+"offset" "time" "0.0000"
+"scale" "float" "1"
+}
+"color" "color" "0 0 0 0"
+"text" "string" ""
+"mute" "bool" "0"
+"trackGroups" "element_array"
+[
+]
+"displayScale" "float" "1"
+"channels" "element_array"
+[
+"DmeChannel"
+{
+"id" "elementid" "5987f537-6d77-5d3c-80eb-509cff273b70"
+"name" "string" "Door1-BoneTop1_p"
+"fromElement" "element" ""
+"fromAttribute" "string" ""
+"fromIndex" "int" "0"
+"toElement" "element" "eee705f9-6551-593b-93ec-52e06d3394d0"
+"toAttribute" "string" "position"
+"toIndex" "int" "0"
+"mode" "int" "3"
+"log" "DmeVector3Log"
+{
+"id" "elementid" "03a79c2c-3cc5-5f34-8f0e-c413b473280a"
+"name" "string" "log"
+"layers" "element_array"
+[
+"DmeVector3LogLayer"
+{
+"id" "elementid" "52f203e1-0754-57d8-acaf-95545671f5f3"
+"name" "string" "layer"
+"times" "time_array"
+[
+"0.0000",
+"0.0667",
+"0.1333",
+"0.2000",
+"0.2667",
+"0.3333",
+"0.4000",
+"0.4667",
+"0.5333",
+"0.6000",
+"0.6667",
+"0.7333",
+"0.8000",
+"0.8667",
+"0.9333",
+"1.0000",
+"1.0667",
+"1.1333",
+"1.2000",
+"1.2667",
+"1.3333",
+"1.4000",
+"1.4667",
+"1.5333",
+"1.6000",
+"1.6667",
+"1.7333",
+"1.8000",
+"1.8667",
+"1.9333",
+"2.0000"
+]
+"curvetypes" "int_array"
+[
+]
+"values" "vector3_array"
+[
+"-72.46315 0.00396 120.85458",
+"-72.52174 0.00396 120.9288",
+"-72.678 0.00396 121.13584",
+"-72.90457 0.00396 121.44444",
+"-73.18583 0.00396 121.81554",
+"-73.48662 0.00396 122.22181",
+"-73.78741 0.00396 122.62416",
+"-74.06867 0.00396 122.99527",
+"-74.29524 0.00396 123.30387",
+"-74.45149 0.00396 123.51091",
+"-74.51009 0.00396 123.58903",
+"-74.51009 -0.95962 123.58903",
+"-74.51009 -3.70643 123.58903",
+"-74.51009 -8.04877 123.58903",
+"-74.51009 -13.78642 123.58903",
+"-74.51009 -20.70664 123.58903",
+"-74.51009 -28.62797 123.58903",
+"-74.51009 -37.34394 123.58903",
+"-74.51009 -46.66058 123.58903",
+"-74.51009 -56.3714 123.58903",
+"-74.51009 -66.2762 123.58903",
+"-74.51009 -76.18725 123.58903",
+"-74.51009 -85.89808 123.58903",
+"-74.51009 -95.20846 123.58903",
+"-74.51009 -103.92442 123.58903",
+"-74.51009 -111.84576 123.58903",
+"-74.51009 -118.77223 123.58903",
+"-74.51009 -124.50362 123.58903",
+"-74.51009 -128.84596 123.58903",
+"-74.51009 -131.59903 123.58903",
+"-74.51009 -132.56261 123.58903"
+]
+}
+]
+"curveinfo" "element" ""
+"usedefaultvalue" "bool" "0"
+}
+},
+"DmeChannel"
+{
+"id" "elementid" "ecf4322e-f243-5b8b-b7a9-0c3e64556f01"
+"name" "string" "Door1-BoneTop1_o"
+"fromElement" "element" ""
+"fromAttribute" "string" ""
+"fromIndex" "int" "0"
+"toElement" "element" "eee705f9-6551-593b-93ec-52e06d3394d0"
+"toAttribute" "string" "orientation"
+"toIndex" "int" "0"
+"mode" "int" "3"
+"log" "DmeQuaternionLog"
+{
+"id" "elementid" "72cf9faf-58d4-5956-8351-c627ccc79c3b"
+"name" "string" "log"
+"layers" "element_array"
+[
+"DmeQuaternionLogLayer"
+{
+"id" "elementid" "fc3f5ef7-bfea-5926-a43f-9739eed08657"
+"name" "string" "layer"
+"times" "time_array"
+[
+"0.0000"
+]
+"curvetypes" "int_array"
+[
+]
+"values" "quaternion_array"
+[
+"-0.1710948 0.6860954 0.6860868 0.1711276"
+]
+}
+]
+"curveinfo" "element" ""
+"usedefaultvalue" "bool" "0"
+}
+},
+"DmeChannel"
+{
+"id" "elementid" "0700efc2-c376-53e6-9b2a-f953bea002c8"
+"name" "string" "Door1-BoneLow1_p"
+"fromElement" "element" ""
+"fromAttribute" "string" ""
+"fromIndex" "int" "0"
+"toElement" "element" "5fce8fc4-17d9-5172-9347-bcb726990406"
+"toAttribute" "string" "position"
+"toIndex" "int" "0"
+"mode" "int" "3"
+"log" "DmeVector3Log"
+{
+"id" "elementid" "31c71dfd-dcd8-5d53-aeff-9be86738cc94"
+"name" "string" "log"
+"layers" "element_array"
+[
+"DmeVector3LogLayer"
+{
+"id" "elementid" "953eb541-03d0-5066-9bae-329dd5e38ea0"
+"name" "string" "layer"
+"times" "time_array"
+[
+"0.0000",
+"0.0667",
+"0.1333",
+"0.2000",
+"0.2667",
+"0.3333",
+"0.4000",
+"0.4667",
+"0.5333",
+"0.6000",
+"0.6667",
+"0.7333",
+"0.8000",
+"0.8667",
+"0.9333",
+"1.0000",
+"1.0667",
+"1.1333",
+"1.2000",
+"1.2667",
+"1.3333",
+"1.4000",
+"1.4667",
+"1.5333",
+"1.6000",
+"1.6667",
+"1.7333",
+"1.8000",
+"1.8667",
+"1.9333",
+"2.0000"
+]
+"curvetypes" "int_array"
+[
+]
+"values" "vector3_array"
+[
+"-190.10415 0.00848 -127.64568",
+"-190.19268 0.00848 -127.64568",
+"-190.44646 0.00848 -127.64568",
+"-190.81238 0.00848 -127.64568",
+"-191.26092 0.00848 -127.64568",
+"-191.74487 0.00848 -127.64568",
+"-192.23472 0.00848 -127.64568",
+"-192.67736 0.00848 -127.64568",
+"-193.04917 0.00848 -127.64568",
+"-193.29705 0.00848 -127.64568",
+"-193.39148 0.00848 -127.64568",
+"-193.39148 -0.95653 -127.64568",
+"-193.39148 -3.70387 -127.64568",
+"-193.39148 -8.04642 -127.64568",
+"-193.39148 -13.77742 -127.64568",
+"-193.39148 -20.70976 -127.64568",
+"-193.39148 -28.6268 -127.64568",
+"-193.39148 -37.34146 -127.64568",
+"-193.39148 -46.65679 -127.64568",
+"-193.39148 -56.366 -127.64568",
+"-193.39148 -66.27215 -127.64568",
+"-193.39148 -76.18816 -127.64568",
+"-193.39148 -85.89737 -127.64568",
+"-193.39148 -95.2127 -127.64568",
+"-193.39148 -103.92736 -127.64568",
+"-193.39148 -111.8444 -127.64568",
+"-193.39148 -118.76689 -127.64568",
+"-193.39148 -124.50773 -127.64568",
+"-193.39148 -128.85029 -127.64568",
+"-193.39148 -131.59762 -127.64568",
+"-193.39148 -132.56264 -127.64568"
+]
+}
+]
+"curveinfo" "element" ""
+"usedefaultvalue" "bool" "0"
+}
+},
+"DmeChannel"
+{
+"id" "elementid" "e03c0c07-6172-5b35-bfbc-4b1eecc5de4d"
+"name" "string" "Door1-BoneLow1_o"
+"fromElement" "element" ""
+"fromAttribute" "string" ""
+"fromIndex" "int" "0"
+"toElement" "element" "5fce8fc4-17d9-5172-9347-bcb726990406"
+"toAttribute" "string" "orientation"
+"toIndex" "int" "0"
+"mode" "int" "3"
+"log" "DmeQuaternionLog"
+{
+"id" "elementid" "895b5662-ef46-593f-b753-892803ca8c93"
+"name" "string" "log"
+"layers" "element_array"
+[
+"DmeQuaternionLogLayer"
+{
+"id" "elementid" "9c5c3846-aeb8-5616-b00a-790b72d94d07"
+"name" "string" "layer"
+"times" "time_array"
+[
+"0.0000"
+]
+"curvetypes" "int_array"
+[
+]
+"values" "quaternion_array"
+[
+"-0.4999998 -0.5 -0.5 0.5000002"
+]
+}
+]
+"curveinfo" "element" ""
+"usedefaultvalue" "bool" "0"
+}
+},
+"DmeChannel"
+{
+"id" "elementid" "0917760a-04a2-5295-a916-32b9b4c61f23"
+"name" "string" "Door1-BoneTop2_p"
+"fromElement" "element" ""
+"fromAttribute" "string" ""
+"fromIndex" "int" "0"
+"toElement" "element" "f43df33c-d517-5706-a8ba-ffc4bc66681f"
+"toAttribute" "string" "position"
+"toIndex" "int" "0"
+"mode" "int" "3"
+"log" "DmeVector3Log"
+{
+"id" "elementid" "5c88e798-9d17-58bb-bd28-46587e07ec00"
+"name" "string" "log"
+"layers" "element_array"
+[
+"DmeVector3LogLayer"
+{
+"id" "elementid" "773e7006-2d2e-5cfd-9c12-20d3f561c9e6"
+"name" "string" "layer"
+"times" "time_array"
+[
+"0.0000",
+"0.0667",
+"0.1333",
+"0.2000",
+"0.2667",
+"0.3333",
+"0.4000",
+"0.4667",
+"0.5333",
+"0.6000",
+"0.6667",
+"0.7333",
+"0.8000",
+"0.8667",
+"0.9333",
+"1.0000",
+"1.0667",
+"1.1333",
+"1.2000",
+"1.2667",
+"1.3333",
+"1.4000",
+"1.4667",
+"1.5333",
+"1.6000",
+"1.6667",
+"1.7333",
+"1.8000",
+"1.8667",
+"1.9333",
+"2.0000"
+]
+"curvetypes" "int_array"
+[
+]
+"values" "vector3_array"
+[
+"-192.08743 0.00208 57.44864",
+"-192.14668 0.00208 57.52286",
+"-192.30072 0.00208 57.7299",
+"-192.53178 0.00208 58.0385",
+"-192.81023 0.00208 58.40961",
+"-193.11239 0.00208 58.81587",
+"-193.41454 0.00208 59.21822",
+"-193.693 0.00208 59.58933",
+"-193.92406 0.00208 59.89793",
+"-194.0781 0.00208 60.10497",
+"-194.13142 0.00208 60.1831",
+"-194.13142 -0.95897 60.1831",
+"-194.13142 -3.7034 60.1831",
+"-194.13142 -8.05287 60.1831",
+"-194.13142 -13.7795 60.1831",
+"-194.13142 -20.70497 60.1831",
+"-194.13142 -28.63111 60.1831",
+"-194.13142 -37.33996 60.1831",
+"-194.13142 -46.65318 60.1831",
+"-194.13142 -56.3627 60.1831",
+"-194.13142 -66.28029 60.1831",
+"-194.13142 -76.18797 60.1831",
+"-194.13142 -85.89749 60.1831",
+"-194.13142 -95.21071 60.1831",
+"-194.13142 -103.91956 60.1831",
+"-194.13142 -111.8457 60.1831",
+"-194.13142 -118.77116 60.1831",
+"-194.13142 -124.50771 60.1831",
+"-194.13142 -128.84727 60.1831",
+"-194.13142 -131.5917 60.1831",
+"-194.13142 -132.56265 60.1831"
+]
+}
+]
+"curveinfo" "element" ""
+"usedefaultvalue" "bool" "0"
+}
+},
+"DmeChannel"
+{
+"id" "elementid" "ecb0aecd-0d1e-5eeb-9a62-853c576f673c"
+"name" "string" "Door1-BoneTop2_o"
+"fromElement" "element" ""
+"fromAttribute" "string" ""
+"fromIndex" "int" "0"
+"toElement" "element" "f43df33c-d517-5706-a8ba-ffc4bc66681f"
+"toAttribute" "string" "orientation"
+"toIndex" "int" "0"
+"mode" "int" "3"
+"log" "DmeQuaternionLog"
+{
+"id" "elementid" "4c3ddec1-083a-55ff-bc06-a196b7a94717"
+"name" "string" "log"
+"layers" "element_array"
+[
+"DmeQuaternionLogLayer"
+{
+"id" "elementid" "6771d0b2-083d-5953-9ee4-5fa656eb8b19"
+"name" "string" "layer"
+"times" "time_array"
+[
+"0.0000"
+]
+"curvetypes" "int_array"
+[
+]
+"values" "quaternion_array"
+[
+"-0.686279 -0.1703554 -0.1703553 0.6862792"
+]
+}
+]
+"curveinfo" "element" ""
+"usedefaultvalue" "bool" "0"
+}
+},
+"DmeChannel"
+{
+"id" "elementid" "37370959-cc91-5716-a17b-04fb1d01bb36"
+"name" "string" "Door1-BoneLow2_p"
+"fromElement" "element" ""
+"fromAttribute" "string" ""
+"fromIndex" "int" "0"
+"toElement" "element" "289b71c7-c024-582d-b4eb-04ebe98d76d6"
+"toAttribute" "string" "position"
+"toIndex" "int" "0"
+"mode" "int" "3"
+"log" "DmeVector3Log"
+{
+"id" "elementid" "1cb370ef-129b-5e48-a80a-4f419da2a4bb"
+"name" "string" "log"
+"layers" "element_array"
+[
+"DmeVector3LogLayer"
+{
+"id" "elementid" "d709462f-2af3-546d-bd2d-0557522da669"
+"name" "string" "layer"
+"times" "time_array"
+[
+"0.0000",
+"0.0667",
+"0.1333",
+"0.2000",
+"0.2667",
+"0.3333",
+"0.4000",
+"0.4667",
+"0.5333",
+"0.6000",
+"0.6667",
+"0.7333",
+"0.8000",
+"0.8667",
+"0.9333",
+"1.0000",
+"1.0667",
+"1.1333",
+"1.2000",
+"1.2667",
+"1.3333",
+"1.4000",
+"1.4667",
+"1.5333",
+"1.6000",
+"1.6667",
+"1.7333",
+"1.8000",
+"1.8667",
+"1.9333",
+"2.0000"
+]
+"curvetypes" "int_array"
+[
+]
+"values" "vector3_array"
+[
+"-190.10417 0.0085 64.16369",
+"-190.1927 0.0085 64.16369",
+"-190.44648 0.0085 64.16369",
+"-190.81239 0.0085 64.16369",
+"-191.26093 0.0085 64.16369",
+"-191.74488 0.0085 64.16369",
+"-192.23473 0.0085 64.16369",
+"-192.67737 0.0085 64.16369",
+"-193.04919 0.0085 64.16369",
+"-193.29707 0.0085 64.16369",
+"-193.39149 0.0085 64.16369",
+"-193.39149 -0.95652 64.16369",
+"-193.39149 -3.70385 64.16369",
+"-193.39149 -8.04641 64.16369",
+"-193.39149 -13.7774 64.16369",
+"-193.39149 -20.70974 64.16369",
+"-193.39149 -28.62679 64.16369",
+"-193.39149 -37.34145 64.16369",
+"-193.39149 -46.65677 64.16369",
+"-193.39149 -56.36599 64.16369",
+"-193.39149 -66.27214 64.16369",
+"-193.39149 -76.18814 64.16369",
+"-193.39149 -85.89735 64.16369",
+"-193.39149 -95.21268 64.16369",
+"-193.39149 -103.92734 64.16369",
+"-193.39149 -111.84439 64.16369",
+"-193.39149 -118.76688 64.16369",
+"-193.39149 -124.50772 64.16369",
+"-193.39149 -128.85028 64.16369",
+"-193.39149 -131.59761 64.16369",
+"-193.39149 -132.56262 64.16369"
+]
+}
+]
+"curveinfo" "element" ""
+"usedefaultvalue" "bool" "0"
+}
+},
+"DmeChannel"
+{
+"id" "elementid" "f1b01618-92cf-51f7-bd3f-ba4006923a54"
+"name" "string" "Door1-BoneLow2_o"
+"fromElement" "element" ""
+"fromAttribute" "string" ""
+"fromIndex" "int" "0"
+"toElement" "element" "289b71c7-c024-582d-b4eb-04ebe98d76d6"
+"toAttribute" "string" "orientation"
+"toIndex" "int" "0"
+"mode" "int" "3"
+"log" "DmeQuaternionLog"
+{
+"id" "elementid" "1cb8bd46-aa1b-565d-93cc-3cbd206a3524"
+"name" "string" "log"
+"layers" "element_array"
+[
+"DmeQuaternionLogLayer"
+{
+"id" "elementid" "2310707a-243c-592e-b543-d79bb3f42680"
+"name" "string" "layer"
+"times" "time_array"
+[
+"0.0000"
+]
+"curvetypes" "int_array"
+[
+]
+"values" "quaternion_array"
+[
+"-0.4999998 0.5 0.5 0.5000002"
+]
+}
+]
+"curveinfo" "element" ""
+"usedefaultvalue" "bool" "0"
+}
+},
+"DmeChannel"
+{
+"id" "elementid" "c783d616-f79a-5531-bd69-78529b950804"
+"name" "string" "Door1-BoneLow03_p"
+"fromElement" "element" ""
+"fromAttribute" "string" ""
+"fromIndex" "int" "0"
+"toElement" "element" "e71d9f8d-007d-5b41-af68-aea55e194fda"
+"toAttribute" "string" "position"
+"toIndex" "int" "0"
+"mode" "int" "3"
+"log" "DmeVector3Log"
+{
+"id" "elementid" "84f39829-4886-583a-99a7-83e39035f7a5"
+"name" "string" "log"
+"layers" "element_array"
+[
+"DmeVector3LogLayer"
+{
+"id" "elementid" "369dfc85-8ac5-5012-89c8-ab77647da727"
+"name" "string" "layer"
+"times" "time_array"
+[
+"0.0000",
+"0.0667",
+"0.1333",
+"0.2000",
+"0.2667",
+"0.3333",
+"0.4000",
+"0.4667",
+"0.5333",
+"0.6000",
+"0.6667",
+"0.7333",
+"0.8000",
+"0.8667",
+"0.9333",
+"1.0000",
+"1.0667",
+"1.1333",
+"1.2000",
+"1.2667",
+"1.3333",
+"1.4000",
+"1.4667",
+"1.5333",
+"1.6000",
+"1.6667",
+"1.7333",
+"1.8000",
+"1.8667",
+"1.9333",
+"2.0000"
+]
+"curvetypes" "int_array"
+[
+]
+"values" "vector3_array"
+[
+"190.1036 -0.00003 -127.64569",
+"190.19213 -0.00003 -127.64569",
+"190.44591 -0.00003 -127.64569",
+"190.81184 -0.00003 -127.64569",
+"191.26039 -0.00003 -127.64569",
+"191.74436 -0.00003 -127.64569",
+"192.23422 -0.00003 -127.64569",
+"192.67687 -0.00003 -127.64569",
+"193.0487 -0.00003 -127.64569",
+"193.29658 -0.00003 -127.64569",
+"193.38511 -0.00003 -127.64569",
+"193.38511 -0.96313 -127.64569",
+"193.38511 -3.71315 -127.64569",
+"193.38511 -8.05867 -127.64569",
+"193.38511 -13.7908 -127.64569",
+"193.38511 -20.71809 -127.64569",
+"193.38511 -28.63748 -127.64569",
+"193.38511 -37.35171 -127.64569",
+"193.38511 -46.66352 -127.64569",
+"193.38511 -56.37565 -127.64569",
+"193.38511 -66.28504 -127.64569",
+"193.38511 -76.19443 -127.64569",
+"193.38511 -85.90076 -127.64569",
+"193.38511 -95.21837 -127.64569",
+"193.38511 -103.9326 -127.64569",
+"193.38511 -111.85199 -127.64569",
+"193.38511 -118.77928 -127.64569",
+"193.38511 -124.51141 -127.64569",
+"193.38511 -128.85112 -127.64569",
+"193.38511 -131.60695 -127.64569",
+"193.38511 -132.56424 -127.64569"
+]
+}
+]
+"curveinfo" "element" ""
+"usedefaultvalue" "bool" "0"
+}
+},
+"DmeChannel"
+{
+"id" "elementid" "a58f5d8e-540c-5a9e-b214-114be1f7e59b"
+"name" "string" "Door1-BoneLow03_o"
+"fromElement" "element" ""
+"fromAttribute" "string" ""
+"fromIndex" "int" "0"
+"toElement" "element" "e71d9f8d-007d-5b41-af68-aea55e194fda"
+"toAttribute" "string" "orientation"
+"toIndex" "int" "0"
+"mode" "int" "3"
+"log" "DmeQuaternionLog"
+{
+"id" "elementid" "26e4da4b-dea5-58d5-9ac1-3e20e98d5693"
+"name" "string" "log"
+"layers" "element_array"
+[
+"DmeQuaternionLogLayer"
+{
+"id" "elementid" "8669df2d-83bd-5386-a870-9b603886bfdd"
+"name" "string" "layer"
+"times" "time_array"
+[
+"0.0000"
+]
+"curvetypes" "int_array"
+[
+]
+"values" "quaternion_array"
+[
+"0.4999998 -0.5 0.5 0.5000002"
+]
+}
+]
+"curveinfo" "element" ""
+"usedefaultvalue" "bool" "0"
+}
+},
+"DmeChannel"
+{
+"id" "elementid" "c8673921-496c-5841-900c-e7ac4fc88e4e"
+"name" "string" "Door1-BoneTop03_p"
+"fromElement" "element" ""
+"fromAttribute" "string" ""
+"fromIndex" "int" "0"
+"toElement" "element" "540ac258-5168-5c41-b72e-6ac6868e5df7"
+"toAttribute" "string" "position"
+"toIndex" "int" "0"
+"mode" "int" "3"
+"log" "DmeVector3Log"
+{
+"id" "elementid" "4fa1fdff-de49-510a-ac1b-ce527258a82a"
+"name" "string" "log"
+"layers" "element_array"
+[
+"DmeVector3LogLayer"
+{
+"id" "elementid" "37015558-2400-593e-be01-dd5e9598f5e0"
+"name" "string" "layer"
+"times" "time_array"
+[
+"0.0000",
+"0.0667",
+"0.1333",
+"0.2000",
+"0.2667",
+"0.3333",
+"0.4000",
+"0.4667",
+"0.5333",
+"0.6000",
+"0.6667",
+"0.7333",
+"0.8000",
+"0.8667",
+"0.9333",
+"1.0000",
+"1.0667",
+"1.1333",
+"1.2000",
+"1.2667",
+"1.3333",
+"1.4000",
+"1.4667",
+"1.5333",
+"1.6000",
+"1.6667",
+"1.7333",
+"1.8000",
+"1.8667",
+"1.9333",
+"2.0000"
+]
+"curvetypes" "int_array"
+[
+]
+"values" "vector3_array"
+[
+"192.08702 0 57.44862",
+"192.14627 0 57.52284",
+"192.30031 0 57.72988",
+"192.53138 0 58.03849",
+"192.80984 0 58.40959",
+"193.11201 0 58.81585",
+"193.41417 0 59.21821",
+"193.69263 0 59.58931",
+"193.9237 0 59.89792",
+"194.07775 0 60.10495",
+"194.13699 0 60.18308",
+"194.13699 -0.96143 60.18308",
+"194.13699 -3.71674 60.18308",
+"194.13699 -8.05489 60.18308",
+"194.13699 -13.78828 60.18308",
+"194.13699 -20.71759 60.18308",
+"194.13699 -28.63764 60.18308",
+"194.13699 -37.35497 60.18308",
+"194.13699 -46.6644 60.18308",
+"194.13699 -56.37247 60.18308",
+"194.13699 -66.28572 60.18308",
+"194.13699 -76.19311 60.18308",
+"194.13699 -85.90118 60.18308",
+"194.13699 -95.21648 60.18308",
+"194.13699 -103.93381 60.18308",
+"194.13699 -111.85386 60.18308",
+"194.13699 -118.7773 60.18308",
+"194.13699 -124.51069 60.18308",
+"194.13699 -128.8547 60.18308",
+"194.13699 -131.60415 60.18308",
+"194.13699 -132.56558 60.18308"
+]
+}
+]
+"curveinfo" "element" ""
+"usedefaultvalue" "bool" "0"
+}
+},
+"DmeChannel"
+{
+"id" "elementid" "b639bf35-5328-527a-806a-aed0c33a1ea0"
+"name" "string" "Door1-BoneTop03_o"
+"fromElement" "element" ""
+"fromAttribute" "string" ""
+"fromIndex" "int" "0"
+"toElement" "element" "540ac258-5168-5c41-b72e-6ac6868e5df7"
+"toAttribute" "string" "orientation"
+"toIndex" "int" "0"
+"mode" "int" "3"
+"log" "DmeQuaternionLog"
+{
+"id" "elementid" "63042b63-2589-5936-8bae-164456f280eb"
+"name" "string" "log"
+"layers" "element_array"
+[
+"DmeQuaternionLogLayer"
+{
+"id" "elementid" "205005fb-eca4-5156-895b-584268814e5c"
+"name" "string" "layer"
+"times" "time_array"
+[
+"0.0000"
+]
+"curvetypes" "int_array"
+[
+]
+"values" "quaternion_array"
+[
+"0.1703552 -0.6862791 0.6862792 0.1703556"
+]
+}
+]
+"curveinfo" "element" ""
+"usedefaultvalue" "bool" "0"
+}
+},
+"DmeChannel"
+{
+"id" "elementid" "ec55eafb-e064-544c-8327-c5124b184567"
+"name" "string" "Door1-BoneLow04_p"
+"fromElement" "element" ""
+"fromAttribute" "string" ""
+"fromIndex" "int" "0"
+"toElement" "element" "41ffff73-41d3-5943-b50f-87cf2b4dd042"
+"toAttribute" "string" "position"
+"toIndex" "int" "0"
+"mode" "int" "3"
+"log" "DmeVector3Log"
+{
+"id" "elementid" "80d11450-a8d0-54ea-a78e-9eff1a0837c7"
+"name" "string" "log"
+"layers" "element_array"
+[
+"DmeVector3LogLayer"
+{
+"id" "elementid" "084277a1-b81e-5235-a010-34de11e568e9"
+"name" "string" "layer"
+"times" "time_array"
+[
+"0.0000",
+"0.0667",
+"0.1333",
+"0.2000",
+"0.2667",
+"0.3333",
+"0.4000",
+"0.4667",
+"0.5333",
+"0.6000",
+"0.6667",
+"0.7333",
+"0.8000",
+"0.8667",
+"0.9333",
+"1.0000",
+"1.0667",
+"1.1333",
+"1.2000",
+"1.2667",
+"1.3333",
+"1.4000",
+"1.4667",
+"1.5333",
+"1.6000",
+"1.6667",
+"1.7333",
+"1.8000",
+"1.8667",
+"1.9333",
+"2.0000"
+]
+"curvetypes" "int_array"
+[
+]
+"values" "vector3_array"
+[
+"190.1036 -0.00003 64.16368",
+"190.19213 -0.00003 64.16368",
+"190.44591 -0.00003 64.16368",
+"190.81184 -0.00003 64.16368",
+"191.26039 -0.00003 64.16368",
+"191.74436 -0.00003 64.16368",
+"192.23422 -0.00003 64.16368",
+"192.67687 -0.00003 64.16368",
+"193.0487 -0.00003 64.16368",
+"193.29658 -0.00003 64.16368",
+"193.38511 -0.00003 64.16368",
+"193.38511 -0.96312 64.16368",
+"193.38511 -3.71315 64.16368",
+"193.38511 -8.05866 64.16368",
+"193.38511 -13.79079 64.16368",
+"193.38511 -20.71808 64.16368",
+"193.38511 -28.63747 64.16368",
+"193.38511 -37.3517 64.16368",
+"193.38511 -46.66351 64.16368",
+"193.38511 -56.37564 64.16368",
+"193.38511 -66.28503 64.16368",
+"193.38511 -76.19442 64.16368",
+"193.38511 -85.90075 64.16368",
+"193.38511 -95.21836 64.16368",
+"193.38511 -103.93259 64.16368",
+"193.38511 -111.85198 64.16368",
+"193.38511 -118.77927 64.16368",
+"193.38511 -124.5114 64.16368",
+"193.38511 -128.85111 64.16368",
+"193.38511 -131.60694 64.16368",
+"193.38511 -132.56423 64.16368"
+]
+}
+]
+"curveinfo" "element" ""
+"usedefaultvalue" "bool" "0"
+}
+},
+"DmeChannel"
+{
+"id" "elementid" "83274560-258f-551a-a23f-ae495975117f"
+"name" "string" "Door1-BoneLow04_o"
+"fromElement" "element" ""
+"fromAttribute" "string" ""
+"fromIndex" "int" "0"
+"toElement" "element" "41ffff73-41d3-5943-b50f-87cf2b4dd042"
+"toAttribute" "string" "orientation"
+"toIndex" "int" "0"
+"mode" "int" "3"
+"log" "DmeQuaternionLog"
+{
+"id" "elementid" "56feddd0-3bcd-55bc-b493-f777c90a2b3a"
+"name" "string" "log"
+"layers" "element_array"
+[
+"DmeQuaternionLogLayer"
+{
+"id" "elementid" "fa242229-b502-5f08-be64-6028df47b571"
+"name" "string" "layer"
+"times" "time_array"
+[
+"0.0000"
+]
+"curvetypes" "int_array"
+[
+]
+"values" "quaternion_array"
+[
+"0.5000121 0.4999877 -0.5000122 0.4999879"
+]
+}
+]
+"curveinfo" "element" ""
+"usedefaultvalue" "bool" "0"
+}
+},
+"DmeChannel"
+{
+"id" "elementid" "7ef974a7-d297-5f96-ae86-9b1c3a49d268"
+"name" "string" "Door1-BoneTop04_p"
+"fromElement" "element" ""
+"fromAttribute" "string" ""
+"fromIndex" "int" "0"
+"toElement" "element" "51b06929-fffc-51f4-b729-c48f947ec7f2"
+"toAttribute" "string" "position"
+"toIndex" "int" "0"
+"mode" "int" "3"
+"log" "DmeVector3Log"
+{
+"id" "elementid" "5b8b138d-8001-5cf9-8118-63962716a53e"
+"name" "string" "log"
+"layers" "element_array"
+[
+"DmeVector3LogLayer"
+{
+"id" "elementid" "2a47e674-021e-5ea6-8e2a-87fa4e353734"
+"name" "string" "layer"
+"times" "time_array"
+[
+"0.0000",
+"0.0667",
+"0.1333",
+"0.2000",
+"0.2667",
+"0.3333",
+"0.4000",
+"0.4667",
+"0.5333",
+"0.6000",
+"0.6667",
+"0.7333",
+"0.8000",
+"0.8667",
+"0.9333",
+"1.0000",
+"1.0667",
+"1.1333",
+"1.2000",
+"1.2667",
+"1.3333",
+"1.4000",
+"1.4667",
+"1.5333",
+"1.6000",
+"1.6667",
+"1.7333",
+"1.8000",
+"1.8667",
+"1.9333",
+"2.0000"
+]
+"curvetypes" "int_array"
+[
+]
+"values" "vector3_array"
+[
+"72.46311 -0.00285 120.85457",
+"72.5217 -0.00285 120.92879",
+"72.67796 -0.00285 121.13583",
+"72.90453 -0.00285 121.44443",
+"73.18579 -0.00285 121.81553",
+"73.48658 -0.00285 122.2218",
+"73.78737 -0.00285 122.62415",
+"74.06863 -0.00285 122.99526",
+"74.2952 -0.00285 123.30386",
+"74.45145 -0.00285 123.5109",
+"74.51005 -0.00285 123.58903",
+"74.51005 -0.96382 123.58903",
+"74.51005 -3.71391 123.58903",
+"74.51005 -8.05388 123.58903",
+"74.51005 -13.78843 123.58903",
+"74.51005 -20.71442 123.58903",
+"74.51005 -28.63654 123.58903",
+"74.51005 -37.35165 123.58903",
+"74.51005 -46.66443 123.58903",
+"74.51005 -56.37567 123.58903",
+"74.51005 -66.28222 123.58903",
+"74.51005 -76.18877 123.58903",
+"74.51005 -85.90001 123.58903",
+"74.51005 -95.21279 123.58903",
+"74.51005 -103.9279 123.58903",
+"74.51005 -111.84611 123.58903",
+"74.51005 -118.77601 123.58903",
+"74.51005 -124.50665 123.58903",
+"74.51005 -128.85054 123.58903",
+"74.51005 -131.60062 123.58903",
+"74.51005 -132.56159 123.58903"
+]
+}
+]
+"curveinfo" "element" ""
+"usedefaultvalue" "bool" "0"
+}
+},
+"DmeChannel"
+{
+"id" "elementid" "596c524b-9a52-576d-a0e0-c641169b3184"
+"name" "string" "Door1-BoneTop04_o"
+"fromElement" "element" ""
+"fromAttribute" "string" ""
+"fromIndex" "int" "0"
+"toElement" "element" "51b06929-fffc-51f4-b729-c48f947ec7f2"
+"toAttribute" "string" "orientation"
+"toIndex" "int" "0"
+"mode" "int" "3"
+"log" "DmeQuaternionLog"
+{
+"id" "elementid" "ad97a3eb-6613-57dc-9ff5-038141ebae00"
+"name" "string" "log"
+"layers" "element_array"
+[
+"DmeQuaternionLogLayer"
+{
+"id" "elementid" "db935c6b-d92d-5fb6-8c12-59ee5d12d795"
+"name" "string" "layer"
+"times" "time_array"
+[
+"0.0000"
+]
+"curvetypes" "int_array"
+[
+]
+"values" "quaternion_array"
+[
+"0.6860955 0.1710943 -0.1711281 0.6860866"
+]
+}
+]
+"curveinfo" "element" ""
+"usedefaultvalue" "bool" "0"
+}
+}
+]
+"frameRate" "int" "15"
+}
+]
+}
+}

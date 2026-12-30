@@ -19,6 +19,7 @@
 | `rd_node_valve`, `rd_one_way_valve`, `rd_ent_valve` | `SbNodeValve` (with `OneWay`), `SbEntityValve` |
 | `other_*` | `SbSuitDispenser`, `SbLamp`, `SbProbe`, `SbScreen` |
 | `nature_plant`, `nature_dev_tree` | `SbPlant`, `SbDevTree` |
+| SBEP: `sbep_base_door`, `sbep_base_door_controller` | `SbDoor` |
 
 All 215 menu entries are here, plus the two recyclers and the hot nitrogen tank, which the old menu left out.
 The dev tree and terraformer only show with developer entities switched on.
@@ -33,6 +34,8 @@ The dev tree and terraformer only show with developer entities switched on.
 | Gravity Plating | Gravity Plating |
 | Resource Debug | Device Repair (also repairs) |
 | The spawner tools | Sandbox's spawn menu |
+| SBEP: Part Assembler | Part Assembler |
+| SBEP: Door | Ship Doors |
 
 Wiremod inputs and outputs became Sandbox signals, with the same names where possible.
 
@@ -115,6 +118,19 @@ New in this port. Planets have haze and clouds you can fly through, drawn by `sh
 
 Ponds use s&box's `WaterBody`, and planets with ground have a reflection probe. Extra cameras sometimes get no depth from the engine, and hills look too hazy in those.
 
+## Ship doors and the Part Assembler
+
+From the Spacebuild Enhancement Pack (SBEP). Credits are in `licenses/SBEP.md`.
+
+- 70 ship parts have working doors and hatches, 179 in all. They're in the spawn menu under SBEP Doors and SBEP Lifts. The same parts from the prop lists stay plain props until you left-click them with Ship Doors.
+- Press Use on the part to open or close its doors. Doors open and close at the original speed, and turn solid or passable at the original moment.
+- Ship Doors: left-click adds doors, or locks and unlocks them. Right-click changes the door model where there's a choice. Reload removes the doors.
+- Signals: Open, Lock and Open Door 1 to 6 in, Open and Locked out. Open is 0.5 when only some doors are open.
+- Part Assembler: left-click a marker on one part, then a matching marker on another. The first part moves over with everything attached to it, and gets welded. Settings turn off welding, collision between the two, and freezing.
+- The original's list has three more frames, the double-width large lifts. Their models don't exist, so they're left out.
+- Some special parts, such as lift shafts and engines, have a different outline from the hull they join. They touch, but their edges don't line up.
+- SBEP's moving lifts and docking clamps aren't ported. Lift shafts are parts with working doors only.
+
 ## Sounds
 
-The machine, reactor and regulator loops, the leak and the pump beeps are the original addon's files. Click, warning, snap, spark and fire use sounds that come with s&box.
+The machine, reactor and regulator loops, the leak and the pump beeps are the original addon's files. Click, warning, snap, spark and fire use sounds that come with s&box. Ship doors use s&box sounds and the addon's pump sound, because SBEP's were Valve's.

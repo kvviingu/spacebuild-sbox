@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/sbep_doors/sbpaneldoor.prefab",
+ "Title": "SBpanelDoor",
+ "Description": "A working door for ships. Press use to open or close.",
+ "Category": "SBEP Doors",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

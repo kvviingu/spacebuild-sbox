@@ -1,0 +1,70 @@
+{
+ "UI": false,
+ "Volume": "0.35",
+ "Pitch": "0.8",
+ "Decibels": 72,
+ "SelectionMode": "Random",
+ "Sounds": [
+  {
+   "Id": "38df382b-8f3f-5355-9a54-310d11ffdf57",
+   "Path": "sounds/physics/phys-impact-metal-medium-rattley-1.vsnd"
+  },
+  {
+   "Id": "730f345f-d54d-545a-81e1-b3a9b18f5c4b",
+   "Path": "sounds/physics/phys-impact-metal-medium-rattley-2.vsnd"
+  },
+  {
+   "Id": "20f1d543-b17e-52b8-94ce-25e3fa345377",
+   "Path": "sounds/physics/phys-impact-metal-medium-rattley-3.vsnd"
+  },
+  {
+   "Id": "b9bbe656-3230-52ba-b62a-2a91b8f2a29c",
+   "Path": "sounds/physics/phys-impact-metal-medium-rattley-4.vsnd"
+  }
+ ],
+ "OcclusionEnabled": true,
+ "Occlusion": true,
+ "ReverbEnabled": true,
+ "Reflections": true,
+ "AirAbsorption": true,
+ "Transmission": true,
+ "OcclusionRadius": 64,
+ "DistanceAttenuation": true,
+ "Distance": 3000,
+ "Falloff": [
+  {
+   "x": 0,
+   "y": 1,
+   "in": 0,
+   "out": -1.8,
+   "mode": "Mirrored"
+  },
+  {
+   "x": 0.05,
+   "y": 0.22,
+   "in": 3.5,
+   "out": -3.5,
+   "mode": "Mirrored"
+  },
+  {
+   "x": 0.2,
+   "y": 0.04,
+   "in": 0.16,
+   "out": -0.16,
+   "mode": "Mirrored"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "in": 0,
+   "out": 0,
+   "mode": "Mirrored"
+  }
+ ],
+ "DefaultMixer": {
+  "Name": "unknown",
+  "Id": "00000000-0000-0000-0000-000000000000"
+ },
+ "__references": [],
+ "__version": 1
+}

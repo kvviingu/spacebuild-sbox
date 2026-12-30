@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/sbep_doors/sbhulldse.prefab",
+ "Title": "SBhullDsE",
+ "Description": "A ship part with 2 working doors. Press use to open or close.",
+ "Category": "SBEP Doors",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}
