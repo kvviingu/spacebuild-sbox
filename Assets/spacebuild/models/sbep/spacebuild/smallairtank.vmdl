@@ -1,0 +1,143 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode =
+	{
+		_class = "RootNode"
+		children =
+		[
+			{
+				_class = "MaterialGroupList"
+				children =
+				[
+					{
+						_class = "DefaultMaterialGroup"
+						remaps =
+						[
+							{ from = "tapey.vmat" to = "spacebuild/materials/sbep/spacebuild/tapey.vmat" },
+							{ from = "iron_rails.vmat" to = "spacebuild/materials/sbep/spacebuild/iron_rails.vmat" },
+							{ from = "metalfloor_2-3.vmat" to = "spacebuild/materials/sbep/spacebuild/metalfloor_2-3.vmat" },
+							{ from = "light.vmat" to = "spacebuild/materials/sbep/spacebuild/light.vmat" },
+							{ from = "metalset_1-2.vmat" to = "spacebuild/materials/sbep/spacebuild/metalset_1-2.vmat" },
+							{ from = "captainchairfabric.vmat" to = "spacebuild/materials/sbep/spacebuild/captainchairfabric.vmat" },
+							{ from = "metalmap.vmat" to = "spacebuild/materials/sbep/spacebuild/metalmap.vmat" },
+						]
+						use_global_default = false
+						global_default_material = "materials/default.vmat"
+					},
+				]
+			},
+			{
+				_class = "RenderMeshList"
+				children =
+				[
+					{
+						_class = "RenderMeshFile"
+						name = "body"
+						filename = "spacebuild/models/sbep/spacebuild/smallairtank.obj"
+						import_translation = [ 0.0, 0.0, 0.0 ]
+						import_rotation = [ 0.0, 0.0, 0.0 ]
+						import_scale = 1.0
+						align_origin_x_type = "None"
+						align_origin_y_type = "None"
+						align_origin_z_type = "None"
+						parent_bone = ""
+						import_filter =
+						{
+							exclude_by_default = false
+							exception_list = [  ]
+						}
+					},
+				]
+			},
+			{
+				_class = "PhysicsShapeList"
+				children =
+				[
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -4.11, -0.67, 0.00 ],
+							[ -4.11, -0.67, 20.00 ],
+							[ -3.93, 0.98, 0.00 ],
+							[ -3.93, 0.98, 20.00 ],
+							[ -3.59, -2.26, 0.00 ],
+							[ -3.59, -2.26, 20.00 ],
+							[ -3.10, 2.42, 0.00 ],
+							[ -3.10, 2.42, 20.00 ],
+							[ -2.48, -3.49, 0.00 ],
+							[ -2.48, -3.49, 20.00 ],
+							[ -2.29, -0.48, 25.00 ],
+							[ -2.19, 0.42, 25.00 ],
+							[ -2.01, -1.34, 25.00 ],
+							[ -1.76, 3.40, 0.00 ],
+							[ -1.76, 3.40, 20.00 ],
+							[ -1.74, 1.20, 25.00 ],
+							[ -1.40, -2.01, 25.00 ],
+							[ -1.19, -0.62, 26.39 ],
+							[ -1.19, 0.22, 26.67 ],
+							[ -1.01, 1.73, 25.00 ],
+							[ -0.96, -4.17, 0.00 ],
+							[ -0.96, -4.17, 20.00 ],
+							[ -0.59, -0.95, 26.86 ],
+							[ -0.59, 1.05, 26.86 ],
+							[ -0.58, -2.38, 25.00 ],
+							[ -0.13, 1.92, 25.00 ],
+							[ -0.13, 3.74, 0.00 ],
+							[ -0.13, 3.74, 20.00 ],
+							[ 0.32, -2.38, 25.00 ],
+							[ 0.41, -0.95, 26.86 ],
+							[ 0.41, 1.05, 26.86 ],
+							[ 0.70, -4.17, 0.00 ],
+							[ 0.70, -4.17, 20.00 ],
+							[ 0.76, 1.73, 25.00 ],
+							[ 1.15, -2.01, 25.00 ],
+							[ 1.49, 1.20, 25.00 ],
+							[ 1.50, 3.40, 0.00 ],
+							[ 1.50, 3.40, 20.00 ],
+							[ 1.75, -1.34, 25.00 ],
+							[ 1.94, 0.42, 25.00 ],
+							[ 2.03, -0.48, 25.00 ],
+							[ 2.22, -3.49, 0.00 ],
+							[ 2.22, -3.49, 20.00 ],
+							[ 2.84, 2.42, 0.00 ],
+							[ 2.84, 2.42, 20.00 ],
+							[ 3.34, -2.26, 0.00 ],
+							[ 3.34, -2.26, 20.00 ],
+							[ 3.68, 0.98, 0.00 ],
+							[ 3.68, 0.98, 20.00 ],
+							[ 3.85, -0.67, 0.00 ],
+							[ 3.85, -0.67, 20.00 ],
+						]
+					},
+				]
+			},
+			{
+				_class = "PhysicsBodyMarkupList"
+				children =
+				[
+					{
+						_class = "PhysicsBodyMarkup"
+						target_body = ""
+						mass_override = 100.00
+						inertia_scale = 1.0
+						linear_damping = 0.0
+						angular_damping = 0.0
+						use_mass_center_override = false
+						mass_center_override = [ 0.0, 0.0, 0.0 ]
+						gravity_scale = 1.0
+					},
+				]
+			},
+		]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		base_model_name = ""
+	}
+}

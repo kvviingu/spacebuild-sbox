@@ -1,0 +1,79 @@
+{
+  "Title": "Freighters",
+  "Description": "",
+  "Icon": "flight",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/fleet.spawn",
+  "Order": 1,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Freighters",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/cargoship.vmdl",
+      "Title": "Cargoship",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/cargoshiphatch.vmdl",
+      "Title": "Cargoshiphatch",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/frigate1.vmdl",
+      "Title": "Frigate1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/frigate1ramp.vmdl",
+      "Title": "Frigate1ramp",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/ccockpit.vmdl",
+      "Title": "Ccockpit",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/carrierbay.vmdl",
+      "Title": "Carrierbay",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/doublecarrier.vmdl",
+      "Title": "Doublecarrier",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/carriersplit.vmdl",
+      "Title": "Carriersplit",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/cengine.vmdl",
+      "Title": "Cengine",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/fhatch.vmdl",
+      "Title": "Fhatch",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

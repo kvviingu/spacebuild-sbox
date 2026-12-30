@@ -1,0 +1,127 @@
+{
+  "Title": "Ramps and ladders",
+  "Description": "",
+  "Icon": "view_in_ar",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/smallbridge.spawn",
+  "Order": 6,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Ramps and ladders",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/height_transfer/sbhtcramp.vmdl",
+      "Title": "SBhtCRamp",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/height_transfer/sbhtcramp2d.vmdl",
+      "Title": "SBhtCRamp2D",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/height_transfer/sbhtcramp2u.vmdl",
+      "Title": "SBhtCRamp2U",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/height_transfer/sbhtcrampdl.vmdl",
+      "Title": "SBhtCRampdl",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/height_transfer/sbhtramp.vmdl",
+      "Title": "SBhtRamp",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/height_transfer/sbhtramp05.vmdl",
+      "Title": "SBhtRamp05",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/height_transfer/sbhtrampdw.vmdl",
+      "Title": "SBhtRampdw",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/height_transfer/sbhtrampdw05.vmdl",
+      "Title": "SBhtRampdw05",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/height_transfer/sbhtsdwrampd.vmdl",
+      "Title": "SBhtSdwRampD",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/height_transfer/sbhtsdwrampm.vmdl",
+      "Title": "SBhtSdwRampM",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/height_transfer/sbhtsdwrampu.vmdl",
+      "Title": "SBhtSdwRampU",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/height_transfer/sbhtsrampd.vmdl",
+      "Title": "SBhtSRampD",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/height_transfer/sbhtsrampm.vmdl",
+      "Title": "SBhtSRampM",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/height_transfer/sbhtsrampu.vmdl",
+      "Title": "SBhtSRampU",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/height_transfer/sbhtsrampz.vmdl",
+      "Title": "SBhtSRampZ",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/height_transfer/sbhtsrampzdh.vmdl",
+      "Title": "SBhtSRampZdh",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/height_transfer/sbhtsrampzdw.vmdl",
+      "Title": "SBhtSRampZdw",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/height_transfer/sbhtsrampzdwdh.vmdl",
+      "Title": "SBhtSRampZdwdh",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

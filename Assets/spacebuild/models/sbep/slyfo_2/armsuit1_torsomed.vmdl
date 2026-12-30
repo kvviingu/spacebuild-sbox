@@ -1,0 +1,125 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode =
+	{
+		_class = "RootNode"
+		children =
+		[
+			{
+				_class = "MaterialGroupList"
+				children =
+				[
+					{
+						_class = "DefaultMaterialGroup"
+						remaps =
+						[
+							{ from = "gunmetal.vmat" to = "spacebuild/materials/sbep/spacebuild/gunmetal.vmat" },
+							{ from = "milsurplus.vmat" to = "spacebuild/materials/sbep/spacebuild/milsurplus.vmat" },
+						]
+						use_global_default = false
+						global_default_material = "materials/default.vmat"
+					},
+				]
+			},
+			{
+				_class = "RenderMeshList"
+				children =
+				[
+					{
+						_class = "RenderMeshFile"
+						name = "body"
+						filename = "spacebuild/models/sbep/slyfo_2/armsuit1_torsomed.obj"
+						import_translation = [ 0.0, 0.0, 0.0 ]
+						import_rotation = [ 0.0, 0.0, 0.0 ]
+						import_scale = 1.0
+						align_origin_x_type = "None"
+						align_origin_y_type = "None"
+						align_origin_z_type = "None"
+						parent_bone = ""
+						import_filter =
+						{
+							exclude_by_default = false
+							exception_list = [  ]
+						}
+					},
+				]
+			},
+			{
+				_class = "PhysicsShapeList"
+				children =
+				[
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -26.40, -2.23, 6.10 ],
+							[ -26.40, 2.25, 10.60 ],
+							[ -25.30, -2.23, -1.38 ],
+							[ -25.30, 2.25, -1.38 ],
+							[ -24.55, -6.72, 6.10 ],
+							[ -24.55, -6.72, 10.60 ],
+							[ -24.54, 6.77, 6.10 ],
+							[ -24.54, 6.78, 10.60 ],
+							[ -23.44, -6.72, -1.37 ],
+							[ -23.44, 6.74, -1.38 ],
+							[ -22.80, -2.01, 17.40 ],
+							[ -22.06, -6.72, 15.76 ],
+							[ -22.06, 6.74, 15.76 ],
+							[ -19.66, -6.73, -5.15 ],
+							[ -19.66, 6.74, -5.16 ],
+							[ -13.17, -3.90, 23.51 ],
+							[ -13.17, 3.90, 23.51 ],
+							[ -12.07, -4.48, 22.60 ],
+							[ -12.07, -4.06, 23.48 ],
+							[ -12.07, 4.06, 23.48 ],
+							[ -8.57, 4.92, 21.32 ],
+							[ -7.89, -4.64, 21.92 ],
+							[ -7.89, 4.64, 21.92 ],
+							[ -6.02, 4.37, -8.68 ],
+							[ -5.75, -5.08, 18.83 ],
+							[ -5.75, 5.08, 18.83 ],
+							[ -5.14, -6.74, -5.16 ],
+							[ -5.14, 6.72, -5.16 ],
+							[ -4.13, -2.52, -9.56 ],
+							[ -3.44, 0.00, -9.88 ],
+							[ -3.30, -6.72, 6.52 ],
+							[ -3.30, 6.74, 6.52 ],
+							[ 0.17, -4.18, -2.24 ],
+							[ 0.17, 4.12, -2.24 ],
+							[ 1.26, -2.56, -1.64 ],
+							[ 1.27, 2.52, 1.68 ],
+							[ 1.62, -0.45, -1.44 ],
+							[ 1.62, 0.38, -1.44 ],
+						]
+					},
+				]
+			},
+			{
+				_class = "PhysicsBodyMarkupList"
+				children =
+				[
+					{
+						_class = "PhysicsBodyMarkup"
+						target_body = ""
+						mass_override = 150.00
+						inertia_scale = 1.0
+						linear_damping = 0.0
+						angular_damping = 0.0
+						use_mass_center_override = false
+						mass_center_override = [ 0.0, 0.0, 0.0 ]
+						gravity_scale = 1.0
+					},
+				]
+			},
+		]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		base_model_name = ""
+	}
+}

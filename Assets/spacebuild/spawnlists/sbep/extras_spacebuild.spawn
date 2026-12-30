@@ -1,0 +1,85 @@
+{
+  "Title": "Cockpits and originals",
+  "Description": "",
+  "Icon": "category",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/extras.spawn",
+  "Order": 7,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Cockpits and originals",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/corvette_chair.vmdl",
+      "Title": "Corvette Chair",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_compflatdoublehull.vmdl",
+      "Title": "MedBridge2 CompFlatDoubleHull",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_compflatdoublehull_centralcolumnelevator.m.vmdl",
+      "Title": "MedBridge2 CompFlatDoubleHull CentralColumnElevator.m",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_compflatdoublehull_elevatorshaft.vmdl",
+      "Title": "MedBridge2 CompFlatDoubleHull ElevatorShaft",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_midsection_doublebridge_elevatorpad.vmdl",
+      "Title": "MedBridge2 MidSection DoubleBridge ElevatorPad",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/milcock9.vmdl",
+      "Title": "MilCock9",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/pad.vmdl",
+      "Title": "Pad",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/sbepmanual.vmdl",
+      "Title": "Sbepmanual",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/smallairtank.vmdl",
+      "Title": "SmallAirTank",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/stairs.vmdl",
+      "Title": "Stairs",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/strange.vmdl",
+      "Title": "Strange",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

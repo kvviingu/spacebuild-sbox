@@ -1,0 +1,349 @@
+{
+  "Title": "Food, furniture and panels",
+  "Description": "",
+  "Icon": "category",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/extras.spawn",
+  "Order": 2,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Food, furniture and panels",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/consolechair.vmdl",
+      "Title": "Consolechair",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/interior_boxclutter.vmdl",
+      "Title": "Interior Boxclutter",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/interior_footlocker.vmdl",
+      "Title": "Interior Footlocker",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/interior_footlockerlid.vmdl",
+      "Title": "Interior Footlockerlid",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/interior_jailcell.vmdl",
+      "Title": "Interior Jailcell",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/interior_jailcelldoor.vmdl",
+      "Title": "Interior Jailcelldoor",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/interior_quarters1.vmdl",
+      "Title": "Interior Quarters1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/interior_storageshelves.vmdl",
+      "Title": "Interior Storageshelves",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/acc_food_fooddispenser.vmdl",
+      "Title": "Food FoodDispenser",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/acc_food_fooddispensersml.vmdl",
+      "Title": "Food FoodDispenserSML",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/acc_food_foodtrayfull.vmdl",
+      "Title": "Food FoodTrayFull",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/acc_food_foodtraysingle.vmdl",
+      "Title": "Food FoodTraySingle",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/acc_food_foodtraystack.vmdl",
+      "Title": "Food FoodTrayStack",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/acc_food_meat.vmdl",
+      "Title": "Food Meat",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/acc_food_meatplate.vmdl",
+      "Title": "Food Meatplate",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/acc_food_meatsandwich.vmdl",
+      "Title": "Food Meatsandwich",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/acc_food_meatsandwichhalf.vmdl",
+      "Title": "Food Meatsandwichhalf",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/acc_food_sbeptos.vmdl",
+      "Title": "Food SBEPtos",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/acc_food_snckfoodbag.vmdl",
+      "Title": "Food SnckFoodBag",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/acc_ndl1.vmdl",
+      "Title": "NDL1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/acc_ndl2.vmdl",
+      "Title": "NDL2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/acc_ndl3.vmdl",
+      "Title": "NDL3",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/acc_ndl4.vmdl",
+      "Title": "NDL4",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/acc_oxygenpaste.vmdl",
+      "Title": "OxygenPaste",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/acc_poster_candy1.vmdl",
+      "Title": "Poster Candy1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/acc_sci_coolerator.vmdl",
+      "Title": "Sci Coolerator",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/acc_sci_hoterator.vmdl",
+      "Title": "Sci Hoterator",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/acc_sci_spaneltanks.vmdl",
+      "Title": "Sci SpanelTanks",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/acc_sci_tube1.vmdl",
+      "Title": "Sci Tube1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/acc_sci_tube1sml.vmdl",
+      "Title": "Sci Tube1SML",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/acc_sci_tube2.vmdl",
+      "Title": "Sci Tube2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/acc_sci_tube2sml.vmdl",
+      "Title": "Sci Tube2SML",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/acc_table1.vmdl",
+      "Title": "Table1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/acc_table1lg.vmdl",
+      "Title": "Table1LG",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/acc_table2.vmdl",
+      "Title": "Table2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/acc_table2lg.vmdl",
+      "Title": "Table2LG",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/holo_axe1.vmdl",
+      "Title": "Holo Axe1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/holo_blockblock1.vmdl",
+      "Title": "Holo Blockblock1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/holo_cutcut1.vmdl",
+      "Title": "Holo CutCut1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/holo_headgear1.vmdl",
+      "Title": "Holo Headgear1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/hpanel1big.vmdl",
+      "Title": "Hpanel1Big",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/hpanel1comp.vmdl",
+      "Title": "Hpanel1Comp",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/hpanel2.vmdl",
+      "Title": "HPanel2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/hpanel3.vmdl",
+      "Title": "HPanel3",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/hpanel_keyboard.vmdl",
+      "Title": "Hpanel Keyboard",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/hpanel_keypad.vmdl",
+      "Title": "Hpanel Keypad",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/hpanelrt1lg.vmdl",
+      "Title": "HpanelRT1LG",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/hpanelrt1sml.vmdl",
+      "Title": "HpanelRT1SML",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/miscequipmentfieldgen.vmdl",
+      "Title": "MiscEquipmentFieldgen",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/miscequipmentmount.vmdl",
+      "Title": "MiscEquipmentMount",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/miscequipmentradiodish.vmdl",
+      "Title": "MiscEquipmentRadiodish",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/miscequipmentsolar.vmdl",
+      "Title": "MiscEquipmentSolar",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/telepad_console.vmdl",
+      "Title": "Telepad Console",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/telepad_inhull.vmdl",
+      "Title": "Telepad Inhull",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/telepad_standalone.vmdl",
+      "Title": "Telepad Standalone",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

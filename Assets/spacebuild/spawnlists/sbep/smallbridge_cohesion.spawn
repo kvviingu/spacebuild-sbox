@@ -1,0 +1,91 @@
+{
+  "Title": "Cohesion hulls",
+  "Description": "",
+  "Icon": "view_in_ar",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/smallbridge.spawn",
+  "Order": 12,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Cohesion hulls",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/cohesion/hulls_sw/sbhulle1f1.vmdl",
+      "Title": "SBhullE1f1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/cohesion/hulls_sw/sbhulle1f2.vmdl",
+      "Title": "SBhullE1f2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/cohesion/hulls_sw/sbhullendf1.vmdl",
+      "Title": "SBhullEndf1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/cohesion/hulls_sw/sbhullrf1.vmdl",
+      "Title": "SBhullRf1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/cohesion/hulls_sw/sbhullrf2.vmdl",
+      "Title": "SBhullRf2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/cohesion/hulls_sw/sbhullrf2a.vmdl",
+      "Title": "SBhullRf2a",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/cohesion/hulls_sw/sbhullrf3.vmdl",
+      "Title": "SBhullRf3",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/cohesion/hulls_sw/sbhulltf1.vmdl",
+      "Title": "SBhullTf1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/cohesion/hulls_sw/sbhulltf2.vmdl",
+      "Title": "SBhullTf2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/cohesion/hulls_sw/sbhulltf3.vmdl",
+      "Title": "SBhullTf3",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/cohesion/hulls_sw/sbhullxf1.vmdl",
+      "Title": "SBhullXf1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/cohesion/hulls_sw/sbhullxf2.vmdl",
+      "Title": "SBhullXf2",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

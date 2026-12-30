@@ -1,0 +1,85 @@
+{
+  "Title": "Entries and airlocks",
+  "Description": "",
+  "Icon": "hub",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/medbridge.spawn",
+  "Order": 5,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Entries and airlocks",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/foldcargobaseplate.vmdl",
+      "Title": "Foldcargobaseplate",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/foldcargohatch.vmdl",
+      "Title": "Foldcargohatch",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/inversebay.vmdl",
+      "Title": "Inversebay",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/inversebayhatch.vmdl",
+      "Title": "Inversebayhatch",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/mcpdropbay.vmdl",
+      "Title": "MCPdropbay",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/mcpdropbayhatch.vmdl",
+      "Title": "MCPdropbayhatch",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/mcpdropglass.vmdl",
+      "Title": "MCPdropglass",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/nova/hull_lift1.vmdl",
+      "Title": "Hull Lift1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/nova/hull_lift1lift.vmdl",
+      "Title": "Hull Lift1lift",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/nova/hull_lift_double.vmdl",
+      "Title": "Hull Lift Double",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/nova/hull_lift_doublelift.vmdl",
+      "Title": "Hull Lift Doublelift",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

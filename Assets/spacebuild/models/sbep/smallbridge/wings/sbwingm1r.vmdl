@@ -1,0 +1,205 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode =
+	{
+		_class = "RootNode"
+		children =
+		[
+			{
+				_class = "MaterialGroupList"
+				children =
+				[
+					{
+						_class = "DefaultMaterialGroup"
+						remaps =
+						[
+							{ from = "hazard.vmat" to = "spacebuild/materials/sbep/spacebuild/hazard.vmat" },
+							{ from = "body.vmat" to = "spacebuild/materials/sbep/spacebuild/body.vmat" },
+						]
+						use_global_default = false
+						global_default_material = "materials/default.vmat"
+					},
+					{
+						_class = "MaterialGroup"
+						name = "Advanced"
+						remaps =
+						[
+							{ from = "spacebuild/materials/sbep/spacebuild/hazard.vmat" to = "spacebuild/materials/sbep/spacebuild/hazard2.vmat" },
+							{ from = "spacebuild/materials/sbep/spacebuild/body.vmat" to = "spacebuild/materials/sbep/spacebuild/body2.vmat" },
+						]
+					},
+					{
+						_class = "MaterialGroup"
+						name = "SlyBridge"
+						remaps =
+						[
+							{ from = "spacebuild/materials/sbep/spacebuild/hazard.vmat" to = "spacebuild/materials/sbep/spacebuild/hazard3.vmat" },
+							{ from = "spacebuild/materials/sbep/spacebuild/body.vmat" to = "spacebuild/materials/sbep/spacebuild/body3.vmat" },
+						]
+					},
+					{
+						_class = "MaterialGroup"
+						name = "MedBridge2"
+						remaps =
+						[
+							{ from = "spacebuild/materials/sbep/spacebuild/hazard.vmat" to = "spacebuild/materials/sbep/spacebuild/hazard4.vmat" },
+							{ from = "spacebuild/materials/sbep/spacebuild/body.vmat" to = "spacebuild/materials/sbep/spacebuild/body4.vmat" },
+						]
+					},
+					{
+						_class = "MaterialGroup"
+						name = "Jaanus"
+						remaps =
+						[
+							{ from = "spacebuild/materials/sbep/spacebuild/hazard.vmat" to = "spacebuild/materials/sbep/spacebuild/hazard5.vmat" },
+							{ from = "spacebuild/materials/sbep/spacebuild/body.vmat" to = "spacebuild/materials/sbep/spacebuild/body5.vmat" },
+						]
+					},
+				]
+			},
+			{
+				_class = "RenderMeshList"
+				children =
+				[
+					{
+						_class = "RenderMeshFile"
+						name = "body"
+						filename = "spacebuild/models/sbep/smallbridge/wings/sbwingm1r.obj"
+						import_translation = [ 0.0, 0.0, 0.0 ]
+						import_rotation = [ 0.0, 0.0, 0.0 ]
+						import_scale = 1.0
+						align_origin_x_type = "None"
+						align_origin_y_type = "None"
+						align_origin_z_type = "None"
+						parent_bone = ""
+						import_filter =
+						{
+							exclude_by_default = false
+							exception_list = [  ]
+						}
+					},
+				]
+			},
+			{
+				_class = "PhysicsShapeList"
+				children =
+				[
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -111.60, -111.60, 13.95 ],
+							[ -95.79, -111.60, 10.23 ],
+							[ -95.79, -111.60, 22.88 ],
+							[ -80.91, -111.60, 8.37 ],
+							[ -80.91, -111.60, 27.34 ],
+							[ -65.10, -111.60, 6.98 ],
+							[ -65.10, -111.60, 30.69 ],
+							[ -50.22, 111.60, 13.95 ],
+							[ -42.32, 111.60, 12.09 ],
+							[ -42.32, 111.60, 18.41 ],
+							[ -34.88, 111.60, 11.16 ],
+							[ -34.88, 111.60, 20.65 ],
+							[ -26.97, 111.60, 10.46 ],
+							[ -26.97, 111.60, 22.32 ],
+							[ 14.88, 111.60, 11.62 ],
+							[ 14.88, 111.60, 19.53 ],
+							[ 18.60, -111.60, 9.30 ],
+							[ 18.60, -111.60, 25.11 ],
+							[ 61.38, 111.60, 13.95 ],
+							[ 111.60, -111.60, 13.95 ],
+						]
+					},
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -92.16, -40.92, 13.95 ],
+							[ -91.14, -37.20, 13.95 ],
+							[ -78.90, -40.92, 10.36 ],
+							[ -78.90, -40.92, 22.56 ],
+							[ -77.96, -37.20, 10.39 ],
+							[ -77.96, -37.20, 22.51 ],
+							[ -66.39, -40.92, 8.33 ],
+							[ -66.39, -40.92, 27.44 ],
+							[ -65.56, -37.20, 8.37 ],
+							[ -65.56, -37.20, 27.34 ],
+							[ -53.03, -40.92, 7.15 ],
+							[ -53.03, -40.92, 30.27 ],
+							[ -52.39, -37.20, 7.21 ],
+							[ -52.39, -37.20, 30.13 ],
+							[ 17.36, -37.20, 9.15 ],
+							[ 17.36, -37.20, 25.48 ],
+							[ 17.42, -40.92, 9.11 ],
+							[ 17.42, -40.92, 25.58 ],
+							[ 122.76, -37.20, 13.95 ],
+							[ 123.67, -40.92, 13.95 ],
+						]
+					},
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -70.68, 37.20, 13.95 ],
+							[ -69.68, 40.92, 13.95 ],
+							[ -60.14, 37.20, 11.01 ],
+							[ -60.14, 37.20, 21.02 ],
+							[ -59.19, 40.92, 11.02 ],
+							[ -59.19, 40.92, 20.98 ],
+							[ -50.22, 37.20, 9.30 ],
+							[ -50.22, 37.20, 25.11 ],
+							[ -49.45, 40.92, 9.35 ],
+							[ -49.45, 40.92, 25.00 ],
+							[ -39.68, 37.20, 8.37 ],
+							[ -39.68, 37.20, 27.34 ],
+							[ -39.04, 40.92, 8.43 ],
+							[ -39.04, 40.92, 27.20 ],
+							[ 16.12, 37.20, 9.92 ],
+							[ 16.12, 37.20, 23.62 ],
+							[ 16.29, 40.92, 9.97 ],
+							[ 16.29, 40.92, 23.51 ],
+							[ 105.18, 40.92, 13.95 ],
+							[ 106.02, 37.20, 13.95 ],
+						]
+					},
+				]
+			},
+			{
+				_class = "PhysicsBodyMarkupList"
+				children =
+				[
+					{
+						_class = "PhysicsBodyMarkup"
+						target_body = ""
+						mass_override = 405.94
+						inertia_scale = 1.0
+						linear_damping = 0.0
+						angular_damping = 0.0
+						use_mass_center_override = false
+						mass_center_override = [ 0.0, 0.0, 0.0 ]
+						gravity_scale = 1.0
+					},
+				]
+			},
+		]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		base_model_name = ""
+	}
+}

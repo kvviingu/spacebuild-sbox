@@ -1,0 +1,133 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode =
+	{
+		_class = "RootNode"
+		children =
+		[
+			{
+				_class = "MaterialGroupList"
+				children =
+				[
+					{
+						_class = "DefaultMaterialGroup"
+						remaps =
+						[
+							{ from = "dirtyplate2.vmat" to = "spacebuild/materials/sbep/spacebuild/dirtyplate2.vmat" },
+							{ from = "light.vmat" to = "spacebuild/materials/sbep/spacebuild/light.vmat" },
+							{ from = "milgreen2.vmat" to = "spacebuild/materials/sbep/spacebuild/milgreen2.vmat" },
+						]
+						use_global_default = false
+						global_default_material = "materials/default.vmat"
+					},
+				]
+			},
+			{
+				_class = "RenderMeshList"
+				children =
+				[
+					{
+						_class = "RenderMeshFile"
+						name = "body"
+						filename = "spacebuild/models/sbep/slyfo_2/mortarsys_multiparafrag.obj"
+						import_translation = [ 0.0, 0.0, 0.0 ]
+						import_rotation = [ 0.0, 0.0, 0.0 ]
+						import_scale = 1.0
+						align_origin_x_type = "None"
+						align_origin_y_type = "None"
+						align_origin_z_type = "None"
+						parent_bone = ""
+						import_filter =
+						{
+							exclude_by_default = false
+							exception_list = [  ]
+						}
+					},
+				]
+			},
+			{
+				_class = "PhysicsShapeList"
+				children =
+				[
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -3.92, -0.64, 2.75 ],
+							[ -3.60, -0.60, 4.10 ],
+							[ -3.60, 1.56, 2.75 ],
+							[ -3.31, 1.43, 4.10 ],
+							[ -2.99, -2.67, 2.75 ],
+							[ -2.75, -2.46, 4.10 ],
+							[ -2.14, -0.39, 5.81 ],
+							[ -2.14, 3.25, 2.75 ],
+							[ -1.97, 0.82, 5.81 ],
+							[ -1.97, 2.98, 4.10 ],
+							[ -1.63, -1.50, 5.81 ],
+							[ -1.23, -0.26, -6.44 ],
+							[ -1.17, 1.74, 5.81 ],
+							[ -1.13, 0.44, -6.44 ],
+							[ -1.12, -3.88, 2.75 ],
+							[ -1.02, -3.57, 4.10 ],
+							[ -0.94, -0.89, -6.44 ],
+							[ -0.67, 0.97, -6.44 ],
+							[ -0.61, -2.15, 5.81 ],
+							[ -0.35, -1.27, -6.44 ],
+							[ 0.00, -0.08, 6.44 ],
+							[ 0.00, 1.16, -6.44 ],
+							[ 0.00, 2.08, 5.81 ],
+							[ 0.00, 3.56, 4.10 ],
+							[ 0.00, 3.88, 2.75 ],
+							[ 0.35, -1.27, -6.44 ],
+							[ 0.61, -2.15, 5.81 ],
+							[ 0.67, 0.97, -6.44 ],
+							[ 0.94, -0.89, -6.44 ],
+							[ 1.02, -3.57, 4.10 ],
+							[ 1.12, -3.88, 2.75 ],
+							[ 1.13, 0.44, -6.44 ],
+							[ 1.17, 1.74, 5.81 ],
+							[ 1.23, -0.26, -6.44 ],
+							[ 1.63, -1.50, 5.81 ],
+							[ 1.97, 0.82, 5.81 ],
+							[ 1.97, 2.98, 4.10 ],
+							[ 2.14, -0.39, 5.81 ],
+							[ 2.14, 3.25, 2.75 ],
+							[ 2.75, -2.46, 4.10 ],
+							[ 2.99, -2.67, 2.75 ],
+							[ 3.31, 1.43, 4.10 ],
+							[ 3.60, -0.60, 4.10 ],
+							[ 3.60, 1.56, 2.75 ],
+							[ 3.92, -0.64, 2.75 ],
+						]
+					},
+				]
+			},
+			{
+				_class = "PhysicsBodyMarkupList"
+				children =
+				[
+					{
+						_class = "PhysicsBodyMarkup"
+						target_body = ""
+						mass_override = 50.00
+						inertia_scale = 1.0
+						linear_damping = 0.0
+						angular_damping = 0.0
+						use_mass_center_override = false
+						mass_center_override = [ 0.0, 0.0, 0.0 ]
+						gravity_scale = 1.0
+					},
+				]
+			},
+		]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		base_model_name = ""
+	}
+}

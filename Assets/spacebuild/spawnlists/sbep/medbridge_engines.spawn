@@ -1,0 +1,133 @@
+{
+  "Title": "Engines",
+  "Description": "",
+  "Icon": "hub",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/medbridge.spawn",
+  "Order": 4,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Engines",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_enginehull2.vmdl",
+      "Title": "MedBridge2 EngineHull2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_enginehull.vmdl",
+      "Title": "MedBridge2 EngineHull",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_enginehull4.vmdl",
+      "Title": "MedBridge2 EngineHull4",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/matthewenginelong.vmdl",
+      "Title": "Matthewenginelong",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/matthewengineshort.vmdl",
+      "Title": "Matthewengineshort",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/gallant_class_engine3.vmdl",
+      "Title": "Gallant Class Engine3",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/gallant_class_engine4.vmdl",
+      "Title": "Gallant Class Engine4",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/gallant_class_engine6.vmdl",
+      "Title": "Gallant Class Engine6",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_enginedoublehull_flaps.vmdl",
+      "Title": "MedBridge2 EngineDoubleHull Flaps",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_enginedoublehull2_narrow.vmdl",
+      "Title": "MedBridge2 EngineDoubleHull2 Narrow",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_enginedoublehull2_wide.vmdl",
+      "Title": "MedBridge2 EngineDoubleHull2 Wide",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/fishfacemki.vmdl",
+      "Title": "FishfaceMKI",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/gallant_class_engine1.vmdl",
+      "Title": "Gallant Class Engine1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/gallant_class_engine2.vmdl",
+      "Title": "Gallant Class Engine2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/gallant_class_engine5.vmdl",
+      "Title": "Gallant Class Engine5",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/nova/supercarrierbridge.vmdl",
+      "Title": "Supercarrierbridge",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_engineaddon1.vmdl",
+      "Title": "MedBridge2 EngineAddon1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_enginehull3.vmdl",
+      "Title": "MedBridge2 EngineHull3",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_large_solar_sail.vmdl",
+      "Title": "MedBridge2 Large Solar Sail",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

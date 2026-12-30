@@ -1,0 +1,37 @@
+{
+  "Title": "Vehicles",
+  "Description": "",
+  "Icon": "view_in_ar",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/smallbridge.spawn",
+  "Order": 17,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Vehicles",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/vehicles/sbvassaultpod.vmdl",
+      "Title": "SBVassaultpod",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/vehicles/sbvdroppod1.vmdl",
+      "Title": "SBVdroppod1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/vehicles/sbvpchair.vmdl",
+      "Title": "SBVPchair",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

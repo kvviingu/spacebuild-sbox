@@ -1,0 +1,127 @@
+{
+  "Title": "Splitters and converters",
+  "Description": "",
+  "Icon": "view_in_ar",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/smallbridge.spawn",
+  "Order": 7,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Splitters and converters",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/splitters/sbconvmb.vmdl",
+      "Title": "SBconvMB",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/splitters/sbconvmbdh.vmdl",
+      "Title": "SBconvMBdh",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/splitters/sbconvmbdw.vmdl",
+      "Title": "SBconvMBdw",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/splitters/sbconvmbdwdh.vmdl",
+      "Title": "SBconvMBdwdh",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/splitters/sbsplit2s-2sw.vmdl",
+      "Title": "SBsplit2S-2SW",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/splitters/sbsplit2s-dw.vmdl",
+      "Title": "SBsplit2S-DW",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/splitters/sbsplitdws-dhd.vmdl",
+      "Title": "SBsplitdwS-DHd",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/splitters/sbsplitdws-dhm.vmdl",
+      "Title": "SBsplitdwS-DHm",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/splitters/sbsplitdws-dhu.vmdl",
+      "Title": "SBsplitdwS-DHu",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/splitters/sbsplits-dhd.vmdl",
+      "Title": "SBsplitS-DHd",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/splitters/sbsplits-dhm.vmdl",
+      "Title": "SBsplitS-DHm",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/splitters/sbsplits-dhu.vmdl",
+      "Title": "SBsplitS-DHu",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/splitters/sbsplits-dw.vmdl",
+      "Title": "SBsplitS-DW",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/splitters/sbsplits-dwa.vmdl",
+      "Title": "SBsplitS-DWa",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/splitters/sbsplits-dwdh.vmdl",
+      "Title": "SBsplitS-DWdh",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/splitters/sbsplitv.vmdl",
+      "Title": "SBsplitV",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/splitters/sbsplitvdh.vmdl",
+      "Title": "SBsplitVdh",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/splitters/sbsplitvw.vmdl",
+      "Title": "SBsplitVw",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

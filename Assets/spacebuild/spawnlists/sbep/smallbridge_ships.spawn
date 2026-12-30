@@ -1,0 +1,67 @@
+{
+  "Title": "Complete ships",
+  "Description": "",
+  "Icon": "view_in_ar",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/smallbridge.spawn",
+  "Order": 14,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Complete ships",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ships/hysteria_galapagos.vmdl",
+      "Title": "Hysteria Galapagos",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ships/matthew0623_hydra.vmdl",
+      "Title": "Matthew0623 Hydra",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ships/sbfrigate1.vmdl",
+      "Title": "SBfrigate1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ships/sbshuttlec1e1.vmdl",
+      "Title": "SBshuttleC1E1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ships/sbshuttlec1e2.vmdl",
+      "Title": "SBshuttleC1E2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ships/sbshuttlec2e2.vmdl",
+      "Title": "SBshuttleC2E2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ships/steakknife.vmdl",
+      "Title": "Steakknife",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ships/wilkie1020.vmdl",
+      "Title": "Wilkie1020",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

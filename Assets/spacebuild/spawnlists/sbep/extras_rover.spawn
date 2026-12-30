@@ -1,0 +1,301 @@
+{
+  "Title": "Rovers and vehicles",
+  "Description": "",
+  "Icon": "category",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/extras.spawn",
+  "Order": 0,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Rovers and vehicles",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/clunker.vmdl",
+      "Title": "Clunker",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/forklift_reactor.vmdl",
+      "Title": "Forklift Reactor",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/rover1_backgun.vmdl",
+      "Title": "Rover1 Backgun",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/rover1_backpanel.vmdl",
+      "Title": "Rover1 Backpanel",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/rover1_backpanelmount.vmdl",
+      "Title": "Rover1 Backpanelmount",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/rover1_backpanelmount2.vmdl",
+      "Title": "Rover1 Backpanelmount2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/rover1_battery.vmdl",
+      "Title": "Rover1 Battery",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/rover1_chassis.vmdl",
+      "Title": "Rover1 Chassis",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/rover1_dash.vmdl",
+      "Title": "Rover1 Dash",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/rover1_engine.vmdl",
+      "Title": "Rover1 Engine",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/rover1_frontpanelmount.vmdl",
+      "Title": "Rover1 Frontpanelmount",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/rover1_fuellarge.vmdl",
+      "Title": "Rover1 Fuellarge",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/rover1_fuelsmall.vmdl",
+      "Title": "Rover1 Fuelsmall",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/rover1_glass.vmdl",
+      "Title": "Rover1 Glass",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/rover1_glasscrack.vmdl",
+      "Title": "Rover1 Glasscrack",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/rover1_glassshatter.vmdl",
+      "Title": "Rover1 Glassshatter",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/rover1_leftpanel.vmdl",
+      "Title": "Rover1 Leftpanel",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/rover1_leftpanelmount.vmdl",
+      "Title": "Rover1 Leftpanelmount",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/rover1_rearbumpermount.vmdl",
+      "Title": "Rover1 Rearbumpermount",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/rover1_rightpanel.vmdl",
+      "Title": "Rover1 Rightpanel",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/rover1_rightpanelmount.vmdl",
+      "Title": "Rover1 Rightpanelmount",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/rover1_sidegun.vmdl",
+      "Title": "Rover1 Sidegun",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/rover1_spotlight.vmdl",
+      "Title": "Rover1 Spotlight",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/rover_drillbase.vmdl",
+      "Title": "Rover Drillbase",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/rover_drillbit.vmdl",
+      "Title": "Rover Drillbit",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/rover_drillshaft.vmdl",
+      "Title": "Rover Drillshaft",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/rover_howitzerdouble.vmdl",
+      "Title": "Rover Howitzerdouble",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/rover_na_large.vmdl",
+      "Title": "Rover NA Large",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/rover_snipercannon.vmdl",
+      "Title": "Rover Snipercannon",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/rover_snowtire.vmdl",
+      "Title": "Rover Snowtire",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/rover_stinger.vmdl",
+      "Title": "Rover Stinger",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/rover_trailer.vmdl",
+      "Title": "Rover Trailer",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/rover_tread.vmdl",
+      "Title": "Rover Tread",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/rover_tread2.vmdl",
+      "Title": "Rover Tread2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/rover_winch.vmdl",
+      "Title": "Rover Winch",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/rover_winchhookclosed.vmdl",
+      "Title": "Rover Winchhookclosed",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/rover_winchhookopen.vmdl",
+      "Title": "Rover Winchhookopen",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/mmu_mk_1.vmdl",
+      "Title": "MMU MK 1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/protorover.vmdl",
+      "Title": "ProtoRover",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/protorover_eng_plate.vmdl",
+      "Title": "ProtoRover ENG Plate",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/protorover_eng_plateflat.vmdl",
+      "Title": "ProtoRover ENG PlateFlat",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/protorover_eng_sf1l.vmdl",
+      "Title": "ProtoRover ENG SF1L",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/protorover_eng_sf1r.vmdl",
+      "Title": "ProtoRover ENG SF1R",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/protorover_eng_sf2l.vmdl",
+      "Title": "ProtoRover ENG SF2L",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/protorover_eng_sf2m.vmdl",
+      "Title": "ProtoRover ENG SF2M",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/protorover_eng_sf2r.vmdl",
+      "Title": "ProtoRover ENG SF2R",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/protorover_eng_wnacellemid.vmdl",
+      "Title": "ProtoRover ENG WNacelleMid",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

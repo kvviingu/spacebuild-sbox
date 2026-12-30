@@ -1,0 +1,199 @@
+{
+  "Title": "Other parts",
+  "Description": "",
+  "Icon": "hub",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/medbridge.spawn",
+  "Order": 8,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Other parts",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_topplate.vmdl",
+      "Title": "MedBridge2 TopPlate",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_topplatebendcap.vmdl",
+      "Title": "MedBridge2 TopPlateBendCap",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/biodome.vmdl",
+      "Title": "Biodome",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/biodome2.vmdl",
+      "Title": "Biodome2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/evilsphere.vmdl",
+      "Title": "Evilsphere",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/cargocap.vmdl",
+      "Title": "Cargocap",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/cargocapglass.vmdl",
+      "Title": "Cargocapglass",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/cargocaplight.vmdl",
+      "Title": "Cargocaplight",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/cargoclosed.vmdl",
+      "Title": "Cargoclosed",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/cargoopen.vmdl",
+      "Title": "Cargoopen",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/cargosideopen.vmdl",
+      "Title": "Cargosideopen",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/cargosideopenhatch.vmdl",
+      "Title": "Cargosideopenhatch",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/cargostack.vmdl",
+      "Title": "Cargostack",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/cargohub.vmdl",
+      "Title": "Cargohub",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/consolescreenbig.vmdl",
+      "Title": "Consolescreenbig",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/consolescreenmed.vmdl",
+      "Title": "Consolescreenmed",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/consolescreensmall.vmdl",
+      "Title": "Consolescreensmall",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/barricade.vmdl",
+      "Title": "Barricade",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/finfunnel.vmdl",
+      "Title": "Finfunnel",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/powercrystal.vmdl",
+      "Title": "Powercrystal",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/t-eng.vmdl",
+      "Title": "T-ENG",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/boxpallet.vmdl",
+      "Title": "Boxpallet",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/boxpallet2.vmdl",
+      "Title": "Boxpallet2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/flatpallet.vmdl",
+      "Title": "Flatpallet",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/forkbase.vmdl",
+      "Title": "Forkbase",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/forklift.vmdl",
+      "Title": "Forklift",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/forkrobot.vmdl",
+      "Title": "Forkrobot",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/nova/drop_pod.vmdl",
+      "Title": "Drop Pod",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/probe1.vmdl",
+      "Title": "Probe1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/probe2.vmdl",
+      "Title": "Probe2",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

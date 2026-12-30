@@ -1,0 +1,175 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode =
+	{
+		_class = "RootNode"
+		children =
+		[
+			{
+				_class = "MaterialGroupList"
+				children =
+				[
+					{
+						_class = "DefaultMaterialGroup"
+						remaps =
+						[
+							{ from = "militarygreen.vmat" to = "spacebuild/materials/sbep/spacebuild/militarygreen.vmat" },
+							{ from = "tapey.vmat" to = "spacebuild/materials/sbep/spacebuild/tapey.vmat" },
+							{ from = "light.vmat" to = "spacebuild/materials/sbep/spacebuild/light.vmat" },
+							{ from = "dirtyplate2.vmat" to = "spacebuild/materials/sbep/spacebuild/dirtyplate2.vmat" },
+						]
+						use_global_default = false
+						global_default_material = "materials/default.vmat"
+					},
+				]
+			},
+			{
+				_class = "RenderMeshList"
+				children =
+				[
+					{
+						_class = "RenderMeshFile"
+						name = "body"
+						filename = "spacebuild/models/sbep/slyfo/missile_smallmissile.obj"
+						import_translation = [ 0.0, 0.0, 0.0 ]
+						import_rotation = [ 0.0, 0.0, 0.0 ]
+						import_scale = 1.0
+						align_origin_x_type = "None"
+						align_origin_y_type = "None"
+						align_origin_z_type = "None"
+						parent_bone = ""
+						import_filter =
+						{
+							exclude_by_default = false
+							exception_list = [  ]
+						}
+					},
+				]
+			},
+			{
+				_class = "PhysicsShapeList"
+				children =
+				[
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -13.69, -4.67, -1.94 ],
+							[ -13.69, -4.67, 1.94 ],
+							[ -13.69, -1.94, -4.67 ],
+							[ -13.69, -1.94, 4.67 ],
+							[ -13.69, 1.94, -4.67 ],
+							[ -13.69, 1.94, 4.67 ],
+							[ -13.69, 4.67, -1.94 ],
+							[ -13.69, 4.67, 1.94 ],
+							[ -11.61, -5.56, -2.30 ],
+							[ -11.61, -5.56, 2.30 ],
+							[ -11.61, -2.30, -5.56 ],
+							[ -11.61, -2.30, 5.56 ],
+							[ -11.61, 2.30, -5.56 ],
+							[ -11.61, 2.30, 5.56 ],
+							[ -11.61, 5.56, -2.30 ],
+							[ -11.61, 5.56, 2.30 ],
+							[ 0.00, -7.05, -2.92 ],
+							[ 0.00, -7.05, 2.92 ],
+							[ 0.00, -2.92, -7.05 ],
+							[ 0.00, -2.92, 7.05 ],
+							[ 0.00, 2.92, -7.05 ],
+							[ 0.00, 2.92, 7.05 ],
+							[ 0.00, 7.05, -2.92 ],
+							[ 0.00, 7.05, 2.92 ],
+							[ 22.37, -7.05, -2.92 ],
+							[ 22.37, -7.05, 2.92 ],
+							[ 22.37, -2.92, -7.05 ],
+							[ 22.37, -2.92, 7.05 ],
+							[ 22.37, 2.92, -7.05 ],
+							[ 22.37, 2.92, 7.05 ],
+							[ 22.37, 7.05, -2.92 ],
+							[ 22.37, 7.05, 2.92 ],
+							[ 28.29, -2.61, -1.08 ],
+							[ 28.29, -2.61, 1.08 ],
+							[ 28.29, -1.08, -2.61 ],
+							[ 28.29, -1.08, 2.61 ],
+							[ 28.29, 1.08, -2.61 ],
+							[ 28.29, 1.08, 2.61 ],
+							[ 28.29, 2.61, -1.08 ],
+							[ 28.29, 2.61, 1.08 ],
+						]
+					},
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -10.61, -0.32, -14.24 ],
+							[ -10.61, -0.32, 14.24 ],
+							[ -10.61, 0.32, -14.24 ],
+							[ -10.61, 0.32, 14.24 ],
+							[ -5.33, -0.32, -14.38 ],
+							[ -5.33, -0.32, 14.38 ],
+							[ -5.33, 0.32, -14.38 ],
+							[ -5.33, 0.32, 14.38 ],
+							[ -1.69, -0.32, -9.94 ],
+							[ -1.69, -0.32, 9.94 ],
+							[ -1.69, 0.32, -9.94 ],
+							[ -1.69, 0.32, 9.94 ],
+						]
+					},
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -10.61, -14.24, -0.32 ],
+							[ -10.61, -14.24, 0.32 ],
+							[ -10.61, 14.24, -0.32 ],
+							[ -10.61, 14.24, 0.32 ],
+							[ -5.33, -14.38, -0.32 ],
+							[ -5.33, -14.38, 0.32 ],
+							[ -5.33, 14.38, -0.32 ],
+							[ -5.33, 14.38, 0.32 ],
+							[ -1.69, -9.94, -0.32 ],
+							[ -1.69, -9.94, 0.32 ],
+							[ -1.69, 9.94, -0.32 ],
+							[ -1.69, 9.94, 0.32 ],
+						]
+					},
+				]
+			},
+			{
+				_class = "PhysicsBodyMarkupList"
+				children =
+				[
+					{
+						_class = "PhysicsBodyMarkup"
+						target_body = ""
+						mass_override = 300.00
+						inertia_scale = 1.0
+						linear_damping = 0.0
+						angular_damping = 0.0
+						use_mass_center_override = false
+						mass_center_override = [ 0.0, 0.0, 0.0 ]
+						gravity_scale = 1.0
+					},
+				]
+			},
+		]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		base_model_name = ""
+	}
+}

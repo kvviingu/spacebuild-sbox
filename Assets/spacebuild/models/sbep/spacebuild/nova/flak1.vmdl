@@ -1,0 +1,134 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode =
+	{
+		_class = "RootNode"
+		children =
+		[
+			{
+				_class = "MaterialGroupList"
+				children =
+				[
+					{
+						_class = "DefaultMaterialGroup"
+						remaps =
+						[
+							{ from = "dirtyplate2.vmat" to = "spacebuild/materials/sbep/spacebuild/dirtyplate2.vmat" },
+							{ from = "black.vmat" to = "spacebuild/materials/sbep/spacebuild/black.vmat" },
+							{ from = "sbmetal02eb5.vmat" to = "spacebuild/materials/sbep/spacebuild/sbmetal02eb5.vmat" },
+							{ from = "dirtyplate3.vmat" to = "spacebuild/materials/sbep/spacebuild/dirtyplate3.vmat" },
+							{ from = "metalset_1-2.vmat" to = "spacebuild/materials/sbep/spacebuild/metalset_1-2.vmat" },
+							{ from = "sbmetalfloor01bs8.vmat" to = "spacebuild/materials/sbep/spacebuild/sbmetalfloor01bs8.vmat" },
+							{ from = "light.vmat" to = "spacebuild/materials/sbep/spacebuild/light.vmat" },
+							{ from = "tapey.vmat" to = "spacebuild/materials/sbep/spacebuild/tapey.vmat" },
+							{ from = "metalfloor_2-3.vmat" to = "spacebuild/materials/sbep/spacebuild/metalfloor_2-3.vmat" },
+						]
+						use_global_default = false
+						global_default_material = "materials/default.vmat"
+					},
+				]
+			},
+			{
+				_class = "RenderMeshList"
+				children =
+				[
+					{
+						_class = "RenderMeshFile"
+						name = "body"
+						filename = "spacebuild/models/sbep/spacebuild/nova/flak1.obj"
+						import_translation = [ 0.0, 0.0, 0.0 ]
+						import_rotation = [ 0.0, 0.0, 0.0 ]
+						import_scale = 1.0
+						align_origin_x_type = "None"
+						align_origin_y_type = "None"
+						align_origin_z_type = "None"
+						parent_bone = ""
+						import_filter =
+						{
+							exclude_by_default = false
+							exception_list = [  ]
+						}
+					},
+				]
+			},
+			{
+				_class = "PhysicsShapeList"
+				children =
+				[
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -361.20, -14.70, -28.70 ],
+							[ -361.20, -14.70, 28.70 ],
+							[ -361.20, 14.70, -28.70 ],
+							[ -361.20, 14.70, 28.70 ],
+							[ -360.84, -6.29, 42.28 ],
+							[ -360.83, 2.89, 45.07 ],
+							[ -360.82, -4.20, 44.37 ],
+							[ -360.82, -2.06, 45.32 ],
+							[ -360.82, 0.00, 45.64 ],
+							[ -360.82, 4.20, 44.37 ],
+							[ -360.82, 5.35, 43.43 ],
+							[ -347.14, -18.20, 0.00 ],
+							[ -347.14, 18.20, 0.00 ],
+							[ -344.09, 18.20, 10.08 ],
+							[ -339.08, -18.20, -15.09 ],
+							[ -335.94, 18.20, -16.76 ],
+							[ -332.54, -18.20, 17.80 ],
+							[ -329.00, 18.20, 18.14 ],
+							[ -319.08, -18.20, -18.14 ],
+							[ -319.08, 18.20, -18.14 ],
+							[ -291.88, -18.20, 14.71 ],
+							[ -287.21, -14.70, -28.70 ],
+							[ -287.21, -14.70, 28.70 ],
+							[ -287.21, 14.70, 28.70 ],
+							[ -271.79, 18.20, 0.01 ],
+							[ -270.56, -2.89, 45.07 ],
+							[ -270.56, 1.47, 45.50 ],
+							[ -3.04, -9.14, -15.82 ],
+							[ -3.04, -9.14, 15.82 ],
+							[ -3.04, -8.61, -17.57 ],
+							[ -3.04, -8.61, 17.57 ],
+							[ -3.04, -6.59, -20.59 ],
+							[ -3.04, -5.18, 21.75 ],
+							[ -3.04, 0.00, -23.32 ],
+							[ -3.04, 0.00, 23.32 ],
+							[ -3.04, 5.18, -21.75 ],
+							[ -3.04, 7.75, -19.18 ],
+							[ -3.04, 7.75, 19.18 ],
+							[ -3.04, 9.14, -15.82 ],
+							[ -3.04, 9.14, 15.82 ],
+						]
+					},
+				]
+			},
+			{
+				_class = "PhysicsBodyMarkupList"
+				children =
+				[
+					{
+						_class = "PhysicsBodyMarkup"
+						target_body = ""
+						mass_override = 100.00
+						inertia_scale = 1.0
+						linear_damping = 0.0
+						angular_damping = 0.0
+						use_mass_center_override = false
+						mass_center_override = [ 0.0, 0.0, 0.0 ]
+						gravity_scale = 1.0
+					},
+				]
+			},
+		]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		base_model_name = ""
+	}
+}

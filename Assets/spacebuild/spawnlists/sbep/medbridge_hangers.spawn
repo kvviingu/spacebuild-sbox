@@ -1,0 +1,157 @@
+{
+  "Title": "Hangars",
+  "Description": "",
+  "Icon": "hub",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/medbridge.spawn",
+  "Order": 6,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Hangars",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/shangar.vmdl",
+      "Title": "Shangar",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/doublesideopen.vmdl",
+      "Title": "Doublesideopen",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/minelayer.vmdl",
+      "Title": "Minelayer",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/longhangar.vmdl",
+      "Title": "Longhangar",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_fighterbay.vmdl",
+      "Title": "MedBridge2 FighterBay",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_fighterbay_noglass.vmdl",
+      "Title": "MedBridge2 FighterBay NoGlass",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_fighterbayshortcap.vmdl",
+      "Title": "MedBridge2 FighterBayShortCap",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_fighterbayshortcap2.vmdl",
+      "Title": "MedBridge2 FighterBayShortCap2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/hangar1.vmdl",
+      "Title": "Hangar1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_fighterbay2.vmdl",
+      "Title": "MedBridge2 FighterBay2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_fighterbay2_noglass.vmdl",
+      "Title": "MedBridge2 FighterBay2 NoGlass",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_fighterbay2longcap.vmdl",
+      "Title": "MedBridge2 FighterBay2LongCap",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/hangar2.vmdl",
+      "Title": "Hangar2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/hangar3.vmdl",
+      "Title": "Hangar3",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_fighterbay3a.vmdl",
+      "Title": "MedBridge2 FighterBay3A",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_fighterbay3.vmdl",
+      "Title": "MedBridge2 FighterBay3",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_fighterbay3transcap.vmdl",
+      "Title": "MedBridge2 FighterBay3TransCap",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_fighterbay3sidebaycap.vmdl",
+      "Title": "MedBridge2 FighterBay3SideBayCap",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_doublehull_hanger_elevator.vmdl",
+      "Title": "MedBridge2 DoubleHull Hanger Elevator",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_doublehull_hanger_guardrail.vmdl",
+      "Title": "MedBridge2 DoubleHull Hanger GuardRail",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_doublehull_hanger_crosswalk.vmdl",
+      "Title": "MedBridge2 DoubleHull Hanger Crosswalk",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_doublehull_elevatorpad.vmdl",
+      "Title": "MedBridge2 DoubleHull ElevatorPad",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_doublehull_elevatorclamp.vmdl",
+      "Title": "MedBridge2 DoubleHull ElevatorClamp",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

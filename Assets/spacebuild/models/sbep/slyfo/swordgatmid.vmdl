@@ -1,0 +1,153 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode =
+	{
+		_class = "RootNode"
+		children =
+		[
+			{
+				_class = "MaterialGroupList"
+				children =
+				[
+					{
+						_class = "DefaultMaterialGroup"
+						remaps =
+						[
+							{ from = "sbmetalfloor01bs8.vmat" to = "spacebuild/materials/sbep/spacebuild/sbmetalfloor01bs8.vmat" },
+							{ from = "metalfloor_2-3.vmat" to = "spacebuild/materials/sbep/spacebuild/metalfloor_2-3.vmat" },
+							{ from = "light.vmat" to = "spacebuild/materials/sbep/spacebuild/light.vmat" },
+							{ from = "metalset_1-2.vmat" to = "spacebuild/materials/sbep/spacebuild/metalset_1-2.vmat" },
+						]
+						use_global_default = false
+						global_default_material = "materials/default.vmat"
+					},
+				]
+			},
+			{
+				_class = "RenderMeshList"
+				children =
+				[
+					{
+						_class = "RenderMeshFile"
+						name = "body"
+						filename = "spacebuild/models/sbep/slyfo/swordgatmid.obj"
+						import_translation = [ 0.0, 0.0, 0.0 ]
+						import_rotation = [ 0.0, 0.0, 0.0 ]
+						import_scale = 1.0
+						align_origin_x_type = "None"
+						align_origin_y_type = "None"
+						align_origin_z_type = "None"
+						parent_bone = ""
+						import_filter =
+						{
+							exclude_by_default = false
+							exception_list = [  ]
+						}
+					},
+				]
+			},
+			{
+				_class = "PhysicsShapeList"
+				children =
+				[
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -75.58, -18.00, 1.07 ],
+							[ -75.58, -9.07, -14.40 ],
+							[ -75.58, -9.07, 16.54 ],
+							[ -75.58, 8.79, -14.40 ],
+							[ -75.58, 8.79, 16.54 ],
+							[ -75.58, 17.72, 1.07 ],
+							[ 143.13, -18.00, 1.07 ],
+							[ 143.13, -9.07, -14.40 ],
+							[ 143.13, -9.07, 16.54 ],
+							[ 143.13, 8.79, -14.40 ],
+							[ 143.13, 8.79, 16.54 ],
+							[ 143.13, 17.72, 1.07 ],
+						]
+					},
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -105.39, -30.84, -23.71 ],
+							[ -105.39, -30.84, 46.48 ],
+							[ -105.39, -13.73, -37.19 ],
+							[ -105.39, 13.79, -37.26 ],
+							[ -105.39, 30.75, 46.48 ],
+							[ -105.39, 30.93, -23.78 ],
+							[ -72.78, -30.84, -23.71 ],
+							[ -72.78, -30.84, 46.48 ],
+							[ -72.78, -13.73, -37.19 ],
+							[ -72.78, 13.79, -37.26 ],
+							[ -72.78, 30.75, 46.48 ],
+							[ -72.78, 30.93, -23.78 ],
+						]
+					},
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -143.13, -17.86, 1.07 ],
+							[ -143.13, -9.00, -14.28 ],
+							[ -143.13, -9.00, 16.41 ],
+							[ -143.13, 8.72, -14.28 ],
+							[ -143.13, 8.72, 16.41 ],
+							[ -143.13, 17.58, 1.07 ],
+							[ -130.31, -21.29, 1.07 ],
+							[ -130.31, -10.72, -17.25 ],
+							[ -130.31, -10.72, 19.39 ],
+							[ -130.31, 10.43, -17.25 ],
+							[ -130.31, 10.43, 19.39 ],
+							[ -130.31, 21.01, 1.07 ],
+							[ -70.54, -21.29, 1.07 ],
+							[ -70.54, -10.72, -17.25 ],
+							[ -70.54, -10.72, 19.39 ],
+							[ -70.54, 10.43, -17.25 ],
+							[ -70.54, 10.43, 19.39 ],
+							[ -70.54, 21.01, 1.07 ],
+						]
+					},
+				]
+			},
+			{
+				_class = "PhysicsBodyMarkupList"
+				children =
+				[
+					{
+						_class = "PhysicsBodyMarkup"
+						target_body = ""
+						mass_override = 1000.00
+						inertia_scale = 1.0
+						linear_damping = 0.0
+						angular_damping = 0.0
+						use_mass_center_override = false
+						mass_center_override = [ 0.0, 0.0, 0.0 ]
+						gravity_scale = 1.0
+					},
+				]
+			},
+		]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		base_model_name = ""
+	}
+}

@@ -1,0 +1,31 @@
+{
+  "Title": "Drones",
+  "Description": "",
+  "Icon": "view_in_ar",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/smallbridge.spawn",
+  "Order": 18,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Drones",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/drones/sbdronelight.vmdl",
+      "Title": "SBdroneLight",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/drones/sbdronerecon.vmdl",
+      "Title": "SBdroneRecon",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

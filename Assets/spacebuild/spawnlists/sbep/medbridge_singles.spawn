@@ -1,0 +1,307 @@
+{
+  "Title": "Single hulls",
+  "Description": "",
+  "Icon": "hub",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/medbridge.spawn",
+  "Order": 0,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Single hulls",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_emptyhull.vmdl",
+      "Title": "MedBridge2 EmptyHull",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_emptyhull_90.vmdl",
+      "Title": "MedBridge2 EmptyHull 90",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_emptyhull_t.vmdl",
+      "Title": "MedBridge2 EmptyHull T",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_emptyhull_x.vmdl",
+      "Title": "MedBridge2 EmptyHull X",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_widey.vmdl",
+      "Title": "MedBridge2 WideY",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_compflathull.vmdl",
+      "Title": "MedBridge2 CompFlatHull",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_stacksinglehull_openbottom.vmdl",
+      "Title": "MedBridge2 StackSingleHull OpenBottom",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_stacksinglehull_ramp.vmdl",
+      "Title": "MedBridge2 StackSingleHull Ramp",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_stacksinglehull_roof.vmdl",
+      "Title": "MedBridge2 StackSingleHull Roof",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_flatcap.vmdl",
+      "Title": "MedBridge2 FlatCap",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_s128cap.vmdl",
+      "Title": "MedBridge2 S128Cap",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/doorway_invert.vmdl",
+      "Title": "Doorway Invert",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/straighthull.vmdl",
+      "Title": "Straighthull",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/inverter.vmdl",
+      "Title": "Inverter",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/doubletrilong.vmdl",
+      "Title": "Doubletrilong",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/doubletrishort.vmdl",
+      "Title": "Doubletrishort",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/largetri.vmdl",
+      "Title": "Largetri",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/smalltri.vmdl",
+      "Title": "Smalltri",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/ljoint.vmdl",
+      "Title": "Ljoint",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/tjoint.vmdl",
+      "Title": "Tjoint",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/xjoint.vmdl",
+      "Title": "Xjoint",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/trit.vmdl",
+      "Title": "TriT",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/turnabout.vmdl",
+      "Title": "Turnabout",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/largerad.vmdl",
+      "Title": "Largerad",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/triangularhub.vmdl",
+      "Title": "Triangularhub",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/dwbent.vmdl",
+      "Title": "DWbent",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/dwbump.vmdl",
+      "Title": "DWbump",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/dwsmooth.vmdl",
+      "Title": "DWsmooth",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/longlass.vmdl",
+      "Title": "Longlass",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/longnoglass.vmdl",
+      "Title": "Longnoglass",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/mednoglass.vmdl",
+      "Title": "Mednoglass",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/medglass.vmdl",
+      "Title": "Medglass",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/shortnoglass.vmdl",
+      "Title": "Shortnoglass",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/shortglass.vmdl",
+      "Title": "Shortglass",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/bottomless.vmdl",
+      "Title": "Bottomless",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/topless.vmdl",
+      "Title": "Topless",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/topless_top.vmdl",
+      "Title": "Topless Top",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/angledown.vmdl",
+      "Title": "Angledown",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/angleup.vmdl",
+      "Title": "Angleup",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/ramp.vmdl",
+      "Title": "Ramp",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/rampleft.vmdl",
+      "Title": "Rampleft",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/rampright.vmdl",
+      "Title": "Rampright",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/tramp.vmdl",
+      "Title": "Tramp",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/xramp.vmdl",
+      "Title": "Xramp",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/tramptriple.vmdl",
+      "Title": "Tramptriple",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/tramptripleinv.vmdl",
+      "Title": "Tramptripleinv",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/doublehatch.vmdl",
+      "Title": "Doublehatch",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/doublehatch_hatch.vmdl",
+      "Title": "Doublehatch Hatch",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

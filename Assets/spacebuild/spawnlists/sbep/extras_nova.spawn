@@ -1,0 +1,127 @@
+{
+  "Title": "Nova capital ship parts",
+  "Description": "",
+  "Icon": "category",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/extras.spawn",
+  "Order": 6,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Nova capital ship parts",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/nova/blimp.vmdl",
+      "Title": "Blimp",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/nova/braudside1.vmdl",
+      "Title": "Braudside1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/nova/crewquarters.vmdl",
+      "Title": "Crewquarters",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/nova/drone2.vmdl",
+      "Title": "Drone2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/nova/dronebase.vmdl",
+      "Title": "Dronebase",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/nova/dronegun.vmdl",
+      "Title": "Dronegun",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/nova/dronegun1.vmdl",
+      "Title": "Dronegun1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/nova/laser.vmdl",
+      "Title": "Laser",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/nova/nimbuslauncher.vmdl",
+      "Title": "Nimbuslauncher",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/nova/nimbuslauncherfill.vmdl",
+      "Title": "Nimbuslauncherfill",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/nova/plowbridge.vmdl",
+      "Title": "Plowbridge",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/nova/pulsecannon2.vmdl",
+      "Title": "Pulsecannon2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/nova/recieverdish.vmdl",
+      "Title": "Recieverdish",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/nova/shipcontrolpanel.vmdl",
+      "Title": "Shipcontrolpanel",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/nova/tallbridge.vmdl",
+      "Title": "Tallbridge",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/nova/toe.vmdl",
+      "Title": "TOE",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/nova/toesmall.vmdl",
+      "Title": "TOEsmall",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/nova/wallscreens1.vmdl",
+      "Title": "Wallscreens1",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

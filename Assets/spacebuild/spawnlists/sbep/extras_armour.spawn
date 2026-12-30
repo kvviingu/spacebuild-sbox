@@ -1,0 +1,145 @@
+{
+  "Title": "Suits and helmets",
+  "Description": "",
+  "Icon": "category",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/extras.spawn",
+  "Order": 3,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Suits and helmets",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/armsuit1_boot.vmdl",
+      "Title": "ArmSuit1 Boot",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/armsuit1_lowertorso.vmdl",
+      "Title": "ArmSuit1 Lowertorso",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/armsuit1_lshin.vmdl",
+      "Title": "ArmSuit1 Lshin",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/armsuit1_lshoulder.vmdl",
+      "Title": "ArmSuit1 Lshoulder",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/armsuit1_lupperarm.vmdl",
+      "Title": "ArmSuit1 Lupperarm",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/armsuit1_lupperleg.vmdl",
+      "Title": "ArmSuit1 Lupperleg",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/armsuit1_rshin.vmdl",
+      "Title": "ArmSuit1 Rshin",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/armsuit1_rshoulder.vmdl",
+      "Title": "ArmSuit1 Rshoulder",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/armsuit1_rupperarm.vmdl",
+      "Title": "ArmSuit1 Rupperarm",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/armsuit1_rupperleg.vmdl",
+      "Title": "ArmSuit1 Rupperleg",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/armsuit1_torso.vmdl",
+      "Title": "ArmSuit1 TORSO",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/armsuit1_torsolight.vmdl",
+      "Title": "ArmSuit1 TORSOLight",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/armsuit1_torsomed.vmdl",
+      "Title": "ArmSuit1 TORSOMed",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/p_acsry_chelmet1.vmdl",
+      "Title": "P ACSRY CHelmet1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/p_acsry_chelmet2.vmdl",
+      "Title": "P ACSRY CHelmet2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/p_acsry_fhelmet1.vmdl",
+      "Title": "P ACSRY FHelmet1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/p_acsry_fhelmet2.vmdl",
+      "Title": "P ACSRY FHelmet2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/p_acsry_shelmet1.vmdl",
+      "Title": "P ACSRY SHelmet1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/p_acsry_shelmet2.vmdl",
+      "Title": "P ACSRY SHelmet2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/thrustpackbig.vmdl",
+      "Title": "ThrustPackBig",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/thrustpacksmall.vmdl",
+      "Title": "ThrustPackSmall",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

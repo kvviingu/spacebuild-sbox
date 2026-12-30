@@ -1,0 +1,123 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode =
+	{
+		_class = "RootNode"
+		children =
+		[
+			{
+				_class = "MaterialGroupList"
+				children =
+				[
+					{
+						_class = "DefaultMaterialGroup"
+						remaps =
+						[
+							{ from = "katana2_full.vmat" to = "spacebuild/materials/sbep/spacebuild/katana2_full.vmat" },
+							{ from = "holo_sword1.vmat" to = "spacebuild/materials/sbep/spacebuild/holo_sword1.vmat" },
+						]
+						use_global_default = false
+						global_default_material = "materials/default.vmat"
+					},
+				]
+			},
+			{
+				_class = "RenderMeshList"
+				children =
+				[
+					{
+						_class = "RenderMeshFile"
+						name = "body"
+						filename = "spacebuild/models/sbep/slyfo_2/holo_cutcut1.obj"
+						import_translation = [ 0.0, 0.0, 0.0 ]
+						import_rotation = [ 0.0, 0.0, 0.0 ]
+						import_scale = 1.0
+						align_origin_x_type = "None"
+						align_origin_y_type = "None"
+						align_origin_z_type = "None"
+						parent_bone = ""
+						import_filter =
+						{
+							exclude_by_default = false
+							exception_list = [  ]
+						}
+					},
+				]
+			},
+			{
+				_class = "PhysicsShapeList"
+				children =
+				[
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -3.14, -0.72, 11.12 ],
+							[ -3.14, -0.72, 11.79 ],
+							[ -3.14, 0.72, 11.12 ],
+							[ -3.14, 0.72, 11.79 ],
+							[ -2.52, -2.01, 11.12 ],
+							[ -2.52, -2.01, 11.79 ],
+							[ -2.52, 2.01, 11.12 ],
+							[ -2.52, 2.01, 11.79 ],
+							[ -1.52, -0.08, -14.42 ],
+							[ -1.40, -2.90, 11.12 ],
+							[ -1.40, -2.90, 11.79 ],
+							[ -1.40, 2.90, 11.12 ],
+							[ -1.40, 2.90, 11.79 ],
+							[ -0.76, 0.24, 22.55 ],
+							[ -0.31, -0.44, 22.55 ],
+							[ 0.00, -3.22, 11.12 ],
+							[ 0.00, -3.22, 11.79 ],
+							[ 0.00, 3.22, 11.12 ],
+							[ 0.00, 3.22, 11.79 ],
+							[ 0.01, 0.47, 22.55 ],
+							[ 0.31, -0.44, 22.55 ],
+							[ 0.60, 0.36, 22.55 ],
+							[ 0.86, -0.10, 22.55 ],
+							[ 1.40, -2.90, 11.12 ],
+							[ 1.40, -2.90, 11.79 ],
+							[ 1.40, 2.90, 11.12 ],
+							[ 1.40, 2.90, 11.79 ],
+							[ 1.52, -0.08, -14.42 ],
+							[ 2.52, -2.01, 11.12 ],
+							[ 2.52, -2.01, 11.79 ],
+							[ 2.52, 2.01, 11.12 ],
+							[ 2.52, 2.01, 11.79 ],
+							[ 3.14, -0.72, 11.12 ],
+							[ 3.14, -0.72, 11.79 ],
+							[ 3.14, 0.72, 11.12 ],
+							[ 3.14, 0.72, 11.79 ],
+						]
+					},
+				]
+			},
+			{
+				_class = "PhysicsBodyMarkupList"
+				children =
+				[
+					{
+						_class = "PhysicsBodyMarkup"
+						target_body = ""
+						mass_override = 25.00
+						inertia_scale = 1.0
+						linear_damping = 0.0
+						angular_damping = 0.0
+						use_mass_center_override = false
+						mass_center_override = [ 0.0, 0.0, 0.0 ]
+						gravity_scale = 1.0
+					},
+				]
+			},
+		]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		base_model_name = ""
+	}
+}

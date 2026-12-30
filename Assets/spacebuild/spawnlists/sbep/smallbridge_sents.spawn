@@ -1,0 +1,139 @@
+{
+  "Title": "Doors and hatches",
+  "Description": "",
+  "Icon": "view_in_ar",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/smallbridge.spawn",
+  "Order": 15,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Doors and hatches",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/sents/insertdoor.vmdl",
+      "Title": "Insertdoor",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/sents/sbadoordbs.vmdl",
+      "Title": "SBADoorDBs",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/sents/sbadooriris2a.vmdl",
+      "Title": "SBADoorIris2a",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/sents/sbadoorl.vmdl",
+      "Title": "SBADoorL",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/sents/sbadoorla.vmdl",
+      "Title": "SBADoorLa",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/sents/sbadoors1.vmdl",
+      "Title": "SBADoorS1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/sents/sbadoors1a.vmdl",
+      "Title": "SBADoorS1a",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/sents/sbadoors2.vmdl",
+      "Title": "SBADoorS2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/sents/sbadoors2a.vmdl",
+      "Title": "SBADoorS2a",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/sents/sbadoors3.vmdl",
+      "Title": "SBADoorS3",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/sents/sbadoorsiris.vmdl",
+      "Title": "SBADoorSIris",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/sents/sbadoorsirisa.vmdl",
+      "Title": "SBADoorSIrisa",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/sents/sbadoort.vmdl",
+      "Title": "SBADoorT",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/sents/sbadoort2.vmdl",
+      "Title": "SBADoorT2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/sents/sbadoorwa.vmdl",
+      "Title": "SBADoorWa",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/sents/sbadoorwb.vmdl",
+      "Title": "SBADoorWb",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/sents/sbaengine4.vmdl",
+      "Title": "SBAengine4",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/sents/sbahatchelevl.vmdl",
+      "Title": "SBAhatchElevL",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/sents/sbahatchelevs.vmdl",
+      "Title": "SBAhatchElevS",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/sents/sbahulldse.vmdl",
+      "Title": "SBAhullDsE",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

@@ -1,0 +1,49 @@
+{
+  "Title": "Weapons",
+  "Description": "",
+  "Icon": "flight",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/fleet.spawn",
+  "Order": 4,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Weapons",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/nova/med-mac2.vmdl",
+      "Title": "Med-mac2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/nova/med-mac2_1.vmdl",
+      "Title": "Med-mac2 1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/nova/machuge.vmdl",
+      "Title": "Machuge",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/nova/macbig.vmdl",
+      "Title": "Macbig",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/spacemine.vmdl",
+      "Title": "Spacemine",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

@@ -1,0 +1,55 @@
+{
+  "Title": "Experimental hulls",
+  "Description": "",
+  "Icon": "view_in_ar",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/smallbridge.spawn",
+  "Order": 13,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Experimental hulls",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/experimental/hulls_sw/sbhulle05.vmdl",
+      "Title": "SBhullE05",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/experimental/hulls_sw/sbhulle1.vmdl",
+      "Title": "SBhullE1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/experimental/hulls_sw/sbhullend.vmdl",
+      "Title": "SBhullEnd",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/experimental/hulls_sw/sbhullr.vmdl",
+      "Title": "SBhullR",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/experimental/hulls_sw/sbhullt.vmdl",
+      "Title": "SBhullT",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/experimental/hulls_sw/sbhullx.vmdl",
+      "Title": "SBhullX",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

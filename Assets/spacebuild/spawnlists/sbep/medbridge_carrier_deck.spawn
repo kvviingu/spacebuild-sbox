@@ -1,0 +1,61 @@
+{
+  "Title": "Carrier deck",
+  "Description": "",
+  "Icon": "hub",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/medbridge.spawn",
+  "Order": 7,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Carrier deck",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/cdeck_bow.vmdl",
+      "Title": "CDECK Bow",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/cdeck_back.vmdl",
+      "Title": "CDECK Back",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/cdeck_single.vmdl",
+      "Title": "CDECK Single",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/cdeck_tjoint.vmdl",
+      "Title": "CDECK Tjoint",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/cdeck_double.vmdl",
+      "Title": "CDECK Double",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/cdeck_doublewide.vmdl",
+      "Title": "CDECK Doublewide",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/cdeck_doublewideconv.vmdl",
+      "Title": "CDECK Doublewideconv",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

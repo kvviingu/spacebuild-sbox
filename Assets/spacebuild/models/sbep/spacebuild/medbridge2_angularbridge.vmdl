@@ -1,0 +1,327 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode =
+	{
+		_class = "RootNode"
+		children =
+		[
+			{
+				_class = "MaterialGroupList"
+				children =
+				[
+					{
+						_class = "DefaultMaterialGroup"
+						remaps =
+						[
+							{ from = "metalmap.vmat" to = "spacebuild/materials/sbep/spacebuild/metalmap.vmat" },
+							{ from = "metalfloor_2-3.vmat" to = "spacebuild/materials/sbep/spacebuild/metalfloor_2-3.vmat" },
+							{ from = "lwmetal1nc1.vmat" to = "spacebuild/materials/sbep/spacebuild/lwmetal1nc1.vmat" },
+							{ from = "glass.vmat" to = "spacebuild/materials/sbep/spacebuild/glass.vmat" },
+							{ from = "light.vmat" to = "spacebuild/materials/sbep/spacebuild/light.vmat" },
+							{ from = "iron_rails.vmat" to = "spacebuild/materials/sbep/spacebuild/iron_rails.vmat" },
+						]
+						use_global_default = false
+						global_default_material = "materials/default.vmat"
+					},
+				]
+			},
+			{
+				_class = "RenderMeshList"
+				children =
+				[
+					{
+						_class = "RenderMeshFile"
+						name = "body"
+						filename = "spacebuild/models/sbep/spacebuild/medbridge2_angularbridge.obj"
+						import_translation = [ 0.0, 0.0, 0.0 ]
+						import_rotation = [ 0.0, 0.0, 0.0 ]
+						import_scale = 1.0
+						align_origin_x_type = "None"
+						align_origin_y_type = "None"
+						align_origin_z_type = "None"
+						parent_bone = ""
+						import_filter =
+						{
+							exclude_by_default = false
+							exception_list = [  ]
+						}
+					},
+				]
+			},
+			{
+				_class = "PhysicsShapeList"
+				children =
+				[
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -784.00, -72.52, 248.00 ],
+							[ -784.00, -72.52, 256.00 ],
+							[ -784.00, 72.52, 248.00 ],
+							[ -784.00, 72.52, 256.00 ],
+							[ 256.00, -72.52, 248.00 ],
+							[ 256.00, -72.52, 256.00 ],
+							[ 256.00, 72.52, 248.00 ],
+							[ 256.00, 72.52, 256.00 ],
+						]
+					},
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -256.00, 72.52, 248.00 ],
+							[ -256.00, 72.52, 256.00 ],
+							[ -256.00, 192.00, 185.30 ],
+							[ -256.00, 192.00, 193.30 ],
+							[ 256.00, 72.53, 248.00 ],
+							[ 256.00, 72.53, 256.00 ],
+							[ 256.00, 192.00, 185.30 ],
+							[ 256.00, 192.00, 193.30 ],
+						]
+					},
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -256.00, -192.00, 185.30 ],
+							[ -256.00, -192.00, 193.30 ],
+							[ -256.00, -72.53, 248.00 ],
+							[ -256.00, -72.53, 256.00 ],
+							[ 256.00, -192.00, 185.30 ],
+							[ 256.00, -192.00, 193.30 ],
+							[ 256.00, -72.52, 248.00 ],
+							[ 256.00, -72.52, 256.00 ],
+						]
+					},
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -256.00, -198.00, 8.00 ],
+							[ -256.00, -198.00, 192.40 ],
+							[ -256.00, -192.00, 8.00 ],
+							[ -256.00, -192.00, 192.40 ],
+							[ 256.00, -198.00, 8.00 ],
+							[ 256.00, -198.00, 192.40 ],
+							[ 256.00, -192.00, 8.00 ],
+							[ 256.00, -192.00, 192.40 ],
+						]
+					},
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -256.00, 192.00, 8.00 ],
+							[ -256.00, 192.00, 192.40 ],
+							[ -256.00, 198.00, 8.00 ],
+							[ -256.00, 198.00, 192.40 ],
+							[ 256.00, 192.00, 8.00 ],
+							[ 256.00, 192.00, 192.40 ],
+							[ 256.00, 198.00, 8.00 ],
+							[ 256.00, 198.00, 192.40 ],
+						]
+					},
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -256.00, 72.52, 0.00 ],
+							[ -256.00, 72.52, 8.00 ],
+							[ -256.00, 198.00, 0.00 ],
+							[ -256.00, 198.00, 8.00 ],
+							[ 256.00, 72.53, 0.00 ],
+							[ 256.00, 72.53, 8.00 ],
+							[ 256.00, 198.00, 0.00 ],
+							[ 256.00, 198.00, 8.00 ],
+						]
+					},
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -512.00, -72.21, 0.00 ],
+							[ -512.00, -72.21, 8.00 ],
+							[ -512.00, 72.21, 0.00 ],
+							[ -512.00, 72.21, 8.00 ],
+							[ 256.00, -72.21, 0.00 ],
+							[ 256.00, -72.21, 8.00 ],
+							[ 256.00, 72.21, 0.00 ],
+							[ 256.00, 72.21, 8.00 ],
+						]
+					},
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -256.00, -198.00, 0.00 ],
+							[ -256.00, -198.00, 8.00 ],
+							[ -256.00, -72.53, 0.00 ],
+							[ -256.00, -72.53, 8.00 ],
+							[ 256.00, -198.00, 0.00 ],
+							[ 256.00, -198.00, 8.00 ],
+							[ 256.00, -72.52, 0.00 ],
+							[ 256.00, -72.52, 8.00 ],
+						]
+					},
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -784.12, -72.21, 248.01 ],
+							[ -784.12, 72.21, 248.01 ],
+							[ -776.12, -72.21, 248.01 ],
+							[ -776.12, 72.21, 248.01 ],
+							[ -512.17, -72.21, 8.01 ],
+							[ -512.17, 72.21, 8.01 ],
+							[ -504.17, -72.21, 8.01 ],
+							[ -504.17, 72.21, 8.01 ],
+						]
+					},
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -776.13, -72.57, 248.04 ],
+							[ -776.13, -66.57, 248.04 ],
+							[ -503.95, -72.57, 8.00 ],
+							[ -503.95, -66.57, 8.00 ],
+							[ -256.00, -72.57, 8.00 ],
+							[ -256.00, -72.57, 248.04 ],
+							[ -256.00, -66.57, 8.00 ],
+							[ -256.00, -66.57, 248.04 ],
+						]
+					},
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -776.13, 66.20, 248.04 ],
+							[ -776.13, 72.20, 248.04 ],
+							[ -503.95, 66.20, 8.00 ],
+							[ -503.95, 72.20, 8.00 ],
+							[ -256.00, 66.20, 8.00 ],
+							[ -256.00, 66.20, 248.04 ],
+							[ -256.00, 72.20, 8.00 ],
+							[ -256.00, 72.20, 248.04 ],
+						]
+					},
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -255.99, -191.98, 185.28 ],
+							[ -255.99, -191.97, 8.00 ],
+							[ -255.99, -72.52, 8.00 ],
+							[ -255.99, -72.52, 248.02 ],
+							[ -249.99, -191.98, 185.28 ],
+							[ -249.99, -191.97, 8.00 ],
+							[ -249.99, -72.52, 8.00 ],
+							[ -249.99, -72.52, 248.02 ],
+						]
+					},
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -255.99, 72.04, 8.00 ],
+							[ -255.99, 72.04, 248.02 ],
+							[ -255.99, 191.49, 8.00 ],
+							[ -255.99, 191.50, 185.28 ],
+							[ -249.99, 72.04, 8.00 ],
+							[ -249.99, 72.04, 248.02 ],
+							[ -249.99, 191.49, 8.00 ],
+							[ -249.99, 191.50, 185.28 ],
+						]
+					},
+				]
+			},
+			{
+				_class = "PhysicsBodyMarkupList"
+				children =
+				[
+					{
+						_class = "PhysicsBodyMarkup"
+						target_body = ""
+						mass_override = 1000.00
+						inertia_scale = 1.0
+						linear_damping = 0.0
+						angular_damping = 0.0
+						use_mass_center_override = false
+						mass_center_override = [ 0.0, 0.0, 0.0 ]
+						gravity_scale = 1.0
+					},
+				]
+			},
+		]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		base_model_name = ""
+	}
+}

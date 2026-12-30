@@ -1,0 +1,37 @@
+{
+  "Title": "Consoles",
+  "Description": "",
+  "Icon": "view_in_ar",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/smallbridge.spawn",
+  "Order": 19,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Consoles",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/other/sbconsole.vmdl",
+      "Title": "SBconsole",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/other/sbconsolelow.vmdl",
+      "Title": "SBconsolelow",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/other/sbconsoletop.vmdl",
+      "Title": "SBconsoletop",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

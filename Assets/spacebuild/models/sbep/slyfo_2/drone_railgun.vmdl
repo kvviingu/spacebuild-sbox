@@ -1,0 +1,160 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode =
+	{
+		_class = "RootNode"
+		children =
+		[
+			{
+				_class = "MaterialGroupList"
+				children =
+				[
+					{
+						_class = "DefaultMaterialGroup"
+						remaps =
+						[
+							{ from = "sbmetalfloor01bs8.vmat" to = "spacebuild/materials/sbep/spacebuild/sbmetalfloor01bs8.vmat" },
+							{ from = "fusion.vmat" to = "spacebuild/materials/sbep/spacebuild/fusion.vmat" },
+							{ from = "metalset_1-2.vmat" to = "spacebuild/materials/sbep/spacebuild/metalset_1-2.vmat" },
+							{ from = "tapey.vmat" to = "spacebuild/materials/sbep/spacebuild/tapey.vmat" },
+							{ from = "light.vmat" to = "spacebuild/materials/sbep/spacebuild/light.vmat" },
+						]
+						use_global_default = false
+						global_default_material = "materials/default.vmat"
+					},
+				]
+			},
+			{
+				_class = "RenderMeshList"
+				children =
+				[
+					{
+						_class = "RenderMeshFile"
+						name = "body"
+						filename = "spacebuild/models/sbep/slyfo_2/drone_railgun.obj"
+						import_translation = [ 0.0, 0.0, 0.0 ]
+						import_rotation = [ 0.0, 0.0, 0.0 ]
+						import_scale = 1.0
+						align_origin_x_type = "None"
+						align_origin_y_type = "None"
+						align_origin_z_type = "None"
+						parent_bone = ""
+						import_filter =
+						{
+							exclude_by_default = false
+							exception_list = [  ]
+						}
+					},
+				]
+			},
+			{
+				_class = "PhysicsShapeList"
+				children =
+				[
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -25.01, -6.69, -13.78 ],
+							[ -25.01, -6.69, -4.76 ],
+							[ -25.01, 6.69, -13.78 ],
+							[ -25.01, 6.69, -4.76 ],
+							[ 6.67, -6.69, -13.78 ],
+							[ 6.67, -6.69, -4.76 ],
+							[ 6.67, 6.69, -13.78 ],
+							[ 6.67, 6.69, -4.76 ],
+						]
+					},
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -25.01, -8.86, -2.23 ],
+							[ -25.01, -8.86, 2.23 ],
+							[ -25.01, -6.69, -4.76 ],
+							[ -25.01, -6.69, 4.76 ],
+							[ -25.01, 6.69, -4.76 ],
+							[ -25.01, 6.69, 4.76 ],
+							[ -25.01, 8.86, -2.23 ],
+							[ -25.01, 8.86, 2.23 ],
+							[ 113.80, -8.86, -2.23 ],
+							[ 113.80, -8.86, 2.23 ],
+							[ 113.80, -6.69, -4.76 ],
+							[ 113.80, -6.69, 4.76 ],
+							[ 113.80, 6.69, -4.76 ],
+							[ 113.80, 6.69, 4.76 ],
+							[ 113.80, 8.86, -2.23 ],
+							[ 113.80, 8.86, 2.23 ],
+						]
+					},
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ 5.31, -2.39, -9.21 ],
+							[ 5.31, -1.69, -10.90 ],
+							[ 5.31, -1.69, -7.52 ],
+							[ 5.31, 0.00, -11.59 ],
+							[ 5.31, 0.00, -6.82 ],
+							[ 5.31, 1.69, -10.90 ],
+							[ 5.31, 1.69, -7.52 ],
+							[ 5.31, 2.39, -9.21 ],
+							[ 84.69, -2.39, -9.21 ],
+							[ 84.69, -1.69, -10.90 ],
+							[ 84.69, -1.69, -7.52 ],
+							[ 84.69, 0.00, -11.59 ],
+							[ 84.69, 0.00, -6.82 ],
+							[ 84.69, 1.69, -10.90 ],
+							[ 84.69, 1.69, -7.52 ],
+							[ 84.69, 2.39, -9.21 ],
+							[ 90.88, -1.33, -9.21 ],
+							[ 90.88, -0.94, -10.15 ],
+							[ 90.88, -0.94, -8.27 ],
+							[ 90.88, 0.00, -10.54 ],
+							[ 90.88, 0.00, -7.88 ],
+							[ 90.88, 0.94, -10.15 ],
+							[ 90.88, 0.94, -8.27 ],
+							[ 90.88, 1.33, -9.21 ],
+						]
+					},
+				]
+			},
+			{
+				_class = "PhysicsBodyMarkupList"
+				children =
+				[
+					{
+						_class = "PhysicsBodyMarkup"
+						target_body = ""
+						mass_override = 200.00
+						inertia_scale = 1.0
+						linear_damping = 0.0
+						angular_damping = 0.0
+						use_mass_center_override = false
+						mass_center_override = [ 0.0, 0.0, 0.0 ]
+						gravity_scale = 1.0
+					},
+				]
+			},
+		]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		base_model_name = ""
+	}
+}

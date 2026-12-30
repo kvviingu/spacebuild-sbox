@@ -1,0 +1,73 @@
+{
+  "Title": "Ship modules",
+  "Description": "",
+  "Icon": "flight",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/fleet.spawn",
+  "Order": 2,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Ship modules",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/chair.vmdl",
+      "Title": "Chair",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/chair2.vmdl",
+      "Title": "Chair2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/emount2_milcock4.vmdl",
+      "Title": "Emount2 Milcock4",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_emptydoublehull.vmdl",
+      "Title": "MedBridge2 EmptyDoubleHull",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_emptydoublehull_decktodeckramp.vmdl",
+      "Title": "MedBridge2 EmptyDoubleHull DecktoDeckRamp",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_singletodoublehull.vmdl",
+      "Title": "MedBridge2 SingleToDoubleHull",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_doublehull_centralcolumnelevatorpad.vmdl",
+      "Title": "MedBridge2 DoubleHull CentralColumnElevatorPad",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_stackdoublehull_ramp.vmdl",
+      "Title": "MedBridge2 StackDoubleHull Ramp",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_stackdoublehull.vmdl",
+      "Title": "MedBridge2 StackDoubleHull",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

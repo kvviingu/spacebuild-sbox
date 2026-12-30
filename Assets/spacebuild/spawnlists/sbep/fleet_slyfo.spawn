@@ -1,0 +1,163 @@
+{
+  "Title": "Slyfo parts",
+  "Description": "",
+  "Icon": "flight",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/fleet.spawn",
+  "Order": 3,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Slyfo parts",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/hub2.vmdl",
+      "Title": "Hub2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/doublehull.vmdl",
+      "Title": "Doublehull",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/smallrad.vmdl",
+      "Title": "Smallrad",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/tjointdouble.vmdl",
+      "Title": "Tjointdouble",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/xjointdouble.vmdl",
+      "Title": "Xjointdouble",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/trampdouble.vmdl",
+      "Title": "Trampdouble",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/xrampdouble.vmdl",
+      "Title": "Xrampdouble",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/doublehullramp.vmdl",
+      "Title": "Doublehullramp",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/mcp.vmdl",
+      "Title": "MCP",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/mcphatch.vmdl",
+      "Title": "MCPhatch",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/mcphatchglass.vmdl",
+      "Title": "MCPhatchglass",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/mcpskid.vmdl",
+      "Title": "MCPskid",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/unbendable.vmdl",
+      "Title": "Unbendable",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/walldoorleft.vmdl",
+      "Title": "Walldoorleft",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/walldoorright.vmdl",
+      "Title": "Walldoorright",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/walllong.vmdl",
+      "Title": "Walllong",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/walllonggate.vmdl",
+      "Title": "Walllonggate",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/wallshort.vmdl",
+      "Title": "Wallshort",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/wallshortgate.vmdl",
+      "Title": "Wallshortgate",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/artycannon.vmdl",
+      "Title": "Artycannon",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/smlmissilepod.vmdl",
+      "Title": "SMLmissilepod",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/smlturretbase.vmdl",
+      "Title": "SMLturretbase",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/smlturrettop.vmdl",
+      "Title": "SMLturrettop",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/wheelcycle.vmdl",
+      "Title": "Wheelcycle",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

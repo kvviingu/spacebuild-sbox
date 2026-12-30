@@ -1,0 +1,259 @@
+{
+  "Title": "Cockpits, engines and doors",
+  "Description": "",
+  "Icon": "view_in_ar",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/smallbridge.spawn",
+  "Order": 2,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Cockpits, engines and doors",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ship_parts/sbcockpit1.vmdl",
+      "Title": "SBcockpit1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ship_parts/sbcockpit2.vmdl",
+      "Title": "SBcockpit2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ship_parts/sbcockpit2o.vmdl",
+      "Title": "SBcockpit2O",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ship_parts/sbcockpit2or.vmdl",
+      "Title": "SBcockpit2OR",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ship_parts/sbcockpit3.vmdl",
+      "Title": "SBcockpit3",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ship_parts/sbcockpit4.vmdl",
+      "Title": "SBcockpit4",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ship_parts/sbcockpit5dw.vmdl",
+      "Title": "SBcockpit5dw",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ship_parts/sbcockpith2.vmdl",
+      "Title": "SBcockpitH2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ship_parts/sbcockpitw2h2.vmdl",
+      "Title": "SBcockpitW2H2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ship_parts/sbengine1.vmdl",
+      "Title": "SBengine1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ship_parts/sbengine2.vmdl",
+      "Title": "SBengine2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ship_parts/sbengine2o.vmdl",
+      "Title": "SBengine2O",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ship_parts/sbengine2or.vmdl",
+      "Title": "SBengine2OR",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ship_parts/sbengine3.vmdl",
+      "Title": "SBengine3",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ship_parts/sbengine42h.vmdl",
+      "Title": "SBengine42h",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ship_parts/sbengine4dw.vmdl",
+      "Title": "SBengine4dw",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ship_parts/sbengine4l.vmdl",
+      "Title": "SBengine4L",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ship_parts/sbengine4m.vmdl",
+      "Title": "SBengine4M",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ship_parts/sbengine4r.vmdl",
+      "Title": "SBengine4R",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ship_parts/sbengine5.vmdl",
+      "Title": "SBengine5",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ship_parts/sbengine5dwdh.vmdl",
+      "Title": "SBengine5dwdh",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ship_parts/sbenginebo.vmdl",
+      "Title": "SBengineBO",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ship_parts/sbhulldoorevad.vmdl",
+      "Title": "sbHullDoorEvAd",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ship_parts/sbhulldsdwe.vmdl",
+      "Title": "SBhullDsdwE",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ship_parts/sbhulldsdwe2.vmdl",
+      "Title": "SBhullDsdwE2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ship_parts/sbhulldse.vmdl",
+      "Title": "SBhullDsE",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ship_parts/sbhulldse2.vmdl",
+      "Title": "SBhullDsE2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ship_parts/sbhulldseb.vmdl",
+      "Title": "SBhullDsEb",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ship_parts/sbhulldsp.vmdl",
+      "Title": "SBhullDsP",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ship_parts/sbhulldsp2.vmdl",
+      "Title": "SBhullDsP2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ship_parts/sbhulldst.vmdl",
+      "Title": "SBhullDsT",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ship_parts/sblandramp.vmdl",
+      "Title": "SBlandRamp",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ship_parts/sblandrampdw.vmdl",
+      "Title": "SBlandRampdw",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ship_parts/sblandrampdwdh.vmdl",
+      "Title": "SBlandRampdwdh",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ship_parts/sblandrampp.vmdl",
+      "Title": "SBlandRampP",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ship_parts/sblandramppdw.vmdl",
+      "Title": "SBlandRampPdw",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ship_parts/sblandramppdwdh.vmdl",
+      "Title": "SBlandRampPdwdh",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ship_parts/sblanduramp.vmdl",
+      "Title": "SBlandURamp",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ship_parts/sblandurampdw.vmdl",
+      "Title": "SBlandURampdw",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/ship_parts/sblandurampdwdh.vmdl",
+      "Title": "SBlandURampdwdh",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

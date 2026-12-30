@@ -1,0 +1,49 @@
+{
+  "Title": "Walkways",
+  "Description": "",
+  "Icon": "view_in_ar",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/smallbridge.spawn",
+  "Order": 11,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Walkways",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/walkways/sbwalkwaye.vmdl",
+      "Title": "SBwalkwayE",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/walkways/sbwalkwaye2.vmdl",
+      "Title": "SBwalkwayE2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/walkways/sbwalkwayr.vmdl",
+      "Title": "SBwalkwayR",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/walkways/sbwalkwayt.vmdl",
+      "Title": "SBwalkwayT",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/walkways/sbwalkwayx.vmdl",
+      "Title": "SBwalkwayX",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

@@ -1,0 +1,223 @@
+{
+  "Title": "Hulls, single width",
+  "Description": "",
+  "Icon": "view_in_ar",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/smallbridge.spawn",
+  "Order": 0,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Hulls, single width",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hulls_sw/sbhullcurvel.vmdl",
+      "Title": "SBhullCurveL",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hulls_sw/sbhullcurvem.vmdl",
+      "Title": "SBhullCurveM",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hulls_sw/sbhullcurves.vmdl",
+      "Title": "SBhullCurveS",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hulls_sw/sbhulle05.vmdl",
+      "Title": "SBhullE05",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hulls_sw/sbhulle1.vmdl",
+      "Title": "SBhullE1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hulls_sw/sbhulle2.vmdl",
+      "Title": "SBhullE2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hulls_sw/sbhulle3.vmdl",
+      "Title": "SBhullE3",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hulls_sw/sbhulle4.vmdl",
+      "Title": "SBhullE4",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hulls_sw/sbhulledh.vmdl",
+      "Title": "SBhullEdh",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hulls_sw/sbhulledh05.vmdl",
+      "Title": "SBhullEdh05",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hulls_sw/sbhulledh2.vmdl",
+      "Title": "SBhullEdh2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hulls_sw/sbhulledh3.vmdl",
+      "Title": "SBhullEdh3",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hulls_sw/sbhulledh4.vmdl",
+      "Title": "SBhullEdh4",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hulls_sw/sbhulleflip.vmdl",
+      "Title": "SBhullEFlip",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hulls_sw/sbhullend.vmdl",
+      "Title": "SBhullEnd",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hulls_sw/sbhullenddh.vmdl",
+      "Title": "SBhullEnddh",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hulls_sw/sbhullr.vmdl",
+      "Title": "SBhullR",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hulls_sw/sbhullrdh.vmdl",
+      "Title": "SBhullRdh",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hulls_sw/sbhullrtri.vmdl",
+      "Title": "SBhullRtri",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hulls_sw/sbhullslanthalfl.vmdl",
+      "Title": "SBhullSlanthalfL",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hulls_sw/sbhullslanthalfr.vmdl",
+      "Title": "SBhullSlanthalfR",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hulls_sw/sbhullslantl.vmdl",
+      "Title": "SBhullSlantL",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hulls_sw/sbhullslantr.vmdl",
+      "Title": "SBhullSlantR",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hulls_sw/sbhullt.vmdl",
+      "Title": "SBhullT",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hulls_sw/sbhulltdh.vmdl",
+      "Title": "SBhullTdh",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hulls_sw/sbhulltdl.vmdl",
+      "Title": "SBhullTdl",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hulls_sw/sbhulltdldw.vmdl",
+      "Title": "SBhullTdldw",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hulls_sw/sbhulltri1.vmdl",
+      "Title": "SBhulltri1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hulls_sw/sbhulltri2.vmdl",
+      "Title": "SBhulltri2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hulls_sw/sbhulltri3.vmdl",
+      "Title": "SBhulltri3",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hulls_sw/sbhullx.vmdl",
+      "Title": "SBhullX",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hulls_sw/sbhullxdh.vmdl",
+      "Title": "SBhullXdh",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hulls_sw/sbhullxdl.vmdl",
+      "Title": "SBhullXdl",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hulls_sw/sbhullxdldw.vmdl",
+      "Title": "SBhullXdldw",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

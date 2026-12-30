@@ -1,0 +1,175 @@
+{
+  "Title": "Hangars",
+  "Description": "",
+  "Icon": "view_in_ar",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/smallbridge.spawn",
+  "Order": 8,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Hangars",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hangars/sbdb1l.vmdl",
+      "Title": "SBDB1L",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hangars/sbdb1ls.vmdl",
+      "Title": "SBDB1Ls",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hangars/sbdb1m.vmdl",
+      "Title": "SBDB1M",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hangars/sbdb1m1.vmdl",
+      "Title": "SBDB1M1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hangars/sbdb1m12.vmdl",
+      "Title": "SBDB1M12",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hangars/sbdb1r.vmdl",
+      "Title": "SBDB1R",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hangars/sbdb1rs.vmdl",
+      "Title": "SBDB1Rs",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hangars/sbdb2l.vmdl",
+      "Title": "SBDB2L",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hangars/sbdb2m.vmdl",
+      "Title": "SBDB2M",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hangars/sbdb2mdw.vmdl",
+      "Title": "SBDB2Mdw",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hangars/sbdb2r.vmdl",
+      "Title": "SBDB2R",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hangars/sbdb3m.vmdl",
+      "Title": "SBDB3M",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hangars/sbdb3mdw.vmdl",
+      "Title": "SBDB3Mdw",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hangars/sbdb3mx.vmdl",
+      "Title": "SBDB3MX",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hangars/sbdb3mxdw.vmdl",
+      "Title": "SBDB3MXdw",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hangars/sbdb3side.vmdl",
+      "Title": "SBDB3side",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hangars/sbdb4l.vmdl",
+      "Title": "SBDB4L",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hangars/sbdb4m.vmdl",
+      "Title": "SBDB4M",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hangars/sbdb4mdw.vmdl",
+      "Title": "SBDB4Mdw",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hangars/sbdb4r.vmdl",
+      "Title": "SBDB4R",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hangars/sbdbcomp1.vmdl",
+      "Title": "SBDBcomp1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hangars/sbdbseg1s.vmdl",
+      "Title": "SBDBseg1S",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hangars/sbdbseg1ss.vmdl",
+      "Title": "SBDBseg1Ss",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hangars/sbdbseg2s.vmdl",
+      "Title": "SBDBseg2S",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hangars/sbdbseg3s.vmdl",
+      "Title": "SBDBseg3S",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/hangars/sbdbseg4s.vmdl",
+      "Title": "SBDBseg4S",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

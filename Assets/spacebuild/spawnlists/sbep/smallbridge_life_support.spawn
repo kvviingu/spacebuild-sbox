@@ -1,0 +1,67 @@
+{
+  "Title": "Life support",
+  "Description": "",
+  "Icon": "view_in_ar",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/smallbridge.spawn",
+  "Order": 16,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Life support",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/life_support/sbclimatereg.vmdl",
+      "Title": "SBclimatereg",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/life_support/sbfusiongen.vmdl",
+      "Title": "SBfusiongen",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/life_support/sbhullcache.vmdl",
+      "Title": "SBhullcache",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/life_support/sbwallcachee.vmdl",
+      "Title": "SBwallcacheE",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/life_support/sbwallcachel.vmdl",
+      "Title": "SBwallcacheL",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/life_support/sbwallcachel05.vmdl",
+      "Title": "SBwallcacheL05",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/life_support/sbwallcaches.vmdl",
+      "Title": "SBwallcacheS",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/life_support/sbwallcaches05.vmdl",
+      "Title": "SBwallcacheS05",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

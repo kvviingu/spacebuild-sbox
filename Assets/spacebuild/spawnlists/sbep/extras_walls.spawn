@@ -1,0 +1,151 @@
+{
+  "Title": "Walls and fences",
+  "Description": "",
+  "Icon": "category",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/extras.spawn",
+  "Order": 5,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Walls and fences",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfowalls/fencecellbroken.vmdl",
+      "Title": "Fencecellbroken",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfowalls/fencecellnocorner.vmdl",
+      "Title": "Fencecellnocorner",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfowalls/fencecellnorm.vmdl",
+      "Title": "Fencecellnorm",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfowalls/fencecornerlong.vmdl",
+      "Title": "Fencecornerlong",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfowalls/fencecornershort.vmdl",
+      "Title": "Fencecornershort",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfowalls/fencedoor1.vmdl",
+      "Title": "Fencedoor1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfowalls/fencedoor2.vmdl",
+      "Title": "Fencedoor2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfowalls/fencedoor3.vmdl",
+      "Title": "Fencedoor3",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfowalls/fencedoor4.vmdl",
+      "Title": "Fencedoor4",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfowalls/fencedoorsolid.vmdl",
+      "Title": "Fencedoorsolid",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfowalls/fenceentrance.vmdl",
+      "Title": "Fenceentrance",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfowalls/fencetriwall.vmdl",
+      "Title": "Fencetriwall",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfowalls/fenceulong.vmdl",
+      "Title": "fenceUlong",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfowalls/fenceushort.vmdl",
+      "Title": "fenceUshort",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfowalls/fenceushortgunnest.vmdl",
+      "Title": "fenceUshortgunnest",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfowalls/fencewalllong.vmdl",
+      "Title": "Fencewalllong",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfowalls/fencewallmed.vmdl",
+      "Title": "Fencewallmed",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfowalls/fencewallmedbroken.vmdl",
+      "Title": "Fencewallmedbroken",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfowalls/fencewallshort.vmdl",
+      "Title": "Fencewallshort",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfowalls/guardtower.vmdl",
+      "Title": "Guardtower",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfowalls/guardtowerwall.vmdl",
+      "Title": "Guardtowerwall",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfowalls/scouttower.vmdl",
+      "Title": "Scouttower",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

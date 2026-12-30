@@ -1,0 +1,835 @@
+{
+  "Title": "More Slyfo parts",
+  "Description": "",
+  "Icon": "category",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/extras.spawn",
+  "Order": 4,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "More Slyfo parts",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/airlock.vmdl",
+      "Title": "Airlock",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/airlock_docksys.vmdl",
+      "Title": "Airlock Docksys",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/airlock_doorexterior.vmdl",
+      "Title": "Airlock Doorexterior",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/airlock_doorinterior.vmdl",
+      "Title": "Airlock Doorinterior",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/airlock_tempwall.vmdl",
+      "Title": "Airlock Tempwall",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/ammorack_nuke.vmdl",
+      "Title": "Ammorack NUKE",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/assault_pod.vmdl",
+      "Title": "Assault Pod",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/backhatch.vmdl",
+      "Title": "Backhatch",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/backhatch_engine.vmdl",
+      "Title": "Backhatch Engine",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/backhatch_ramp.vmdl",
+      "Title": "Backhatch Ramp",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/barrel_orange.vmdl",
+      "Title": "Barrel Orange",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/barrel_refined.vmdl",
+      "Title": "Barrel Refined",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/barrel_unrefined.vmdl",
+      "Title": "Barrel Unrefined",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/crate_battery.vmdl",
+      "Title": "Crate Battery",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/crate_hollow_large.vmdl",
+      "Title": "Crate Hollow Large",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/crate_hollow_largecap.vmdl",
+      "Title": "Crate Hollow Largecap",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/crate_reactor.vmdl",
+      "Title": "Crate Reactor",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/crate_resource_large.vmdl",
+      "Title": "Crate Resource Large",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/crate_resource_small.vmdl",
+      "Title": "Crate Resource Small",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/crate_watersmall.vmdl",
+      "Title": "Crate Watersmall",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/cratemover.vmdl",
+      "Title": "Cratemover",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/d12mbdoorn.vmdl",
+      "Title": "d12MBDoorN",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/data_probe.vmdl",
+      "Title": "Data Probe",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/data_probe_launcher.vmdl",
+      "Title": "Data Probe Launcher",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/deck.vmdl",
+      "Title": "Deck",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/door1blocker.vmdl",
+      "Title": "Door1blocker",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/door1hallway.vmdl",
+      "Title": "Door1hallway",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/door1hallwayopen.vmdl",
+      "Title": "Door1hallwayopen",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/doubleclamp.vmdl",
+      "Title": "Doubleclamp",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/doubleclamp_x.vmdl",
+      "Title": "Doubleclamp X",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/doublehatchdoor.vmdl",
+      "Title": "DoublehatchDoor",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/doublehatchdoor2.vmdl",
+      "Title": "DoublehatchDoor2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/doublehatchdoor3.vmdl",
+      "Title": "DoublehatchDoor3",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/drillbase_basic.vmdl",
+      "Title": "Drillbase Basic",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/drillplatform.vmdl",
+      "Title": "Drillplatform",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/dw_cargo.vmdl",
+      "Title": "Dw Cargo",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/dw_cargodoor.vmdl",
+      "Title": "Dw Cargodoor",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/dw_cargoramp.vmdl",
+      "Title": "Dw Cargoramp",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/dw_double_ramp.vmdl",
+      "Title": "Dw Double Ramp",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/dw_sw_conv.vmdl",
+      "Title": "Dw Sw Conv",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/dw_sw_convleft.vmdl",
+      "Title": "Dw Sw Convleft",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/dw_sw_convright.vmdl",
+      "Title": "Dw Sw Convright",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/electrolysis_gen.vmdl",
+      "Title": "Electrolysis Gen",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/fdeck_long.vmdl",
+      "Title": "Fdeck Long",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/fdeck_long_invert.vmdl",
+      "Title": "Fdeck Long Invert",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/fdeck_long_invertbottom.vmdl",
+      "Title": "Fdeck Long Invertbottom",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/fdeck_longtop.vmdl",
+      "Title": "Fdeck Longtop",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/fdeck_short.vmdl",
+      "Title": "Fdeck Short",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/fdeck_short_invert.vmdl",
+      "Title": "Fdeck Short Invert",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/fdeck_short_invertbottom.vmdl",
+      "Title": "Fdeck Short Invertbottom",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/fdeck_shortramp_invert.vmdl",
+      "Title": "Fdeck shortRAMP Invert",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/fdeck_shortramp_invertbottom.vmdl",
+      "Title": "Fdeck shortRAMP Invertbottom",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/fdeck_shortramp_invertbottomdual.vmdl",
+      "Title": "Fdeck shortRAMP Invertbottomdual",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/fdeck_shorttop.vmdl",
+      "Title": "Fdeck Shorttop",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/ftl_drive.vmdl",
+      "Title": "FTL Drive",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/gallant_cockpitdoublehuge.vmdl",
+      "Title": "Gallant Cockpitdoublehuge",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/gcockpitseat.vmdl",
+      "Title": "Gcockpitseat",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/hangar_singleside.vmdl",
+      "Title": "Hangar Singleside",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/interiordivision1test.vmdl",
+      "Title": "interiordivision1TEST",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/inverthull.vmdl",
+      "Title": "Inverthull",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/inverthull_ramp.vmdl",
+      "Title": "Inverthull Ramp",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/joint_90short.vmdl",
+      "Title": "Joint 90short",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/mcpglass.vmdl",
+      "Title": "MCPglass",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/moisture_condenser.vmdl",
+      "Title": "Moisture Condenser",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/pallet_barrelmover.vmdl",
+      "Title": "Pallet Barrelmover",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/pallet_battery.vmdl",
+      "Title": "Pallet Battery",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/qstbigroom.vmdl",
+      "Title": "QSTbigroom",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/qstbigroomallglass.vmdl",
+      "Title": "QSTbigroomallglass",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/qstbigroomglass.vmdl",
+      "Title": "QSTbigroomglass",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/qstcorner.vmdl",
+      "Title": "QSTcorner",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/qstcornerhall1.vmdl",
+      "Title": "QSTcornerhall1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/qstcornerhall2.vmdl",
+      "Title": "QSTcornerhall2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/qstdogbone.vmdl",
+      "Title": "QSTdogbone",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/qstdonut.vmdl",
+      "Title": "QSTdonut",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/qstlong.vmdl",
+      "Title": "QSTlong",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/qstmed.vmdl",
+      "Title": "QSTmed",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/qsts.vmdl",
+      "Title": "QSTS",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/qstshort.vmdl",
+      "Title": "QSTshort",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/qstsoftcorner.vmdl",
+      "Title": "QSTsoftcorner",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/qstx.vmdl",
+      "Title": "QSTX",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/quonset.vmdl",
+      "Title": "Quonset",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/quonsetallglass.vmdl",
+      "Title": "Quonsetallglass",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/quonsetglass.vmdl",
+      "Title": "Quonsetglass",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/quonsetmid.vmdl",
+      "Title": "Quonsetmid",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/refinery_large.vmdl",
+      "Title": "Refinery Large",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/refinery_small.vmdl",
+      "Title": "Refinery Small",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/searchlight.vmdl",
+      "Title": "Searchlight",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/side_pod.vmdl",
+      "Title": "Side Pod",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/side_pod_hatch.vmdl",
+      "Title": "Side Pod Hatch",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/sideconv.vmdl",
+      "Title": "Sideconv",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/sideconv_ramp.vmdl",
+      "Title": "Sideconv Ramp",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/slyadoor1.vmdl",
+      "Title": "SLYAdoor1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/slydoor1.vmdl",
+      "Title": "Slydoor1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/slypaneldoor1.vmdl",
+      "Title": "SLYpaneldoor1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/smuggler_double.vmdl",
+      "Title": "Smuggler Double",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/smuggler_doublesidepanel.vmdl",
+      "Title": "Smuggler Doublesidepanel",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/smuggler_side.vmdl",
+      "Title": "Smuggler Side",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/smuggler_single.vmdl",
+      "Title": "Smuggler Single",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/smuggler_single2.vmdl",
+      "Title": "Smuggler Single2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/smuggler_single3.vmdl",
+      "Title": "Smuggler Single3",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/smuggler_top.vmdl",
+      "Title": "Smuggler Top",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/smuggler_topside.vmdl",
+      "Title": "Smuggler Topside",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/sw_cargo.vmdl",
+      "Title": "Sw Cargo",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/sw_cargodoor.vmdl",
+      "Title": "Sw Cargodoor",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/sw_cargoramp.vmdl",
+      "Title": "Sw Cargoramp",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/sw_dwroomlong.vmdl",
+      "Title": "Sw Dwroomlong",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/sw_dwroomshort.vmdl",
+      "Title": "Sw Dwroomshort",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/sword_overengine.vmdl",
+      "Title": "Sword Overengine",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/swordcargo_lg.vmdl",
+      "Title": "Swordcargo LG",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/swordcargo_lg_cap.vmdl",
+      "Title": "Swordcargo LG Cap",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/swordrecondrone.vmdl",
+      "Title": "Swordrecondrone",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/swordreconlauncher.vmdl",
+      "Title": "Swordreconlauncher",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/util_tracker.vmdl",
+      "Title": "Util Tracker",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/vert_transfer.vmdl",
+      "Title": "Vert Transfer",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/walkerconcept.vmdl",
+      "Title": "Walkerconcept",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/bunker1.vmdl",
+      "Title": "Bunker1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/bunker1door.vmdl",
+      "Title": "Bunker1Door",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/deathmaze.vmdl",
+      "Title": "Deathmaze",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/dyamite_arrow.vmdl",
+      "Title": "Dyamite Arrow",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/engine_sa_dp1_doublenoramp.vmdl",
+      "Title": "Engine SA DP1 Doublenoramp",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/engine_sa_dp1_doubleramp.vmdl",
+      "Title": "Engine SA DP1 Doubleramp",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/engine_sa_dp1_huge1.vmdl",
+      "Title": "Engine SA DP1 Huge1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/engine_sa_dp1_huge2.vmdl",
+      "Title": "Engine SA DP1 Huge2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/engine_sa_dp1_huge3.vmdl",
+      "Title": "Engine SA DP1 Huge3",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/engine_sa_dp1_single1.vmdl",
+      "Title": "Engine SA DP1 Single1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/engine_sa_dp1_single2.vmdl",
+      "Title": "Engine SA DP1 Single2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/engine_sa_dp1_single3.vmdl",
+      "Title": "Engine SA DP1 Single3",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/gunball.vmdl",
+      "Title": "Gunball",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/hull_singugen.vmdl",
+      "Title": "Hull Singugen",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/hull_singugeninv.vmdl",
+      "Title": "Hull Singugeninv",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/hull_singugenwide.vmdl",
+      "Title": "Hull Singugenwide",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/hull_singugenwideinv.vmdl",
+      "Title": "Hull Singugenwideinv",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/landingpad1.vmdl",
+      "Title": "LandingPad1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/power_unit.vmdl",
+      "Title": "Power Unit",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/sml_building1.vmdl",
+      "Title": "SML Building1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/sml_building1allglass.vmdl",
+      "Title": "SML Building1allglass",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

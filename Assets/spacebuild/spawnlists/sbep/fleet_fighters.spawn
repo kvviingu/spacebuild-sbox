@@ -1,0 +1,487 @@
+{
+  "Title": "Fighter parts",
+  "Description": "",
+  "Icon": "flight",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/fleet.spawn",
+  "Order": 0,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Fighter parts",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/sword.vmdl",
+      "Title": "SWORD",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/light_combat_corvette.vmdl",
+      "Title": "Light Combat Corvette",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/transportlarge.vmdl",
+      "Title": "Transportlarge",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/transportsmall.vmdl",
+      "Title": "Transportsmall",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/torpedoship1.vmdl",
+      "Title": "TORPEDOSHIP1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/torpedoship2.vmdl",
+      "Title": "TORPEDOSHIP2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/shuttle.vmdl",
+      "Title": "Shuttle",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/shuttlehatchclosed.vmdl",
+      "Title": "Shuttlehatchclosed",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/shuttlehatchopen.vmdl",
+      "Title": "Shuttlehatchopen",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/dronefighter_1.vmdl",
+      "Title": "DroneFighter 1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/milcock.vmdl",
+      "Title": "Milcock",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/milcock2_redux.vmdl",
+      "Title": "MilCock2 Redux",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/milcock3_redux.vmdl",
+      "Title": "MilCock3 Redux",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/milcock4a.vmdl",
+      "Title": "Milcock4a",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/milcock4b.vmdl",
+      "Title": "Milcock4b",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/emount1_milcock4.vmdl",
+      "Title": "Emount1 Milcock4",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/emount4_fighter.vmdl",
+      "Title": "Emount4 Fighter",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/milcock5a.vmdl",
+      "Title": "Milcock5a",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/emount3_milcock6.vmdl",
+      "Title": "Emount3 Milcock6",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/milcock6_redux.vmdl",
+      "Title": "MilCock6 Redux",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/milcock6_emount1.vmdl",
+      "Title": "MilCock6 Emount1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/milcock7_emount1.vmdl",
+      "Title": "MilCock7 EMount1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/milcock7_emount2.vmdl",
+      "Title": "MilCock7 EMount2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/mil_cock_7.vmdl",
+      "Title": "Mil Cock 7",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/milcock8.vmdl",
+      "Title": "MilCock8",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/jetenginelg.vmdl",
+      "Title": "JetengineLG",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/jetenginelg_mounted.vmdl",
+      "Title": "JetengineLG Mounted",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/jetenginemed.vmdl",
+      "Title": "JetengineMED",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/jetenginemed_mounted.vmdl",
+      "Title": "JetengineMED Mounted",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/jetenginesml.vmdl",
+      "Title": "JetengineSML",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/jetenginesml_mounted.vmdl",
+      "Title": "JetengineSML Mounted",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/nacshortsleft.vmdl",
+      "Title": "NACshortSleft",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/nacshortsright.vmdl",
+      "Title": "NACshortSright",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/nacshuttleleft.vmdl",
+      "Title": "NACshuttleleft",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/nacshuttleright.vmdl",
+      "Title": "NACshuttleright",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/nactngleft.vmdl",
+      "Title": "NACtngleft",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/nactngright.vmdl",
+      "Title": "NACtngright",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/rex1peice.vmdl",
+      "Title": "Rex1peice",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/rexbottom.vmdl",
+      "Title": "Rexbottom",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/rextop.vmdl",
+      "Title": "Rextop",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/spbarlg.vmdl",
+      "Title": "SpbarLG",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/spbarmed.vmdl",
+      "Title": "SpbarMED",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/spbarsml.vmdl",
+      "Title": "SpbarSML",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/tenginelg.vmdl",
+      "Title": "TengineLG",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/tenginemed.vmdl",
+      "Title": "TengineMED",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/tenginesm.vmdl",
+      "Title": "TengineSM",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/winglg.vmdl",
+      "Title": "WingLG",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/winglg_jetleft.vmdl",
+      "Title": "WingLG Jetleft",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/winglg_jetright.vmdl",
+      "Title": "WingLG Jetright",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/wingmed.vmdl",
+      "Title": "WingMED",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/wingmed_jetleft.vmdl",
+      "Title": "WingMED Jetleft",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/wingmed_jetright.vmdl",
+      "Title": "WingMED Jetright",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/wingsml.vmdl",
+      "Title": "WingSML",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/wingsml_jetleft.vmdl",
+      "Title": "WingSML Jetleft",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/wingsml_jetright.vmdl",
+      "Title": "WingSML Jetright",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/milcock4_multipod1.vmdl",
+      "Title": "Milcock4 Multipod1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/milcock4_wing1.vmdl",
+      "Title": "Milcock4 Wing1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/milcock4_wing2.vmdl",
+      "Title": "Milcock4 Wing2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/milcock4_wing3.vmdl",
+      "Title": "Milcock4 Wing3",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/milcock4_wing4.vmdl",
+      "Title": "Milcock4 Wing4",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/milcock4_wing5l.vmdl",
+      "Title": "Milcock4 wing5L",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/milcock4_wing5r.vmdl",
+      "Title": "Milcock4 wing5R",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/milcock4_wing6.vmdl",
+      "Title": "Milcock4 Wing6",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/milcock4_wing7.vmdl",
+      "Title": "Milcock4 Wing7",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_gatling_cannon.vmdl",
+      "Title": "MedBridge2 Gatling Cannon",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/nova/flak1.vmdl",
+      "Title": "Flak1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/swordgatleft.vmdl",
+      "Title": "SWORDGATLEFT",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/swordgatmid.vmdl",
+      "Title": "Swordgatmid",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/swordgatright.vmdl",
+      "Title": "SWORDGATRIGHT",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_missile_launcher.vmdl",
+      "Title": "MedBridge2 Missile Launcher",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/swordgrenade.vmdl",
+      "Title": "SWORDGRENADE",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/mcpcannon.vmdl",
+      "Title": "MCPcannon",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/subrocket.vmdl",
+      "Title": "Subrocket",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/cannon1_gen.vmdl",
+      "Title": "Cannon1 Gen",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/goldfish.vmdl",
+      "Title": "Goldfish",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/torpedo.vmdl",
+      "Title": "TORPEDO",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/torpedo2.vmdl",
+      "Title": "Torpedo2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/warhead.vmdl",
+      "Title": "Warhead",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

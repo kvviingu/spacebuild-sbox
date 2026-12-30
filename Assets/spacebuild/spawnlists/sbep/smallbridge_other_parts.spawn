@@ -1,0 +1,25 @@
+{
+  "Title": "Screens",
+  "Description": "",
+  "Icon": "view_in_ar",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/smallbridge.spawn",
+  "Order": 20,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Screens",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/other_parts/sbscreen1.vmdl",
+      "Title": "SBscreen1",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

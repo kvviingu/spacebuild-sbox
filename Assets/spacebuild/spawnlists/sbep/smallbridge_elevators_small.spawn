@@ -1,0 +1,199 @@
+{
+  "Title": "Lifts, small",
+  "Description": "",
+  "Icon": "view_in_ar",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/smallbridge.spawn",
+  "Order": 4,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Lifts, small",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/elevators_small/sbselevb.vmdl",
+      "Title": "SBSelevB",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/elevators_small/sbselevbe.vmdl",
+      "Title": "SBSelevBE",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/elevators_small/sbselevbedh.vmdl",
+      "Title": "SBSelevBEdh",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/elevators_small/sbselevbedw.vmdl",
+      "Title": "SBSelevBEdw",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/elevators_small/sbselevbr.vmdl",
+      "Title": "SBSelevBR",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/elevators_small/sbselevbt.vmdl",
+      "Title": "SBSelevBT",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/elevators_small/sbselevbx.vmdl",
+      "Title": "SBSelevBX",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/elevators_small/sbselevm.vmdl",
+      "Title": "SBSelevM",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/elevators_small/sbselevme.vmdl",
+      "Title": "SBSelevME",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/elevators_small/sbselevmedh.vmdl",
+      "Title": "SBSelevMEdh",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/elevators_small/sbselevmedw.vmdl",
+      "Title": "SBSelevMEdw",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/elevators_small/sbselevmr.vmdl",
+      "Title": "SBSelevMR",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/elevators_small/sbselevmt.vmdl",
+      "Title": "SBSelevMT",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/elevators_small/sbselevmx.vmdl",
+      "Title": "SBSelevMX",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/elevators_small/sbselevp0.vmdl",
+      "Title": "SBSelevP0",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/elevators_small/sbselevp1.vmdl",
+      "Title": "SBSelevP1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/elevators_small/sbselevp2e.vmdl",
+      "Title": "SBSelevP2E",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/elevators_small/sbselevp2esl.vmdl",
+      "Title": "SBSelevP2ESl",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/elevators_small/sbselevp2r.vmdl",
+      "Title": "SBSelevP2R",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/elevators_small/sbselevp3.vmdl",
+      "Title": "SBSelevP3",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/elevators_small/sbselevs.vmdl",
+      "Title": "SBSelevS",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/elevators_small/sbselevs2.vmdl",
+      "Title": "SBSelevS2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/elevators_small/sbselevslant.vmdl",
+      "Title": "SBSelevSlant",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/elevators_small/sbselevt.vmdl",
+      "Title": "SBSelevT",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/elevators_small/sbselevte.vmdl",
+      "Title": "SBSelevTE",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/elevators_small/sbselevtedh.vmdl",
+      "Title": "SBSelevTEdh",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/elevators_small/sbselevtedw.vmdl",
+      "Title": "SBSelevTEdw",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/elevators_small/sbselevtr.vmdl",
+      "Title": "SBSelevTR",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/elevators_small/sbselevtt.vmdl",
+      "Title": "SBSelevTT",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/elevators_small/sbselevtx.vmdl",
+      "Title": "SBSelevTX",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

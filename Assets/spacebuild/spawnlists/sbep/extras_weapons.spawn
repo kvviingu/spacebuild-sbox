@@ -1,0 +1,823 @@
+{
+  "Title": "Weapons and missiles",
+  "Description": "",
+  "Icon": "category",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/extras.spawn",
+  "Order": 1,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Weapons and missiles",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/flakvierling_base.vmdl",
+      "Title": "Flakvierling Base",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/flakvierling_blasterleft.vmdl",
+      "Title": "Flakvierling blasterLEFT",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/flakvierling_blasternorm.vmdl",
+      "Title": "Flakvierling blasterNORM",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/flakvierling_blasterright.vmdl",
+      "Title": "Flakvierling blasterRIGHT",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/flakvierling_gunmount.vmdl",
+      "Title": "Flakvierling Gunmount",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/flakvierling_spinner.vmdl",
+      "Title": "Flakvierling Spinner",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/how_apfsds.vmdl",
+      "Title": "How APFSDS",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/how_apfsdsround.vmdl",
+      "Title": "How APFSDSround",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/how_explosive.vmdl",
+      "Title": "How Explosive",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/how_explosiveround.vmdl",
+      "Title": "How Explosiveround",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/how_shell.vmdl",
+      "Title": "How Shell",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/howitzer.vmdl",
+      "Title": "Howitzer",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/howitzer-barrel.vmdl",
+      "Title": "Howitzer-barrel",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/howitzer_main.vmdl",
+      "Title": "Howitzer Main",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/missile_pod_10.vmdl",
+      "Title": "Missile Pod 10",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/missile_pod_8.vmdl",
+      "Title": "Missile Pod 8",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/missile_smallmissile.vmdl",
+      "Title": "Missile Smallmissile",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/missile_sturmfaustshot.vmdl",
+      "Title": "Missile Sturmfaustshot",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/missile_sturmfausttube.vmdl",
+      "Title": "Missile Sturmfausttube",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/missile_tripdouble.vmdl",
+      "Title": "Missile Tripdouble",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/missile_tripsingle.vmdl",
+      "Title": "Missile Tripsingle",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/sat_adapter1.vmdl",
+      "Title": "SAT Adapter1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/sat_grappler.vmdl",
+      "Title": "SAT Grappler",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/sat_laser.vmdl",
+      "Title": "Sat Laser",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/sat_platform.vmdl",
+      "Title": "SAT Platform",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/sat_relay.vmdl",
+      "Title": "SAT Relay",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/sat_resourcetank.vmdl",
+      "Title": "Sat Resourcetank",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/sat_rfg.vmdl",
+      "Title": "SAT RfG",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/sat_rtankengine.vmdl",
+      "Title": "Sat Rtankengine",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/sat_rtankstand.vmdl",
+      "Title": "Sat Rtankstand",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/sat_sat1.vmdl",
+      "Title": "SAT Sat1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/beamcannon_swordmount.vmdl",
+      "Title": "BeamCannon SWORDMount",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/drone_groundattack.vmdl",
+      "Title": "Drone Groundattack",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/drone_mac.vmdl",
+      "Title": "Drone MAC",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/drone_railgun.vmdl",
+      "Title": "Drone Railgun",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/mini_turret_base.vmdl",
+      "Title": "Mini Turret Base",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/mini_turret_flamer.vmdl",
+      "Title": "Mini Turret Flamer",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/mini_turret_mount1.vmdl",
+      "Title": "Mini Turret Mount1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/mini_turret_mount2.vmdl",
+      "Title": "Mini Turret Mount2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/mini_turret_mount3.vmdl",
+      "Title": "Mini Turret Mount3",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/mini_turret_pulselaser.vmdl",
+      "Title": "Mini Turret PulseLaser",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/mini_turret_rocketpod.vmdl",
+      "Title": "Mini Turret Rocketpod",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/mini_turret_shotgun.vmdl",
+      "Title": "Mini Turret Shotgun",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/mini_turret_surgilaser.vmdl",
+      "Title": "Mini Turret SurgiLaser",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/mini_turret_swivel.vmdl",
+      "Title": "Mini Turret Swivel",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/mortarsys_baseplate.vmdl",
+      "Title": "MortarSys Baseplate",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/mortarsys_carpetbomb.vmdl",
+      "Title": "MortarSys Carpetbomb",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/mortarsys_cryo.vmdl",
+      "Title": "MortarSys Cryo",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/mortarsys_frag.vmdl",
+      "Title": "MortarSys Frag",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/mortarsys_incen.vmdl",
+      "Title": "MortarSys Incen",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/mortarsys_launchtube.vmdl",
+      "Title": "MortarSys LaunchTube",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/mortarsys_multifrag.vmdl",
+      "Title": "MortarSys Multifrag",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/mortarsys_multiparacryo.vmdl",
+      "Title": "MortarSys Multiparacryo",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/mortarsys_multiparafrag.vmdl",
+      "Title": "MortarSys Multiparafrag",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/mortarsys_multiparaincen.vmdl",
+      "Title": "MortarSys Multiparaincen",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/mortarsys_parafrag.vmdl",
+      "Title": "MortarSys ParaFrag",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/mortarsys_scrambler.vmdl",
+      "Title": "MortarSys Scrambler",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/mortarsys_swivel.vmdl",
+      "Title": "MortarSys Swivel",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/pss_baseplate.vmdl",
+      "Title": "PSS Baseplate",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/pss_gasserprojectile.vmdl",
+      "Title": "PSS GasserProjectile",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/pss_gunner.vmdl",
+      "Title": "PSS Gunner",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/pss_gunnerprojectile.vmdl",
+      "Title": "PSS GunnerProjectile",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/pss_missilepod.vmdl",
+      "Title": "PSS Missilepod",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/pss_net.vmdl",
+      "Title": "PSS Net",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/pss_netprojectile.vmdl",
+      "Title": "PSS NetProjectile",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/pss_swivelmount.vmdl",
+      "Title": "PSS Swivelmount",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/pss_thrust.vmdl",
+      "Title": "PSS Thrust",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/pss_thrustprojectileclosed.vmdl",
+      "Title": "PSS ThrustProjectileClosed",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/pss_thrustprojectileopen.vmdl",
+      "Title": "PSS ThrustProjectileOpen",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/pss_tracker.vmdl",
+      "Title": "PSS Tracker",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/pss_trackerprojectile.vmdl",
+      "Title": "PSS TrackerProjectile",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/pss_weight.vmdl",
+      "Title": "PSS Weight",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/pss_weightprojectile.vmdl",
+      "Title": "PSS WeightProjectile",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/rocketpod_bigrocket.vmdl",
+      "Title": "Rocketpod Bigrocket",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/rocketpod_bigrockethalf.vmdl",
+      "Title": "Rocketpod BigrocketHalf",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/rocketpod_lg_closed.vmdl",
+      "Title": "Rocketpod LG Closed",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/rocketpod_lg_open.vmdl",
+      "Title": "Rocketpod LG Open",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/rocketpod_med_closed.vmdl",
+      "Title": "Rocketpod MED Closed",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/rocketpod_med_open.vmdl",
+      "Title": "Rocketpod MED Open",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/rocketpod_sm_closed.vmdl",
+      "Title": "Rocketpod SM Closed",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/rocketpod_sm_open.vmdl",
+      "Title": "Rocketpod SM Open",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/rocketpod_smallrocket.vmdl",
+      "Title": "Rocketpod Smallrocket",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/rocketpod_smallrockethalf.vmdl",
+      "Title": "Rocketpod SmallrocketHalf",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/rocketpod_tripleplate.vmdl",
+      "Title": "Rocketpod Tripleplate",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/rocketpod_turbo_full.vmdl",
+      "Title": "Rocketpod Turbo Full",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/rocketpod_turbo_open.vmdl",
+      "Title": "Rocketpod Turbo Open",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/sattelite_doomray.vmdl",
+      "Title": "Sattelite DOOMray",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/smltorpedotube.vmdl",
+      "Title": "SMLTorpedotube",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/smltorpedotubedouble.vmdl",
+      "Title": "SMLTorpedotubeDouble",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/smltorpedotubedoublebase.vmdl",
+      "Title": "SMLTorpedotubeDoubleBase",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/smltorpedotubeminimal.vmdl",
+      "Title": "SMLTorpedotubeMinimal",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/swep_acc_sight1.vmdl",
+      "Title": "SWEP ACC Sight1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/swep_acc_sight2.vmdl",
+      "Title": "SWEP ACC Sight2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/swep_assault_rifle1.vmdl",
+      "Title": "SWEP Assault Rifle1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/swep_assault_rifle1base.vmdl",
+      "Title": "SWEP Assault Rifle1Base",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/swep_assault_rifle2.vmdl",
+      "Title": "SWEP Assault Rifle2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/swep_assault_rifle2drum.vmdl",
+      "Title": "SWEP Assault Rifle2Drum",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/swep_laserchainsawbase.vmdl",
+      "Title": "SWEP LaserChainSawBase",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/swep_laserchainsawblade.vmdl",
+      "Title": "SWEP LaserChainSawBlade",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/swep_laserchainsawfull.vmdl",
+      "Title": "SWEP LaserChainSawFULL",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/swep_machinepistol1.vmdl",
+      "Title": "SWEP MachinePistol1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/swep_machinepistol2.vmdl",
+      "Title": "SWEP MachinePistol2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/swep_mbp1.vmdl",
+      "Title": "SWEP MBP1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/swep_smg1.vmdl",
+      "Title": "SWEP SMG1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/swep_stowablesmg1.vmdl",
+      "Title": "SWEP StowableSMG1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/weap_gigafish.vmdl",
+      "Title": "Weap GigaFish",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/weap_plasmatorp.vmdl",
+      "Title": "Weap PlasmaTorp",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/weap_plasmatorp2.vmdl",
+      "Title": "Weap PlasmaTorp2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/weap_prover_cannondouble.vmdl",
+      "Title": "Weap Prover CannonDouble",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/weap_prover_cannonlarge.vmdl",
+      "Title": "Weap Prover CannonLarge",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/weap_prover_energyblasterlrg.vmdl",
+      "Title": "Weap Prover EnergyBlasterLRG",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/weap_prover_energyblastersml.vmdl",
+      "Title": "Weap Prover EnergyBlasterSML",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/weap_prover_industrialspiker.vmdl",
+      "Title": "Weap Prover IndustrialSpiker",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/weap_prover_itisagunofsomesort.vmdl",
+      "Title": "Weap Prover ItIsAGunOfSomeSort",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/weap_prover_minigun.vmdl",
+      "Title": "Weap Prover Minigun",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/weap_prover_minigunmounted.vmdl",
+      "Title": "Weap Prover MinigunMounted",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/weap_prover_minigunshield.vmdl",
+      "Title": "Weap Prover MinigunShield",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/weap_prover_missilelauncher.vmdl",
+      "Title": "Weap Prover MissileLauncher",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo_2/weap_prover_plasmarepeater.vmdl",
+      "Title": "Weap Prover PlasmaRepeater",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/punisher239/punisher239_bridge_zeppeline_end_noramp.vmdl",
+      "Title": "Bridge Zeppeline End Noramp",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/punisher239/punisher239_bridge_zeppeline_end_ramp.vmdl",
+      "Title": "Bridge Zeppeline End Ramp",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/punisher239/punisher239_bridge_zeppeline_mid_noramp.vmdl",
+      "Title": "Bridge Zeppeline Mid Noramp",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/punisher239/punisher239_bridge_zeppeline_mid_ramp.vmdl",
+      "Title": "Bridge Zeppeline Mid Ramp",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/punisher239/punisher239_engine_lms.vmdl",
+      "Title": "Engine LMS",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/punisher239/punisher239_mbshramp1.vmdl",
+      "Title": "MBSHRamp1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/punisher239/punisher239_mbshramp1r.vmdl",
+      "Title": "MBSHRamp1R",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/punisher239/punisher239_missile_cruise.vmdl",
+      "Title": "Missile Cruise",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/punisher239/punisher239_missile_heavy.vmdl",
+      "Title": "Missile Heavy",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/punisher239/punisher239_missile_light.vmdl",
+      "Title": "Missile Light",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/punisher239/punisher239_missilebay_light.vmdl",
+      "Title": "Missilebay Light",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/punisher239/punisher239_reactor_big.vmdl",
+      "Title": "Reactor Big",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/punisher239/punisher239_reactor_small.vmdl",
+      "Title": "Reactor Small",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/punisher239/punisher239_rocket.vmdl",
+      "Title": "Rocket",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/punisher239/punisher239_sidemount_small.vmdl",
+      "Title": "Sidemount Small",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

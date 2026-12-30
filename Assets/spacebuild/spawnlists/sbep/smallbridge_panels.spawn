@@ -1,0 +1,175 @@
+{
+  "Title": "Panels and doorways",
+  "Description": "",
+  "Icon": "view_in_ar",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/smallbridge.spawn",
+  "Order": 3,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Panels and doorways",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/panels/1w2wpanel.vmdl",
+      "Title": "1w2wPanel",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/panels/2w2hsplitter1.vmdl",
+      "Title": "2w2hSplitter1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/panels/2w2hsplitter2.vmdl",
+      "Title": "2w2hSplitter2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/panels/sbdoor.vmdl",
+      "Title": "SBdoor",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/panels/sbdooriris.vmdl",
+      "Title": "SBdooriris",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/panels/sbdoorsquare.vmdl",
+      "Title": "SBdoorSquare",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/panels/sbdoorwide.vmdl",
+      "Title": "SBdoorWide",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/panels/sbpaneldbsmall.vmdl",
+      "Title": "SBpanelDBsmall",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/panels/sbpaneldh.vmdl",
+      "Title": "SBpanelDH",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/panels/sbpaneldhdw.vmdl",
+      "Title": "SBpanelDHDW",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/panels/sbpaneldockin.vmdl",
+      "Title": "SBpanelDockIn",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/panels/sbpaneldockout.vmdl",
+      "Title": "SBpanelDockOut",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/panels/sbpaneldoor.vmdl",
+      "Title": "SBpanelDoor",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/panels/sbpaneldoordh.vmdl",
+      "Title": "SBpanelDoorDH",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/panels/sbpaneldoordhdw.vmdl",
+      "Title": "SBpanelDoorDHDW",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/panels/sbpaneldoordw.vmdl",
+      "Title": "SBpanelDoordw",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/panels/sbpaneldoordw2.vmdl",
+      "Title": "SBpanelDoordw2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/panels/sbpaneldooriris.vmdl",
+      "Title": "SBpanelDoorIris",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/panels/sbpaneldoorsquare.vmdl",
+      "Title": "SBpanelDoorSquare",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/panels/sbpaneldoorsquaredw.vmdl",
+      "Title": "SBpanelDoorSquaredw",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/panels/sbpaneldoorsquaredw2.vmdl",
+      "Title": "SBpanelDoorSquaredw2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/panels/sbpaneldoorwide.vmdl",
+      "Title": "SBpanelDoorWide",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/panels/sbpaneldoorwide2.vmdl",
+      "Title": "SBpanelDoorWide2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/panels/sbpaneliris.vmdl",
+      "Title": "SBpanelIris",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/panels/sbpanelsolid.vmdl",
+      "Title": "SBpanelSolid",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/panels/sbpanelsoliddw.vmdl",
+      "Title": "SBpanelSoliddw",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

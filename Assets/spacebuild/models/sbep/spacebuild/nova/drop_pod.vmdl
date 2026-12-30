@@ -1,0 +1,129 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode =
+	{
+		_class = "RootNode"
+		children =
+		[
+			{
+				_class = "MaterialGroupList"
+				children =
+				[
+					{
+						_class = "DefaultMaterialGroup"
+						remaps =
+						[
+							{ from = "metalfloor_2-3.vmat" to = "spacebuild/materials/sbep/spacebuild/metalfloor_2-3.vmat" },
+							{ from = "dirtyplate3.vmat" to = "spacebuild/materials/sbep/spacebuild/dirtyplate3.vmat" },
+							{ from = "sbmetalfloor01bs8.vmat" to = "spacebuild/materials/sbep/spacebuild/sbmetalfloor01bs8.vmat" },
+							{ from = "sbchairfabric01bga0.vmat" to = "spacebuild/materials/sbep/spacebuild/sbchairfabric01bga0.vmat" },
+							{ from = "glass.vmat" to = "spacebuild/materials/sbep/spacebuild/glass.vmat" },
+							{ from = "metalset_1-2.vmat" to = "spacebuild/materials/sbep/spacebuild/metalset_1-2.vmat" },
+							{ from = "light.vmat" to = "spacebuild/materials/sbep/spacebuild/light.vmat" },
+							{ from = "tapey.vmat" to = "spacebuild/materials/sbep/spacebuild/tapey.vmat" },
+						]
+						use_global_default = false
+						global_default_material = "materials/default.vmat"
+					},
+				]
+			},
+			{
+				_class = "RenderMeshList"
+				children =
+				[
+					{
+						_class = "RenderMeshFile"
+						name = "body"
+						filename = "spacebuild/models/sbep/spacebuild/nova/drop_pod.obj"
+						import_translation = [ 0.0, 0.0, 0.0 ]
+						import_rotation = [ 0.0, 0.0, 0.0 ]
+						import_scale = 1.0
+						align_origin_x_type = "None"
+						align_origin_y_type = "None"
+						align_origin_z_type = "None"
+						parent_bone = ""
+						import_filter =
+						{
+							exclude_by_default = false
+							exception_list = [  ]
+						}
+					},
+				]
+			},
+			{
+				_class = "PhysicsShapeList"
+				children =
+				[
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -28.82, -19.80, -11.97 ],
+							[ -28.82, -19.80, 34.15 ],
+							[ -28.82, 19.79, -11.97 ],
+							[ -28.82, 19.82, 34.15 ],
+							[ -19.82, 28.82, 34.15 ],
+							[ -19.81, -28.81, -11.97 ],
+							[ -19.81, -28.81, 34.15 ],
+							[ -19.79, 28.82, -11.97 ],
+							[ -18.83, -13.14, 79.15 ],
+							[ -18.83, 13.16, 79.15 ],
+							[ -15.06, -10.51, 88.03 ],
+							[ -15.06, 10.53, 88.03 ],
+							[ -13.16, 18.83, 79.15 ],
+							[ -13.15, -18.82, 79.15 ],
+							[ -10.53, 15.06, 88.03 ],
+							[ -10.52, -15.06, 88.03 ],
+							[ -9.01, 9.01, -16.50 ],
+							[ -9.00, -9.00, -16.50 ],
+							[ 9.00, -9.00, -16.50 ],
+							[ 9.00, 9.00, -16.50 ],
+							[ 10.51, 15.06, 88.03 ],
+							[ 10.52, -15.06, 88.03 ],
+							[ 13.14, 18.83, 79.15 ],
+							[ 13.15, -18.82, 79.15 ],
+							[ 15.06, -10.52, 88.03 ],
+							[ 15.06, 10.52, 88.03 ],
+							[ 18.82, -13.15, 79.15 ],
+							[ 18.82, 13.15, 79.15 ],
+							[ 19.80, 28.82, -11.97 ],
+							[ 19.80, 28.82, 34.15 ],
+							[ 19.81, -28.81, -11.97 ],
+							[ 19.81, -28.81, 34.15 ],
+							[ 28.81, -19.81, -11.96 ],
+							[ 28.81, -19.81, 34.15 ],
+							[ 28.81, 19.81, -11.97 ],
+							[ 28.81, 19.81, 34.15 ],
+						]
+					},
+				]
+			},
+			{
+				_class = "PhysicsBodyMarkupList"
+				children =
+				[
+					{
+						_class = "PhysicsBodyMarkup"
+						target_body = ""
+						mass_override = 150.00
+						inertia_scale = 1.0
+						linear_damping = 0.0
+						angular_damping = 0.0
+						use_mass_center_override = false
+						mass_center_override = [ 0.0, 0.0, 0.0 ]
+						gravity_scale = 1.0
+					},
+				]
+			},
+		]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		base_model_name = ""
+	}
+}

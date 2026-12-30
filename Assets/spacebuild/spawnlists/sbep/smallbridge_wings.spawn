@@ -1,0 +1,79 @@
+{
+  "Title": "Wings",
+  "Description": "",
+  "Icon": "view_in_ar",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/smallbridge.spawn",
+  "Order": 10,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Wings",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/wings/sbwingc1l.vmdl",
+      "Title": "SBwingC1L",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/wings/sbwingc1r.vmdl",
+      "Title": "SBwingC1R",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/wings/sbwingls1l.vmdl",
+      "Title": "SBwingLS1L",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/wings/sbwingls1r.vmdl",
+      "Title": "SBwingLS1R",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/wings/sbwingm1l.vmdl",
+      "Title": "SBwingM1L",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/wings/sbwingm1le.vmdl",
+      "Title": "SBwingM1Le",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/wings/sbwingm1r.vmdl",
+      "Title": "SBwingM1R",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/wings/sbwingm1re.vmdl",
+      "Title": "SBwingM1Re",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/wings/sbwings1l.vmdl",
+      "Title": "SBwingS1L",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/wings/sbwings1r.vmdl",
+      "Title": "SBwingS1R",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

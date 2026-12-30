@@ -1,0 +1,127 @@
+{
+  "Title": "Bridges",
+  "Description": "",
+  "Icon": "hub",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/medbridge.spawn",
+  "Order": 3,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Bridges",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge.vmdl",
+      "Title": "Medbridge",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2.vmdl",
+      "Title": "MedBridge2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/cruisercockpit.vmdl",
+      "Title": "Cruisercockpit",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/combat_cockpit_small.vmdl",
+      "Title": "Combat Cockpit Small",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/cockpit_smround.vmdl",
+      "Title": "Cockpit SMround",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/sidecockpit.vmdl",
+      "Title": "Sidecockpit",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/sccleft.vmdl",
+      "Title": "SCCleft",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/sccright.vmdl",
+      "Title": "SCCright",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/capturehull1.vmdl",
+      "Title": "Capturehull1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_angularbridge.vmdl",
+      "Title": "MedBridge2 AngularBridge",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_longbridge.vmdl",
+      "Title": "MedBridge2 LongBridge",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_twolevel.vmdl",
+      "Title": "MedBridge2 TwoLevel",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/cockpit_lground.vmdl",
+      "Title": "Cockpit LGround",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/slyfo/cockpit_sideround.vmdl",
+      "Title": "Cockpit Sideround",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_360view_doublebridge.vmdl",
+      "Title": "MedBridge2 360View DoubleBridge",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_midsectionbridge.vmdl",
+      "Title": "MedBridge2 MidSectionBridge",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_midsection_doublebridge.vmdl",
+      "Title": "MedBridge2 MidSection DoubleBridge",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/spacebuild/medbridge2_midsection_doublebridge2.vmdl",
+      "Title": "MedBridge2 MidSection DoubleBridge2",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

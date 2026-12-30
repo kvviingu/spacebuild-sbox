@@ -1,0 +1,145 @@
+{
+  "Title": "Station parts",
+  "Description": "",
+  "Icon": "view_in_ar",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/smallbridge.spawn",
+  "Order": 9,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Station parts",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/station_parts/sbbayaps.vmdl",
+      "Title": "SBbayAPs",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/station_parts/sbbaydps.vmdl",
+      "Title": "SBbayDPs",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/station_parts/sbbridgecomm.vmdl",
+      "Title": "SBbridgeComm",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/station_parts/sbbridgecommdw.vmdl",
+      "Title": "SBbridgeCommdw",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/station_parts/sbbridgecommelev.vmdl",
+      "Title": "SBbridgeCommelev",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/station_parts/sbbridgesphere.vmdl",
+      "Title": "SBbridgeSphere",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/station_parts/sbbridgevisor.vmdl",
+      "Title": "SBbridgeVisor",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/station_parts/sbbridgevisorb.vmdl",
+      "Title": "SBbridgeVisorB",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/station_parts/sbbridgevisorm.vmdl",
+      "Title": "SBbridgeVisorM",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/station_parts/sbbridgevisort.vmdl",
+      "Title": "SBbridgeVisorT",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/station_parts/sbdockcs.vmdl",
+      "Title": "SBdockCs",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/station_parts/sbhangarld.vmdl",
+      "Title": "SBhangarLd",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/station_parts/sbhangarlu.vmdl",
+      "Title": "SBhangarLu",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/station_parts/sbhangarlud.vmdl",
+      "Title": "SBhangarLud",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/station_parts/sbhangarlud2.vmdl",
+      "Title": "SBhangarLud2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/station_parts/sbhubl.vmdl",
+      "Title": "SBhubL",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/station_parts/sbhuble.vmdl",
+      "Title": "SBhubLe",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/station_parts/sbhubls.vmdl",
+      "Title": "SBhubLs",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/station_parts/sbhubs.vmdl",
+      "Title": "SBhubS",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/station_parts/sbrooml1.vmdl",
+      "Title": "SBroomL1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/station_parts/sbroomsgc.vmdl",
+      "Title": "SBroomSGC",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}
