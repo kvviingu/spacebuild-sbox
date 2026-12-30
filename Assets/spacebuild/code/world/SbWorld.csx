@@ -225,7 +225,7 @@ public sealed class SbWorld : Component
 		var trace = Scene.Trace.Ray( position + Vector3.Up * 8f, position - Vector3.Up * 512f )
 			.IgnoreGameObjectHierarchy( target ).WithoutTags( "water", "trigger", "player" ).Run();
 		if ( !trace.Hit || !trace.GameObject.IsValid() ) return null;
-		var root = trace.GameObject.Root;
+		var root = SbShip.PartOf( trace.GameObject );
 		return root.GetComponent<SbGravPlate>().IsValid() ? root : null;
 	}
 
@@ -262,7 +262,7 @@ public sealed class SbWorld : Component
 		var gravity = FindField( position, null, build ).Gravity;
 		if ( gravity > 0f ) return gravity;
 		if ( plating == null ) plating = PlatingUnder( position, root );
-		return plating != null && !build.Contains( plating ) ? 1f : 0f;
+		return plating != null && !build.Contains( plating.Root ) ? 1f : 0f;
 	}
 
 	void SetGravity( Rigidbody body, float gravity )
@@ -318,6 +318,12 @@ public sealed class SbWorld : Component
 		}
 	}
 
+	bool Burns( Vector3 position )
+	{
+		var field = FindField( position );
+		return field.IsStar && field.TemperatureAt( position, true ) > BurnTemperature;
+	}
+
 	void BurnObjects()
 	{
 		foreach ( var body in Scene.GetAllComponents<Rigidbody>().ToList() )
@@ -326,8 +332,14 @@ public sealed class SbWorld : Component
 			var root = body.GameObject.Root;
 			if ( root.Tags.Has( "player" ) || root.Tags.Has( "world" ) || root.GetComponentInChildren<Player>().IsValid() ) continue;
 
-			var field = FindField( body.WorldPosition );
-			if ( field.IsStar && field.TemperatureAt( body.WorldPosition, true ) > BurnTemperature ) root.Destroy();
+			// A ship made with the Parent tool burns part by part, like a welded one
+			var ship = root.GetComponent<SbShip>( true );
+			if ( ship.IsValid() )
+			{
+				foreach ( var part in ship.Parts() ) if ( Burns( part.WorldPosition ) ) part.GameObject.Destroy();
+				continue;
+			}
+			if ( Burns( body.WorldPosition ) ) root.Destroy();
 		}
 	}
 

@@ -19,7 +19,7 @@ store and move resources over networks you link up yourself.
 - Resource networks: nodes, links, valves and pumps
 - 219 spawn menu devices: generators, storage, network parts and life support (2 are developer-only)
 - Repair droids that fly out and fix a damaged ship, for a price
-- 7 tools: Resource Link, Smart Link, Auto Link, Gravity Plating, Device Repair, Part Assembler and Ship Doors
+- 8 tools: Resource Link, Smart Link, Auto Link, Gravity Plating, Device Repair, Part Assembler, Ship Doors and Parent
 - Ship parts from the Spacebuild Enhancement Pack that snap together, with 70 parts whose doors and hatches work
 - 4 maps
 

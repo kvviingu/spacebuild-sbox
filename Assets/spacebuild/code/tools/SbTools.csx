@@ -17,7 +17,7 @@ public static class SbToolHelpers
 		if ( !target.IsValid() ) return null;
 		var part = target.GetComponentInParent<SbPart>( true );
 		if ( part.IsValid() ) return part;
-		return target.Root.GetComponentInChildren<SbPart>( true );
+		return SbShip.PartOf( target ).GetComponentInChildren<SbPart>( true );
 	}
 
 	public static bool IsLinkable( GameObject target )
@@ -37,7 +37,7 @@ public static class SbToolHelpers
 		var chair = target.GetComponentInParent<BaseChair>( true );
 		if ( !chair.IsValid() ) return null;
 		var seat = chair.GameObject.AddComponent<SbSeat>();
-		chair.GameObject.Root.Network.Refresh();
+		SbShip.PartOf( chair.GameObject ).Network.Refresh();
 		return seat;
 	}
 
@@ -164,7 +164,7 @@ public static class SbToolHelpers
 
 	public static bool IsMine( GameObject target, Connection caller )
 	{
-		var ownable = target.Root.GetComponent<Ownable>( true );
+		var ownable = SbShip.PartOf( target ).GetComponent<Ownable>( true );
 		return !ownable.IsValid() || ownable.Owner == null || ownable.Owner == caller;
 	}
 }
@@ -506,7 +506,7 @@ public sealed class SbGravPlateTool : ToolMode
 		var input = add ? ToolInput.Primary : ToolInput.Secondary;
 		if ( !FireToolAction( input ) ) return;
 
-		var root = target.Root;
+		var root = SbShip.PartOf( target );
 		var plate = root.GetComponent<SbGravPlate>( true );
 		if ( add && !plate.IsValid() ) root.AddComponent<SbGravPlate>();
 		if ( !add && plate.IsValid() ) plate.Destroy();

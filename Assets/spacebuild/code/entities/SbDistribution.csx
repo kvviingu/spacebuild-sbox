@@ -96,7 +96,7 @@ public sealed class SbNode : SbDevice
 			NetId = last + 1;
 		}
 
-		var ownable = GameObject.Root.GetComponent<Ownable>( true );
+		var ownable = SbShip.PartOf( GameObject ).GetComponent<Ownable>( true );
 		var owner = ownable.IsValid() ? ownable.Owner : null;
 		var text = "Network " + NetId.ToString();
 		text += "\nOwner: " + (owner != null ? owner.DisplayName : "World");

@@ -36,6 +36,7 @@ The dev tree and terraformer only show with developer entities switched on.
 | The spawner tools | Sandbox's spawn menu |
 | SBEP: Part Assembler | Part Assembler |
 | SBEP: Door | Ship Doors |
+| Parenting tools from other addons | Parent |
 
 Wiremod inputs and outputs became Sandbox signals, with the same names where possible.
 
@@ -130,6 +131,17 @@ From the Spacebuild Enhancement Pack (SBEP). Credits are in `licenses/SBEP.md`.
 - The original's list has three more frames, the double-width large lifts. Their models don't exist, so they're left out.
 - Some special parts, such as lift shafts and engines, have a different outline from the hull they join. They touch, but their edges don't line up.
 - SBEP's moving lifts and docking clamps aren't ported. Lift shafts are parts with working doors only.
+
+## Parenting ships
+
+The Parent tool makes the parts of a ship into one physics object. It doesn't bend, and it takes much less physics work than many welds.
+
+- Left-click parents a part and everything welded to it, or the parts you picked with right-click. Reload unparents the ship, and the old welds come back. Undo takes off what that click added.
+- Parts keep their collision, devices, cables and doors. You can still remove, link or repair them one by one, and add more later.
+- Thrusters, hoverballs, wheels and balloons need a body of their own, so they stay welded to the ship instead.
+- If one of the parts is frozen, the whole ship is.
+- Duplicates and saves keep a ship parented.
+- In a star, only the parts that are inside it burn.
 
 ## Sounds
 

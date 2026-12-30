@@ -57,7 +57,7 @@ public sealed class SbAssemblerTool : ToolMode
 		if ( !_first.IsValid() ) _first = null;
 
 		var hit = TraceSelect();
-		_aimed = hit.IsValid() && SbPartPoints.For( hit.GameObject ) != null ? hit.GameObject.Root : null;
+		_aimed = hit.IsValid() && SbPartPoints.For( hit.GameObject ) != null ? SbShip.PartOf( hit.GameObject ) : null;
 		if ( Time.Now >= _nextSearch || Time.Now < _nextSearch - 1f ) FindNear();
 		FindPoint();
 		IsValidState = _over.IsValid();
@@ -77,7 +77,7 @@ public sealed class SbAssemblerTool : ToolMode
 		if ( !_first.IsValid() ) return;
 		foreach ( var renderer in Scene.GetAllComponents<ModelRenderer>() )
 		{
-			if ( renderer.GameObject.Parent != Scene || SbPartPoints.For( renderer.Model ) == null ) continue;
+			if ( SbShip.PartOf( renderer.GameObject ) != renderer.GameObject || SbPartPoints.For( renderer.Model ) == null ) continue;
 			if ( (renderer.WorldPosition - Player.EyeTransform.Position).Length < Reach ) _near.Add( renderer.GameObject );
 		}
 	}
@@ -184,7 +184,7 @@ public sealed class SbAssemblerTool : ToolMode
 		var target = Snap( from[_firstPoint], to[_overPoint], _over.WorldTransform, Turn );
 		var linked = new LinkedGameObjectBuilder();
 		linked.AddConnected( _first );
-		if ( linked.Objects.Contains( _over ) ) return;
+		if ( linked.Objects.Contains( _over.Root ) ) return;
 		foreach ( var part in linked.Objects )
 			DebugOverlay.GameObject( part, transform: target.ToWorld( _first.WorldTransform.ToLocal( part.WorldTransform ) ), color: Color.White.WithAlpha( 0.4f ) );
 	}
@@ -193,8 +193,8 @@ public sealed class SbAssemblerTool : ToolMode
 	void RequestAttach( GameObject moving, int movingPoint, GameObject still, int stillPoint, float turn, bool weld, bool noCollide, bool freeze )
 	{
 		if ( !moving.IsValid() || !still.IsValid() ) return;
-		moving = moving.Root;
-		still = still.Root;
+		moving = SbShip.PartOf( moving );
+		still = SbShip.PartOf( still );
 		if ( moving == still || !CanTarget( moving ) || !CanTarget( still ) ) return;
 
 		var from = SbPartPoints.For( moving );
@@ -202,11 +202,16 @@ public sealed class SbAssemblerTool : ToolMode
 		if ( from == null || to == null || movingPoint < 0 || stillPoint < 0 || movingPoint >= from.Count || stillPoint >= to.Count ) return;
 		if ( from[movingPoint].Shape != to[stillPoint].Shape ) return;
 		if ( (still.WorldPosition - Player.WorldPosition).Length > Reach * 2f ) return;
+		if ( SbShip.Of( moving ).IsValid() && SbShip.Of( moving ) == SbShip.Of( still ) )
+		{
+			SbToolHelpers.Tell( Player, "These parts move as one already.", true );
+			return;
+		}
 
 		var linked = new LinkedGameObjectBuilder();
 		linked.AddConnected( moving );
 		var target = Snap( from[movingPoint], to[stillPoint], still.WorldTransform, turn );
-		var joined = linked.Objects.Contains( still );
+		var joined = linked.Objects.Contains( still.Root );
 		if ( joined )
 		{
 			// Closing a loop: both are in the same ship already, so they can only be welded where they are
@@ -405,7 +410,7 @@ public sealed class SbAssembly : Component, Global.IUndoEvents
 	/// </summary>
 	public void Hold( GameObject part )
 	{
-		var body = part.GetComponent<Rigidbody>( true );
+		var body = SbShip.BodyOf( part );
 		if ( !body.IsValid() || !body.MotionEnabled ) return;
 		body.MotionEnabled = false;
 		_held.Add( body );
@@ -418,7 +423,7 @@ public sealed class SbAssembly : Component, Global.IUndoEvents
 		// The weld goes first, or it pulls the other part along
 		foreach ( var joint in GetComponents<Joint>( true ).ToList() ) joint.Destroy();
 		for ( var i = 0; i < _moved.Count; i++ )
-			if ( _moved[i].IsValid() ) SbAssemblerTool.Place( _moved[i], _places[i] );
+			if ( _moved[i].IsValid() && _moved[i].IsRoot ) SbAssemblerTool.Place( _moved[i], _places[i] );
 		foreach ( var body in _held )
 			if ( body.IsValid() ) body.MotionEnabled = true;
 		_moved.Clear();
@@ -458,7 +463,7 @@ public sealed class SbDoorTool : ToolMode
 	public override void OnControl()
 	{
 		var hit = TraceSelect();
-		_door = hit.IsValid() ? hit.GameObject.Root.GetComponent<SbDoor>( true ) : null;
+		_door = hit.IsValid() ? SbShip.PartOf( hit.GameObject ).GetComponent<SbDoor>( true ) : null;
 		IsValidState = _door.IsValid() || (hit.IsValid() && SbDoorFrames.For( hit.GameObject ) != null);
 		base.OnControl();
 	}
@@ -498,7 +503,7 @@ public sealed class SbDoorTool : ToolMode
 		if ( !target.IsValid() || !CanTarget( target ) || SbDoorFrames.For( target ) == null ) return;
 		if ( !FireToolAction( ToolInput.Primary ) ) return;
 
-		var root = target.Root;
+		var root = SbShip.PartOf( target );
 		var door = root.GetComponent<SbDoor>( true );
 		if ( door.IsValid() )
 		{
@@ -518,7 +523,7 @@ public sealed class SbDoorTool : ToolMode
 	void RequestStyle( GameObject target, int index )
 	{
 		if ( !target.IsValid() || !CanTarget( target ) ) return;
-		var door = target.Root.GetComponent<SbDoor>( true );
+		var door = SbShip.PartOf( target ).GetComponent<SbDoor>( true );
 		if ( !door.IsValid() || !FireToolAction( ToolInput.Secondary ) ) return;
 		door.NextStyle( index );
 		FirePostToolAction( ToolInput.Secondary );
@@ -528,10 +533,129 @@ public sealed class SbDoorTool : ToolMode
 	void RequestRemove( GameObject target )
 	{
 		if ( !target.IsValid() || !CanTarget( target ) ) return;
-		var door = target.Root.GetComponent<SbDoor>( true );
+		var door = SbShip.PartOf( target ).GetComponent<SbDoor>( true );
 		if ( !door.IsValid() || !FireToolAction( ToolInput.Reload ) ) return;
 		door.Destroy();
-		target.Root.Network.Refresh();
+		SbShip.PartOf( target ).Network.Refresh();
+		FirePostToolAction( ToolInput.Reload );
+	}
+}
+
+
+/// <summary>
+/// Makes welded or picked parts into one physics object, which is much lighter on the game than many welds.
+/// </summary>
+[Title( "Parent" ), Icon( "🚀" ), ClassName( "sb_parent" ), Group( "Spacebuild" )]
+public sealed class SbParentTool : ToolMode
+{
+	readonly List<GameObject> _picked = new List<GameObject>();
+	GameObject _aimed;
+
+	public override string Description => "Make the parts of a ship move as one";
+
+	protected override void OnStart()
+	{
+		base.OnStart();
+		RegisterAction( ToolInput.Primary, () => _picked.Count > 0 ? "Parent " + _picked.Count.ToString() + " picked parts" : "Parent this and everything welded to it", OnParent );
+		RegisterAction( ToolInput.Secondary, () => _picked.Contains( _aimed ) ? "Unpick this part" : "Pick a part", OnPick );
+		RegisterAction( ToolInput.Reload, () => _picked.Count > 0 ? "Forget picked" : "Unparent this ship", OnReload );
+	}
+
+	protected override void OnDisabled()
+	{
+		base.OnDisabled();
+		_picked.Clear();
+	}
+
+	public override void OnControl()
+	{
+		var hit = TraceSelect();
+		_aimed = hit.IsValid() && !hit.IsWorld && !hit.IsPlayer ? SbShip.PartOf( hit.GameObject ) : null;
+		IsValidState = _aimed.IsValid();
+		base.OnControl();
+
+		_picked.RemoveAll( x => !x.IsValid() );
+		foreach ( var part in _picked ) DebugOverlay.Box( part.GetBounds(), Color.Cyan );
+		var ship = SbShip.Of( _aimed );
+		if ( ship.IsValid() ) DebugOverlay.Box( ship.GameObject.GetBounds(), Color.Green );
+	}
+
+	void OnPick()
+	{
+		if ( !_aimed.IsValid() ) return;
+		if ( !_picked.Remove( _aimed ) ) _picked.Add( _aimed );
+		ShootEffects( TraceSelect() );
+	}
+
+	void OnParent()
+	{
+		if ( _picked.Count == 0 && !_aimed.IsValid() ) return;
+		var hit = TraceSelect();
+		RequestParent( new List<GameObject>( _picked ), _aimed );
+		_picked.Clear();
+		if ( hit.IsValid() ) ShootEffects( hit );
+	}
+
+	void OnReload()
+	{
+		if ( _picked.Count > 0 )
+		{
+			_picked.Clear();
+			return;
+		}
+		if ( !SbShip.Of( _aimed ).IsValid() ) return;
+		RequestSplit( _aimed );
+		ShootEffects( TraceSelect() );
+	}
+
+	[Rpc.Host( NetFlags.OwnerOnly )]
+	void RequestParent( List<GameObject> picked, GameObject target )
+	{
+		var wanted = new List<GameObject>();
+		if ( picked != null && picked.Count > 0 )
+			foreach ( var part in picked ) wanted.Add( SbShip.PartOf( part ) );
+		else if ( target.IsValid() )
+			wanted = SbShip.Welded( target );
+
+		wanted = wanted.Where( x => x.IsValid() ).Distinct().ToList();
+		foreach ( var part in wanted )
+		{
+			if ( CanTarget( part ) ) continue;
+			SbToolHelpers.Tell( Player, "One of these parts is someone else's.", true );
+			return;
+		}
+
+		// Adding to a ship keeps that ship, so picking one of its parts is enough
+		var ship = wanted.Select( x => SbShip.Of( x ) ).FirstOrDefault( x => x.IsValid() );
+		if ( ship.IsValid() && !CanTarget( ship.GameObject ) ) return;
+		var joining = wanted.Where( x => SbShip.CanJoin( x ) && (!ship.IsValid() || SbShip.Of( x ) != ship) ).ToList();
+		var skipped = wanted.Count( x => !SbShip.CanJoin( x ) );
+		if ( joining.Count < (ship.IsValid() ? 1 : 2) )
+		{
+			SbToolHelpers.Tell( Player, ship.IsValid() ? "Everything welded to this ship is part of it already." : "Weld parts together first, or right-click them to pick them.", true );
+			return;
+		}
+		if ( !FireToolAction( ToolInput.Primary ) ) return;
+
+		ship = SbShip.Join( joining, ship, Player.Network.Owner );
+		if ( !ship.IsValid() ) return;
+		AddUndoObject( SbShipStep.Make( ship, joining ), "Parent" );
+		Track( ship.GameObject );
+
+		var message = ship.Parts().Count.ToString() + " parts move as one now";
+		if ( skipped > 0 ) message += ", " + skipped.ToString() + " stayed welded: thrusters, wheels and the like need their own body";
+		SbToolHelpers.Tell( Player, message, false );
+		FirePostToolAction( ToolInput.Primary );
+	}
+
+	[Rpc.Host( NetFlags.OwnerOnly )]
+	void RequestSplit( GameObject target )
+	{
+		var ship = SbShip.Of( target );
+		if ( !ship.IsValid() || !CanTarget( target ) || !CanTarget( ship.GameObject ) ) return;
+		if ( !FireToolAction( ToolInput.Reload ) ) return;
+		ship.Split( null );
+		SbToolHelpers.Tell( Player, "Every part moves on its own again. Old welds are back.", false );
 		FirePostToolAction( ToolInput.Reload );
 	}
 }

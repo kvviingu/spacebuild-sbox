@@ -105,8 +105,8 @@ public class SbDevice : SbPart, Component.IPressable
 		get
 		{
 			var body = GetComponent<Rigidbody>();
-			if ( !body.IsValid() ) return World.WaterLevel( WorldPosition, 32f );
-			var bounds = body.GetWorldBounds();
+			if ( !body.IsValid() && !SbShip.Of( GameObject ).IsValid() ) return World.WaterLevel( WorldPosition, 32f );
+			var bounds = body.IsValid() ? body.GetWorldBounds() : GameObject.GetBounds();
 			return World.WaterLevel( bounds.Center.WithZ( bounds.Mins.z ), bounds.Size.z );
 		}
 	}

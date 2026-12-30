@@ -70,7 +70,7 @@ public static class SbPartPoints
 	/// <summary>
 	/// What a ship part or door frame looks like: its own renderer, not one of a door in it.
 	/// </summary>
-	public static ModelRenderer RendererOf( GameObject target ) => target.IsValid() ? target.Root.GetComponent<ModelRenderer>( true ) : null;
+	public static ModelRenderer RendererOf( GameObject target ) => target.IsValid() ? SbShip.PartOf( target ).GetComponent<ModelRenderer>( true ) : null;
 
 	public static List<SbPartPoint> For( GameObject target )
 	{
