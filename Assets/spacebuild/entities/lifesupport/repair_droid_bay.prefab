@@ -1,0 +1,77 @@
+{
+ "RootObject": {
+  "__guid": "47751cc6-9d4f-4dce-82a3-1aae3bd274e6",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Repair Droid Bay",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbDroidBay",
+    "__guid": "51184e22-79e8-4cc7-8d9e-f858e3bf3134",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Repair Droid Bay",
+    "Volume": 4084
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "69277f1c-4155-426c-9729-58e04fc2143e",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/ce_ls3additional/resource_cache/resource_cache_small.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "ab250c50-8f83-44e5-ac4b-e0ea9bcc14d3",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/ce_ls3additional/resource_cache/resource_cache_small.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "1d863aae-ddf4-4b1d-b107-5f1d2391d8b6",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

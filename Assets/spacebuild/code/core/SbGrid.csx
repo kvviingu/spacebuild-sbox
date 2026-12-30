@@ -18,6 +18,7 @@ public static class SbRes
 	public const string Steam = "steam";
 	public const string LiquidNitrogen = "liquid nitrogen";
 	public const string HotLiquidNitrogen = "hot liquid nitrogen";
+	public const string RepairParts = "repair parts";
 
 	/// <summary>
 	/// The name to show players.

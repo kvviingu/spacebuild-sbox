@@ -17,7 +17,8 @@ store and move resources over networks you link up yourself.
 
 - Planets and stars, vacuum and spacesuits
 - Resource networks: nodes, links, valves and pumps
-- 218 spawn menu devices: generators, storage, network parts and life support (2 are developer-only)
+- 219 spawn menu devices: generators, storage, network parts and life support (2 are developer-only)
+- Repair droids that fly out and fix a damaged ship, for a price
 - 5 tools: Resource Link, Smart Link, Auto Link, Gravity Plating and Device Repair
 - 4 maps
 
@@ -69,8 +70,14 @@ so include the console output, especially warnings that mention `csx`.
 
 ## Credits and licences
 
-Spacebuild was made by the Spacebuild Development Team; contributors are listed in [NOTICE](NOTICE).
-This is a modified version.
+This is a modified version of [Spacebuild 3](https://github.com/spacebuild/spacebuild) for Garry's Mod, made by the
+Spacebuild Development Team. The ideas, devices, maps, models and most of the rules are theirs. Thank you!
+
+- [SnakeSVx](https://github.com/SnakeSVx) did most of the work on GitHub, and published the [model sources](https://github.com/spacebuild/asset_source_archive) this port uses.
+- On GitHub: [generalwrex](https://github.com/generalwrex), [X-Coder](https://github.com/X-Coder), [CaveeJohnson](https://github.com/CaveeJohnson), [copperwarrior](https://github.com/copperwarrior), [tjohnman](https://github.com/tjohnman), [nirahiel](https://github.com/nirahiel), [thrimbor](https://github.com/thrimbor), [The17thDoctor](https://github.com/The17thDoctor), [DataSchmuck](https://github.com/DataSchmuck), [Dracyr](https://github.com/Dracyr), [NovaAstral](https://github.com/NovaAstral), [ApertureDevelopment](https://github.com/ApertureDevelopment), [natrim](https://github.com/natrim), [SwadicalRag](https://github.com/SwadicalRag), [RevoluPowered](https://github.com/RevoluPowered), [LoRAWN](https://github.com/LoRAWN), [hopkinskong](https://github.com/hopkinskong), [ZombieFriend](https://github.com/ZombieFriend), [DavidRalphsky](https://github.com/DavidRalphsky).
+- Many more people worked on it, on code, models, maps and sounds. The team's own list is in [NOTICE](NOTICE).
+
+Did you work on Spacebuild and are missing here? Open an [issue](https://github.com/kvviingu/spacebuild-sbox/issues) and you'll be added.
 
 - Code, maps and sounds: Apache 2.0 ([LICENSE](LICENSE), [NOTICE](NOTICE))
 - Models and textures: MIT, from github.com/spacebuild/asset_source_archive ([licenses/](licenses/))

@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/lifesupport/repair_droid_bay.prefab",
+ "Title": "Repair Droid Bay",
+ "Description": "Sends out droids to repair the ship. Needs a lot of energy, plus carbon dioxide and hydrogen for repair parts.",
+ "Category": "Spacebuild Life Support",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

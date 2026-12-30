@@ -1,0 +1,13 @@
+// The repair droid's shell, tinted per part
+
+Layer0
+{
+	shader "shaders/complex.shader"
+
+	g_vColorTint "[1.000000 1.000000 1.000000 0.000000]"
+	TextureColor "[1.000000 1.000000 1.000000 0.000000]"
+	TextureNormal "[0.501961 0.501961 1.000000 0.000000]"
+	TextureAmbientOcclusion "[1.000000 1.000000 1.000000 0.000000]"
+	TextureRoughness "[0.4 0.4 0.4 0]"
+	g_flMetalness "0.3"
+}

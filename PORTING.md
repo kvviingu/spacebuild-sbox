@@ -91,6 +91,17 @@ A cable that a damaged node can't hold goes dark and comes back after the repair
 
 `SbRules` in each map has `DamageStages` (off is how Spacebuild 3 did it) and `DamageSeverity` (0 to 2).
 
+## Repair droids
+
+New in this port. The Repair Droid Bay sends out 1 to 3 droids to repair damaged devices within 2000 units, on its network or attached to the same ship. Fires and critical devices go first. Plants are left alone.
+
+- It makes repair parts, one a second, each from 400 energy, 10 carbon dioxide and 10 hydrogen. It holds 60 and keeps 1000 energy free for everything else.
+- Each droid uses 20 energy a second waiting and 100 more flying. Repairing takes 100 a second plus 10 energy and 0.05 parts per point of health.
+- Without parts or energy they fly home. The bay switches off when it can't even keep them waiting.
+- A burning or critical device can destroy a droid. A new one takes 20 parts and 2000 energy.
+- Droids fly around walls. If they find no way in for 15 seconds, they go straight through.
+- Signals: On in, and On, Droids Out, Repair Parts and Damaged Devices out.
+
 ## Planets
 
 New in this port. Planets have haze and clouds you can fly through, drawn by `shaders/atmosphere.shader`. The colour comes from the planet's gases: blue for nitrogen and oxygen, orange for carbon dioxide, violet for hydrogen. A thicker `Atmosphere` gives thicker haze.

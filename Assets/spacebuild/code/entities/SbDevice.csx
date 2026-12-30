@@ -261,10 +261,13 @@ public class SbDevice : SbPart, Component.IPressable
 		else Repair();
 	}
 
-	void UpdateRepair()
+	/// <summary>
+	/// Give back some health. Host only.
+	/// </summary>
+	public void RepairBy( float amount )
 	{
-		if ( !_repairing || !Networking.IsHost || Health <= 0f ) return;
-		var health = Health + MaxHealth / RepairSeconds * Time.Delta;
+		if ( _exploded || Health <= 0f || Health >= MaxHealth ) return;
+		var health = Health + amount;
 		if ( health >= MaxHealth )
 		{
 			Repair();
@@ -272,6 +275,11 @@ public class SbDevice : SbPart, Component.IPressable
 		}
 		Health = health;
 		UpdateStage();
+	}
+
+	void UpdateRepair()
+	{
+		if ( _repairing && Networking.IsHost ) RepairBy( MaxHealth / RepairSeconds * Time.Delta );
 	}
 
 	void UpdateStage()
@@ -543,7 +551,7 @@ public sealed class SbDamageEffects
 		SbSounds.Play( SbSounds.Spark, spot );
 	}
 
-	static GameObject Spawn( SbDevice device, string prefab, Vector3 position )
+	public static GameObject Spawn( SbDevice device, string prefab, Vector3 position )
 	{
 		var source = GameObject.GetPrefab( prefab );
 		if ( !source.IsValid() ) return null;
