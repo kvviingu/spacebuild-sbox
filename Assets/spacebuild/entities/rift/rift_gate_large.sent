@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/rift/rift_gate_large.prefab",
+ "Title": "Large Rift Gate",
+ "Description": "Big enough for ships. Uses four times the energy of a small one.",
+ "Category": "Spacebuild Rift",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

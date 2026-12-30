@@ -1,0 +1,77 @@
+{
+ "RootObject": {
+  "__guid": "1951f596-db9d-543a-b785-5c165330bdaf",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Rift Condenser",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbRiftCondenser",
+    "__guid": "f7a35eba-927c-58e2-867d-60c0f7a62cb1",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Rift Condenser",
+    "Volume": 4084
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "f4cf0c4b-4614-5da4-aae5-6c5e7d242cb6",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/rift/rift_condenser.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "06562694-c13d-592a-93db-9e1ebcfa4ee1",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/rift/rift_condenser.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "6310476d-8575-5b48-b944-463baf44d400",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

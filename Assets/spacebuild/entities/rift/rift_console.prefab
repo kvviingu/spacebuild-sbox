@@ -1,0 +1,96 @@
+{
+ "RootObject": {
+  "__guid": "d5b96a28-4726-55ed-8aab-cb34084fa58a",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Rift Console",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbRiftConsole",
+    "__guid": "43581480-3126-58c7-b8b8-6931c50eb6c9",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Rift Console",
+    "Volume": 4084
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "73903099-1843-5687-8215-8e456739a951",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/rift/rift_console.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "531082ef-8ece-568b-962e-e870e3bfb3b4",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/rift/rift_console.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "332448a8-2848-54eb-8ce3-5be910163afb",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [
+   {
+    "__guid": "b11d7f90-5b08-572b-b4b2-f1a34d4db382",
+    "__version": 2,
+    "Flags": 0,
+    "Name": "screen",
+    "Position": "2.2294,0.0000,44.3277",
+    "Rotation": "0.300706,0.000000,0.953717,0.000000",
+    "Scale": "1,1,1",
+    "Tags": "",
+    "Enabled": true,
+    "NetworkMode": 2,
+    "NetworkFlags": 0,
+    "NetworkOrphaned": 0,
+    "NetworkTransmit": true,
+    "OwnerTransfer": 1,
+    "Components": [],
+    "Children": []
+   }
+  ],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

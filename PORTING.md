@@ -186,6 +186,21 @@ Flies the ship it's on, parented or welded, without thrusters. It works like SBE
 - Settings: top speed, 200 km/h unless you change it, turn speed and mouse steering.
 - The gyropod's aim mode, freeze input and wireless version aren't ported.
 
+## Rift Gates
+
+New in this port, with their own design, models and shader. They're in the spawn menu under Spacebuild Rift.
+
+- A Rift Gate opens a way to any other Rift Gate on the map. Players, props and ships go through in both directions, and keep their speed. What goes in at the front comes out at the front.
+- The small gate is for players and props. The Large Rift Gate is six times the size, for ships, parented or welded. A ship goes as a whole when its middle passes the light. Something too big for the gate on the other side isn't let through.
+- Frozen things don't travel, and neither does anything attached to them.
+- Opening takes 4 seconds and costs 400 energy plus 0.04 for every unit of distance. Keeping it open costs 20 a second. A large gate costs four times as much. The gate that opens the way pays, and it closes when its network runs out.
+- It closes by itself after 45 seconds, or what you set. Use on either gate closes it too.
+- Gates name themselves after the planet they're on. You can change the name, or lock a gate so others can't find it.
+- The Rift Console works the nearest gate within 2500 units. Look at a line and press Use to open the way there, or on the top lines to close it.
+- The Rift Condenser holds 40,000 energy. The Void Tap makes 150 energy a second in space, and less the more air there is.
+- A worn gate costs 15% more, a damaged one 40% and a critical one 80%, and that one can also drop out.
+- Signals: Open and Destination in, where Destination is the number in the console's list and 0 is the last gate used. Open, Charging, Incoming and Travelers out.
+
 ## Sounds
 
 The machine, reactor and regulator loops, the leak and the pump beeps are the original addon's files. Click, warning, snap, spark and fire use sounds that come with s&box. Ship doors use s&box sounds and the addon's pump sound, because SBEP's were Valve's.

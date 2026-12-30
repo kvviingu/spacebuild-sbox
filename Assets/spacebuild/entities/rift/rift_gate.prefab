@@ -1,0 +1,78 @@
+{
+ "RootObject": {
+  "__guid": "3f883a5c-96c9-5810-bad6-7d80fcf900eb",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Rift Gate",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbRiftGate",
+    "__guid": "3d81a013-667d-5d0f-ba9d-9b1400909c27",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Rift Gate",
+    "Volume": 4084,
+    "Size": 1
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "a0048504-506a-5d0e-a4db-9732271608d0",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/rift/rift_gate.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "d221e655-ac96-59fc-9527-f11bd06dab54",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/rift/rift_gate.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "11cc727d-a538-53eb-b19c-4caad6a5cb6b",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

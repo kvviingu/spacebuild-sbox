@@ -1,0 +1,6 @@
+// The sheet of light in an open Rift Gate. The gate fills in the numbers.
+
+Layer0
+{
+	shader "spacebuild/shaders/rift.shader"
+}

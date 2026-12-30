@@ -202,4 +202,8 @@ public static class SbSounds
 	public const string DoorKnock = "spacebuild/sounds/door_knock.sound";
 	public const string DoorEnd = "spacebuild/sounds/door_end.sound";
 	public const string DoorField = "spacebuild/sounds/door_field.sound";
+	public const string RiftCharge = "spacebuild/sounds/rift_charge.sound";
+	public const string RiftOpen = "spacebuild/sounds/rift_open.sound";
+	public const string RiftClose = "spacebuild/sounds/rift_close.sound";
+	public const string RiftTravel = "spacebuild/sounds/rift_travel.sound";
 }

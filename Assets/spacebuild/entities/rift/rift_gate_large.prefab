@@ -1,0 +1,78 @@
+{
+ "RootObject": {
+  "__guid": "4107fc79-2928-5c32-9c70-907425a959f6",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Large Rift Gate",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbRiftGate",
+    "__guid": "e47704ac-2402-5c77-a842-b3759d89a60f",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Large Rift Gate",
+    "Volume": 4084,
+    "Size": 6
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "4c6ad6d8-e040-5b8b-bfc0-9b9744cdbcf6",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/rift/rift_gate_large.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "2001382f-5c15-59ae-9ac2-63529297f42b",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/rift/rift_gate_large.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "15501ad8-d183-56c2-9b6b-ca1af75d5687",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   }
+  ],
+  "Children": [],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

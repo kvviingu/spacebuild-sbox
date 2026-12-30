@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/rift/void_tap.prefab",
+ "Title": "Void Tap",
+ "Description": "Makes energy from empty space. Works best where there is no air.",
+ "Category": "Spacebuild Rift",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

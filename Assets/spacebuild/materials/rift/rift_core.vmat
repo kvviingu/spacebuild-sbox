@@ -1,0 +1,17 @@
+// Glowing cores of the rift devices
+
+Layer0
+{
+	shader "shaders/complex.shader"
+
+	F_SELF_ILLUM 1
+	g_vColorTint "[1.000000 1.000000 1.000000 0.000000]"
+	TextureColor "[0.420000 0.160000 0.950000 0.000000]"
+	TextureNormal "[0.501961 0.501961 1.000000 0.000000]"
+	TextureAmbientOcclusion "[1.000000 1.000000 1.000000 0.000000]"
+	TextureRoughness "[1.000000 1.000000 1.000000 0.000000]"
+	g_flMetalness "0.000"
+	TextureSelfIllumMask "[1.000000 1.000000 1.000000 0.000000]"
+	g_flSelfIllumAlbedoFactor "1.000"
+	g_flSelfIllumScale "2.200"
+}

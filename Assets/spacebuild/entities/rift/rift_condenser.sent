@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/rift/rift_condenser.prefab",
+ "Title": "Rift Condenser",
+ "Description": "Stores a lot of energy, enough to open a large gate many times.",
+ "Category": "Spacebuild Rift",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

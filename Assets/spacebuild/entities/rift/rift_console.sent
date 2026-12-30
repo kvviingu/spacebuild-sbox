@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/rift/rift_console.prefab",
+ "Title": "Rift Console",
+ "Description": "Shows every Rift Gate you can reach and opens the nearest gate to the one you pick.",
+ "Category": "Spacebuild Rift",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

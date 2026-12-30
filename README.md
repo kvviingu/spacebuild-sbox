@@ -17,8 +17,9 @@ store and move resources over networks you link up yourself.
 
 - Planets and stars, vacuum and spacesuits
 - Resource networks: nodes, links, valves and pumps
-- 220 spawn menu devices: generators, storage, network parts and life support (2 are developer-only)
+- 225 spawn menu devices: generators, storage, network parts and life support (2 are developer-only)
 - A pilot seat that flies a ship without thrusters, with flight instruments
+- Rift Gates that open a way to each other for players, props and whole ships, also between planets
 - Repair droids that fly out and fix a damaged ship, for a price
 - 8 tools: Resource Link, Smart Link, Auto Link, Gravity Plating, Device Repair, Part Assembler, Ship Doors and Parent
 - Ship parts from the Spacebuild Enhancement Pack that snap together, with 70 parts whose doors and hatches work
@@ -84,3 +85,4 @@ Did you work on Spacebuild and are missing here? Open an [issue](https://github.
 
 - Code, maps and sounds: Apache 2.0 ([LICENSE](LICENSE), [NOTICE](NOTICE))
 - Models and textures: MIT, from github.com/spacebuild/asset_source_archive ([licenses/](licenses/))
+- The Rift devices are new in this port, models and shader included: Apache 2.0

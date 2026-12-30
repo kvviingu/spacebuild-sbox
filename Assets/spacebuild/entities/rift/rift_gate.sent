@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/rift/rift_gate.prefab",
+ "Title": "Rift Gate",
+ "Description": "Opens a way to another Rift Gate for players and props. Needs energy. Pick where to with a Rift Console.",
+ "Category": "Spacebuild Rift",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}
