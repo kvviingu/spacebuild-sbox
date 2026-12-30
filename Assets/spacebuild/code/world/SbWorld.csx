@@ -330,15 +330,16 @@ public sealed class SbWorld : Component
 		{
 			if ( !body.IsValid() ) continue;
 			var root = body.GameObject.Root;
-			if ( root.Tags.Has( "player" ) || root.Tags.Has( "world" ) || root.GetComponentInChildren<Player>().IsValid() ) continue;
 
 			// A ship made with the Parent tool burns part by part, like a welded one
 			var ship = root.GetComponent<SbShip>( true );
 			if ( ship.IsValid() )
 			{
-				foreach ( var part in ship.Parts() ) if ( Burns( part.WorldPosition ) ) part.GameObject.Destroy();
+				foreach ( var part in ship.Parts() )
+					if ( Burns( part.WorldPosition ) && !part.GetComponentInChildren<Player>().IsValid() ) part.GameObject.Destroy();
 				continue;
 			}
+			if ( root.Tags.Has( "player" ) || root.Tags.Has( "world" ) || root.GetComponentInChildren<Player>().IsValid() ) continue;
 			if ( Burns( body.WorldPosition ) ) root.Destroy();
 		}
 	}

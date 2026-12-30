@@ -53,6 +53,11 @@ public sealed class SbShip : Component
 	}
 
 	/// <summary>
+	/// Whether this belongs to a player, who hangs under the seat they're in.
+	/// </summary>
+	public static bool IsPlayers( Component component ) => component.GetComponentInParent<Player>( true ).IsValid();
+
+	/// <summary>
 	/// Whether something can be part of a ship. Things that push or steer their own body can't, they'd stop working.
 	/// </summary>
 	public static bool CanJoin( GameObject part )
@@ -61,7 +66,8 @@ public sealed class SbShip : Component
 		if ( part.GetComponent<SbShip>( true ).IsValid() ) return false;
 		if ( part.GetComponent<SbShipPart>( true ).IsValid() ) return true;
 
-		var bodies = part.GetComponentsInChildren<Rigidbody>( true ).ToList();
+		// Someone sitting in a seat has a body too
+		var bodies = part.GetComponentsInChildren<Rigidbody>( true ).Where( x => !IsPlayers( x ) ).ToList();
 		if ( bodies.Count != 1 || bodies[0].GameObject != part ) return false;
 		if ( part.GetComponentInChildren<ThrusterEntity>( true ).IsValid() || part.GetComponentInChildren<HoverballEntity>( true ).IsValid() ) return false;
 		if ( part.GetComponentInChildren<WheelEntity>( true ).IsValid() || part.GetComponentInChildren<BalloonEntity>( true ).IsValid() ) return false;
@@ -445,7 +451,7 @@ public sealed class SbShipPart : Component
 	{
 		foreach ( var collider in GetComponentsInChildren<Collider>( true ).ToList() )
 		{
-			if ( !collider.Enabled ) continue;
+			if ( !collider.Enabled || SbShip.IsPlayers( collider ) ) continue;
 			collider.Enabled = false;
 			collider.Enabled = true;
 		}
@@ -463,7 +469,7 @@ public sealed class SbShipPart : Component
 		if ( !ship.IsValid() || !ship.Body.IsValid() ) return;
 		foreach ( var collider in GetComponentsInChildren<Collider>( true ) )
 		{
-			if ( !collider.Active || collider.Rigidbody.IsValid() ) continue;
+			if ( !collider.Active || collider.Rigidbody.IsValid() || SbShip.IsPlayers( collider ) ) continue;
 			_tries++;
 			Reattach();
 			return;
