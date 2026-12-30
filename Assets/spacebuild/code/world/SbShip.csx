@@ -3,7 +3,7 @@
 /// this one, so its collision, devices and cables keep working, but only this one has a physics body.
 /// </summary>
 [Hide]
-public sealed class SbShip : Component
+public sealed class SbShip : Component, Global.IExplosionEvents
 {
 	/// <summary>
 	/// Joints between parts of this ship. They're off, as nothing can move between them, and come back when it's split.
@@ -271,6 +271,71 @@ public sealed class SbShip : Component
 		if ( target.IsValid() && target.Network.Active ) target.Network.Refresh();
 	}
 
+	// ------------------------------------------------------------------ damage
+
+	// Weapons look for something to hurt on the object with the body. That's the ship, so it takes the hit and passes it
+	// on to the part. A Prop does that for scripts, see SbDevice. It only calls back while its health is above 0.
+	const float RelayHealth = 1000000f;
+
+	Prop _relay;
+
+	void AddDamageRelay()
+	{
+		if ( _relay.IsValid() ) return;
+		_relay = AddComponent<Prop>();
+		_relay.Flags |= ComponentFlags.NotSaved | ComponentFlags.NotNetworked | ComponentFlags.NotCloned;
+		_relay.Health = RelayHealth;
+		_relay.OnPropTakeDamage = OnRelayDamage;
+	}
+
+	void OnRelayDamage( DamageInfo damage )
+	{
+		if ( !Networking.IsHost || !_relay.IsValid() ) return;
+		_relay.Health = RelayHealth;
+		// Blasts reach more than one part, OnExploded does those
+		if ( damage.Tags != null && damage.Tags.Contains( DamageTags.Explosion ) ) return;
+
+		var shape = damage.Shape;
+		var hit = shape.IsValid() && shape.Collider is Collider collider && collider.IsValid() ? PartOf( collider.GameObject ) : null;
+		if ( !hit.IsValid() || hit == GameObject )
+		{
+			if ( damage.Position == Vector3.Zero ) return;
+			hit = Parts().OrderBy( x => (x.GameObject.GetBounds().ClosestPoint( damage.Position ) - damage.Position).Length ).Select( x => x.GameObject ).FirstOrDefault();
+		}
+		if ( hit.IsValid() ) Hurt( hit, damage );
+	}
+
+	static void Hurt( GameObject part, DamageInfo damage )
+	{
+		foreach ( var target in part.GetComponentsInChildren<Component.IDamageable>().ToList() )
+			if ( target is Component component && component.IsValid() && !IsPlayers( component ) ) target.OnDamage( damage );
+	}
+
+	void Global.IExplosionEvents.OnExploded( ExplosionEvent e, GameObject explosion )
+	{
+		if ( !Networking.IsHost || e.Damage <= 0f || e.Radius <= 0f ) return;
+
+		// Find everything it reaches first, as parts that blow up don't cover the others any more
+		var hurt = new List<KeyValuePair<GameObject, float>>();
+		foreach ( var part in Parts() )
+		{
+			if ( part.GameObject == e.Source ) continue;
+			var center = part.GameObject.GetBounds().Center;
+			var share = 1f - (center - e.Position).Length / e.Radius;
+			if ( share <= 0f ) continue;
+			var trace = Scene.Trace.Ray( e.Position, center ).WithoutTags( "player", "trigger", "projectile" ).Run();
+			if ( trace.Hit && trace.Collider.IsValid() && PartOf( trace.Collider.GameObject ) != part.GameObject ) continue;
+			hurt.Add( new KeyValuePair<GameObject, float>( part.GameObject, share ) );
+		}
+		foreach ( var pair in hurt )
+		{
+			if ( !pair.Key.IsValid() || pair.Key.IsDestroyed ) continue;
+			var damage = new DamageInfo( e.Damage * pair.Value, e.Attacker.IsValid() ? e.Attacker : explosion, null ) { Origin = e.Position, Position = pair.Key.GetBounds().Center };
+			damage.Tags.Add( DamageTags.Explosion );
+			Hurt( pair.Key, damage );
+		}
+	}
+
 	// ------------------------------------------------------------------ host
 
 	/// <summary>
@@ -298,6 +363,7 @@ public sealed class SbShip : Component
 		}
 		Weigh();
 		Rest();
+		AddDamageRelay();
 	}
 
 	/// <summary>

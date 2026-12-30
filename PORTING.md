@@ -142,6 +142,7 @@ The Parent tool makes the parts of a ship into one physics object. It doesn't be
 - Thrusters, hoverballs, wheels and balloons need a body of their own, so they stay welded to the ship instead.
 - If one of the parts is frozen, the whole ship is.
 - Duplicates and saves keep a ship parented.
+- Bullets and blasts hurt the parts they reach, like on a welded ship.
 - In a star, only the parts that are inside it burn.
 
 ## Wiring and Expression 2
@@ -200,6 +201,27 @@ New in this port, with their own design, models and shader. They're in the spawn
 - The Rift Condenser holds 40,000 energy. The Void Tap makes 150 energy a second in space, and less the more air there is.
 - A worn gate costs 15% more, a damaged one 40% and a critical one 80%, and that one can also drop out.
 - Signals: Open and Destination in, where Destination is the number in the console's list and 0 is the last gate used. Open, Charging, Incoming and Travelers out.
+
+## Fold Pads
+
+New in this port. They're in the spawn menu under Spacebuild Rift.
+
+- A Fold Pad swaps what stands on it with what stands on another pad within 10,000 units. Pick the pad on its screen, or press Use on the pad itself for the last one.
+- Players and props go if all of them is between the leaves. Something wider, frozen, or attached to something outside stays.
+- A pad can be part of a flying ship. What arrives moves along with it.
+- A swap costs 40 energy plus 0.02 for every unit of distance. The pad you use pays.
+- Signals: Fold and Destination in, Folding and Occupied out.
+
+## Ship Shields
+
+New in this port. Weld or parent a Ship Shield to a ship and link it to energy. The shell fits itself around everything attached.
+
+- It takes damage that comes from outside for every player, device and prop inside. Damage from inside, falling and a lack of air go through.
+- It throws back props that fly in faster than 300 units a second, and rockets burst on it. Slower things and players go through. Bullets that hurt nothing aren't stopped, because the shell isn't solid.
+- It holds 1000 damage and gets 25 back a second for 50 energy, but not in the 3 seconds after a hit. A blast counts once, however many devices it reaches. When it breaks it's gone for 12 seconds.
+- Keeping it up costs 10 energy a second, and more for a bigger ship.
+- A worn shield holds 10% less, a damaged one 40% and a critical one 70%, and that one also flickers.
+- Signals: On in. Up, Strength (in percent) and Hit (damage in the last second) out.
 
 ## Sounds
 
