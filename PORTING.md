@@ -20,6 +20,7 @@
 | `other_*` | `SbSuitDispenser`, `SbLamp`, `SbProbe`, `SbScreen` |
 | `nature_plant`, `nature_dev_tree` | `SbPlant`, `SbDevTree` |
 | SBEP: `sbep_base_door`, `sbep_base_door_controller` | `SbDoor` |
+| SBEP: `gyropod_advanced` | `SbPilotSeat` |
 
 All 215 menu entries are here, plus the two recyclers and the hot nitrogen tank, which the old menu left out.
 The dev tree and terraformer only show with developer entities switched on.
@@ -142,6 +143,22 @@ The Parent tool makes the parts of a ship into one physics object. It doesn't be
 - If one of the parts is frozen, the whole ship is.
 - Duplicates and saves keep a ship parented.
 - In a star, only the parts that are inside it burn.
+
+## Pilot Seat
+
+Flies the ship it's on, parented or welded, without thrusters. It works like SBEP's advanced gyropod with a seat linked to it. It's in the spawn menu under Spacebuild Life Support.
+
+- Link it to a node with a battery. It switches on when you sit down, and gives you air from the network.
+- W and S fly forward and back, A and D sideways, Space and Ctrl up and down. Let go and the ship stops and holds its place, also against gravity.
+- The ship turns towards where you look. Hold Alt to look around. With Mouse Steering off, A and D turn the ship.
+- Shift with A or D rolls, Shift with W or S pitches. Reload switches Level, which keeps the ship upright.
+- The display shows speed, energy, height or the distance to the nearest planet, heading and an artificial horizon. The ring is where the nose points.
+- It uses 10 energy a second, plus up to about 1.5 for every 100 of the ship's mass when it pushes, turns or holds the ship up.
+- When you get up on the ground it switches off. In the air the ship slows down and holds its place while there's energy.
+- Only one seat flies a ship at a time. A damaged one pushes and turns less.
+- Signals: On, Level, Forward, Right, Up, Roll Right, Pitch Down and Turn Right in, from -1 to 1. On, Pilot, Speed and Ship Mass out.
+- Settings: top speed, 200 km/h unless you change it, turn speed and mouse steering.
+- The gyropod's aim mode, freeze input and wireless version aren't ported.
 
 ## Sounds
 

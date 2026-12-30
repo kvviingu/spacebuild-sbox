@@ -20,7 +20,10 @@ public static class SbHud
 
 		var scale = Screen.Height / 1080f;
 		DrawSuit( camera, world, player, scale );
-		DrawReadout( camera, world, player, scale );
+
+		var seat = player.GetComponentInParent<SbPilotSeat>( true );
+		if ( seat.IsValid() ) DrawFlight( camera, world, player, seat, scale );
+		else DrawReadout( camera, world, player, scale );
 	}
 
 	// Scripts can't name the painter's type, so it can't be passed around. Each of these opens its own.
@@ -103,6 +106,145 @@ public static class SbHud
 		DrawBar( camera, "Air", suit.Air, left, top, scale );
 		DrawBar( camera, "Energy", suit.Energy, left, top + 34f * scale, scale );
 		DrawBar( camera, "Coolant", suit.Coolant, left, top + 68f * scale, scale );
+	}
+
+	static void DrawLine( CameraComponent camera, Vector2 from, Vector2 to, Color color, float width )
+	{
+		var hud = camera.BeginHud();
+		hud.Stroke = Stroke.Solid( color, width );
+		hud.Line( from, to );
+		hud.Dispose();
+	}
+
+	static void DrawRing( CameraComponent camera, Vector2 center, float radius, Color color, float width )
+	{
+		var hud = camera.BeginHud();
+		hud.Fill = Color.Transparent;
+		hud.Stroke = Stroke.Solid( color, width );
+		hud.Circle( center, radius );
+		hud.Dispose();
+	}
+
+	/// <summary>
+	/// The instruments of a pilot seat.
+	/// </summary>
+	static void DrawFlight( CameraComponent camera, SbWorld world, Player player, SbPilotSeat seat, float scale )
+	{
+		// Where the nose points. With mouse steering the ship turns until it's under the crosshair
+		bool behind;
+		var nose = camera.PointToScreenPixels( seat.WorldPosition + seat.WorldRotation.Up * 30f + seat.WorldRotation.Forward * 20000f, out behind );
+		if ( !behind && seat.Active )
+		{
+			var spot = new Vector2( nose.x, nose.y );
+			DrawRing( camera, spot, 11f * scale, Bright.WithAlpha( 0.8f ), 2f * scale );
+			DrawLine( camera, spot - new Vector2( 24f * scale, 0f ), spot - new Vector2( 13f * scale, 0f ), Bright.WithAlpha( 0.8f ), 2f * scale );
+			DrawLine( camera, spot + new Vector2( 13f * scale, 0f ), spot + new Vector2( 24f * scale, 0f ), Bright.WithAlpha( 0.8f ), 2f * scale );
+		}
+
+		var width = 520f * scale;
+		var height = 132f * scale;
+		var left = Screen.Width * 0.5f - width * 0.5f;
+		var top = Screen.Height - height - 32f * scale;
+		DrawRect( camera, new Rect( left, top, width, height ), Back, 6f * scale );
+
+		// Speed and energy
+		var edge = left + 16f * scale;
+		var side = 150f * scale;
+		DrawText( camera, "Speed", 14f * scale, Dim, new Vector2( edge, top + 10f * scale ), TextFlag.LeftTop );
+		DrawText( camera, seat.Speed.ToString( "0" ) + " km/h", 24f * scale, Bright, new Vector2( edge, top + 26f * scale ), TextFlag.LeftTop );
+		DrawGauge( camera, edge, top + 58f * scale, side, seat.Speed / MathF.Max( seat.TopSpeed, 1f ), Cold, scale );
+		var energy = seat.EnergyCapacity > 0f ? seat.Energy / seat.EnergyCapacity : 0f;
+		var charge = energy < 0.1f ? Bad : energy < 0.25f ? Warn : Good;
+		DrawText( camera, "Energy", 14f * scale, Dim, new Vector2( edge, top + 76f * scale ), TextFlag.LeftTop );
+		DrawText( camera, (energy * 100f).ToString( "0" ) + "%", 14f * scale, charge, new Vector2( edge + side, top + 76f * scale ), TextFlag.RightTop );
+		DrawGauge( camera, edge, top + 97f * scale, side, energy, charge, scale );
+
+		// Height, direction and what's switched on
+		var right = left + width - 16f * scale;
+		string name;
+		var distance = Height( world, seat, out name );
+		DrawText( camera, name, 14f * scale, Dim, new Vector2( right, top + 10f * scale ), TextFlag.RightTop );
+		DrawText( camera, distance < 0f ? "-" : distance.ToString( "N0" ) + " m", 24f * scale, Bright, new Vector2( right, top + 26f * scale ), TextFlag.RightTop );
+		var forward = seat.WorldRotation.Forward;
+		var heading = (450f - MathF.Atan2( forward.y, forward.x ) * 180f / MathF.PI) % 360f;
+		DrawText( camera, "Heading " + MathF.Floor( heading ).ToString( "000" ) + "°", 14f * scale, Bright, new Vector2( right, top + 62f * scale ), TextFlag.RightTop );
+		DrawText( camera, seat.AutoLevel ? "Level on" : "Level off", 14f * scale, seat.AutoLevel ? Good : Dim, new Vector2( right, top + 82f * scale ), TextFlag.RightTop );
+		var state = seat.Active ? "Engine on" : "Engine off";
+		DrawText( camera, state, 14f * scale, seat.Active ? Good : Bad, new Vector2( right, top + 102f * scale ), TextFlag.RightTop );
+
+		DrawHorizon( camera, new Vector2( left + width * 0.5f, top + height * 0.5f ), 52f * scale, seat.WorldRotation, scale );
+
+		var warning = seat.Problem;
+		if ( warning.Length == 0 && seat.Stage >= 2 ) warning = "Seat damaged, less thrust";
+		if ( warning.Length > 0 )
+		{
+			var hud = camera.BeginHud();
+			hud.TextStyle = new TextStyle( "Roboto", 18f * scale, Warn ) { Alignment = TextFlag.Center };
+			hud.Text( warning, new Rect( left - width, top - 40f * scale, width * 3f, 32f * scale ) );
+			hud.Dispose();
+		}
+	}
+
+	static void DrawGauge( CameraComponent camera, float left, float top, float width, float share, Color color, float scale )
+	{
+		DrawRect( camera, new Rect( left, top, width, 5f * scale ), Color.White.WithAlpha( 0.12f ) );
+		DrawRect( camera, new Rect( left, top, width * Math.Clamp( share, 0.01f, 1f ), 5f * scale ), color );
+	}
+
+	/// <summary>
+	/// An artificial horizon: the line stays level while the ship pitches and rolls around it.
+	/// </summary>
+	static void DrawHorizon( CameraComponent camera, Vector2 center, float radius, Rotation rotation, float scale )
+	{
+		DrawRing( camera, center, radius, Dim.WithAlpha( 0.6f ), 1.5f * scale );
+
+		// World up in the ship's own directions
+		var up = rotation.Inverse * Vector3.Up;
+		var roll = MathF.Atan2( up.y, up.z );
+		var pitch = MathF.Asin( Math.Clamp( up.x, -1f, 1f ) );
+
+		// Nose up puts the horizon below the middle
+		var normal = new Vector2( -MathF.Sin( roll ), -MathF.Cos( roll ) );
+		var along = new Vector2( -normal.y, normal.x );
+		var offset = Math.Clamp( pitch / (MathF.PI * 0.5f), -0.95f, 0.95f ) * radius;
+		var half = MathF.Sqrt( MathF.Max( radius * radius - offset * offset, 0f ) );
+		var middle = center - normal * offset;
+		DrawLine( camera, middle - along * half, middle + along * half, Cold, 2f * scale );
+		DrawLine( camera, middle, middle + normal * 8f * scale, Cold, 2f * scale );
+
+		DrawLine( camera, center - new Vector2( 24f * scale, 0f ), center - new Vector2( 8f * scale, 0f ), Bright, 3f * scale );
+		DrawLine( camera, center + new Vector2( 8f * scale, 0f ), center + new Vector2( 24f * scale, 0f ), Bright, 3f * scale );
+	}
+
+	/// <summary>
+	/// Metres to the ground below, or in space to the nearest planet. -1 when there's neither.
+	/// </summary>
+	static float Height( SbWorld world, SbPilotSeat seat, out string name )
+	{
+		const float metres = 0.0254f;
+		var position = seat.WorldPosition;
+		name = "Height";
+
+		var inside = !world.HasSpace;
+		var nearest = -1f;
+		var nearestName = "";
+		foreach ( var planet in world.Scene.GetAllComponents<SbPlanet>() )
+		{
+			var distance = (planet.WorldPosition - position).Length - planet.Radius;
+			if ( distance <= 0f ) inside = true;
+			if ( nearest >= 0f && distance >= nearest ) continue;
+			nearest = MathF.Max( distance, 0f );
+			nearestName = planet.EnvironmentName;
+		}
+		if ( !inside )
+		{
+			name = nearestName;
+			return nearest < 0f ? -1f : nearest * metres;
+		}
+
+		var trace = world.Scene.Trace.Ray( position, position + Vector3.Down * 100000f ).IgnoreDynamic()
+			.IgnoreGameObjectHierarchy( seat.GameObject.Root ).WithoutTags( "player", "trigger" ).Run();
+		return trace.Hit ? trace.Distance * metres : -1f;
 	}
 
 	static void DrawReadout( CameraComponent camera, SbWorld world, Player player, float scale )

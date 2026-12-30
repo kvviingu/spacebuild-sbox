@@ -45,8 +45,8 @@ public sealed class SbSuit : Component
 	{
 		var chair = Wearer.GetComponentInParent<BaseChair>( true );
 		if ( !chair.IsValid() ) return null;
-		var seat = SbShip.PartOf( chair.GameObject ).GetComponentInChildren<SbSeat>( true );
-		return seat.IsValid() ? seat.Holder : null;
+		var seat = SbShip.PartOf( chair.GameObject ).GetComponentsInChildren<SbPart>( true ).FirstOrDefault( x => x is SbSeat || x is SbPilotSeat );
+		return seat != null && seat.IsValid() ? seat.Holder : null;
 	}
 
 	/// <summary>

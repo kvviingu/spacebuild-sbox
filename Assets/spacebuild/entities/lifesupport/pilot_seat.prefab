@@ -1,0 +1,269 @@
+{
+ "RootObject": {
+  "__guid": "6e5545fd-9cc7-4778-9fc3-179240a2e461",
+  "__version": 2,
+  "Flags": 0,
+  "Name": "Pilot Seat",
+  "Position": "0,0,0",
+  "Rotation": "0,0,0,1",
+  "Scale": "1,1,1",
+  "Tags": "",
+  "Enabled": true,
+  "NetworkMode": 2,
+  "NetworkFlags": 0,
+  "NetworkOrphaned": 0,
+  "NetworkTransmit": true,
+  "OwnerTransfer": 1,
+  "Components": [
+   {
+    "__type": "SbPilotSeat",
+    "__guid": "b412b444-9d2a-41e9-91b3-37f6bb9a335a",
+    "__enabled": true,
+    "Flags": 0,
+    "Title": "Pilot Seat",
+    "Volume": 4084
+   },
+   {
+    "__type": "Sandbox.ModelRenderer",
+    "__guid": "58ec157b-6465-49ce-b5ce-b88600fec958",
+    "__enabled": true,
+    "Flags": 0,
+    "BodyGroups": 18446744073709551615,
+    "MaterialGroup": null,
+    "MaterialOverride": null,
+    "Model": "spacebuild/models/sbep/spacebuild/corvette_chair.vmdl",
+    "RenderType": "On",
+    "Tint": "1,1,1,1"
+   },
+   {
+    "__type": "Sandbox.ModelCollider",
+    "__guid": "4667ce0c-b9af-4391-8dfc-9e11732e4bc1",
+    "__enabled": true,
+    "Flags": 0,
+    "Model": "spacebuild/models/sbep/spacebuild/corvette_chair.vmdl",
+    "IsTrigger": false,
+    "Static": false
+   },
+   {
+    "__type": "Sandbox.Rigidbody",
+    "__guid": "56570afd-9208-4d4c-b4fc-821fde469e26",
+    "__enabled": true,
+    "Flags": 0,
+    "Gravity": true,
+    "GravityScale": 1,
+    "MotionEnabled": true,
+    "StartAsleep": false
+   },
+   {
+    "__type": "Sandbox.BaseChair",
+    "__guid": "90c78add-74cf-43d1-9178-08a8bced4d41",
+    "__enabled": true,
+    "Flags": 0,
+    "ExitPoints": [
+     {
+      "_type": "gameobject",
+      "go": "0a13c59a-4329-4d45-a7d4-cba6440053e8"
+     },
+     {
+      "_type": "gameobject",
+      "go": "485c6d37-3a2c-4b0f-afbe-aa141be36f0b"
+     },
+     {
+      "_type": "gameobject",
+      "go": "4dff4d9d-98ad-43d3-8ef8-656b28cfe04c"
+     }
+    ],
+    "EyePosition": {
+     "_type": "gameobject",
+     "go": "7088c9de-352c-445f-abd5-92ec2b3bcea9"
+    },
+    "PitchRange": "-90,70",
+    "SeatPosition": {
+     "_type": "gameobject",
+     "go": "1409ad2b-8dcb-4809-a1c2-cc40f5b3abe9"
+    },
+    "SitHeight": 0.115207314,
+    "SitPose": "Chair",
+    "TooltipDescription": "",
+    "TooltipIcon": "airline_seat_recline_normal",
+    "TooltipTitle": "Sit",
+    "YawRange": "-120,120",
+    "AllowWeapons": false
+   }
+  ],
+  "Children": [
+   {
+    "__guid": "1409ad2b-8dcb-4809-a1c2-cc40f5b3abe9",
+    "__version": 2,
+    "Flags": 0,
+    "Name": "sit",
+    "Position": "18,0,-17",
+    "Rotation": "0,-0.1689953,0,0.9856171",
+    "Scale": "1,1,1",
+    "Tags": "",
+    "Enabled": true,
+    "NetworkMode": 2,
+    "NetworkFlags": 0,
+    "NetworkOrphaned": 0,
+    "NetworkTransmit": true,
+    "OwnerTransfer": 1,
+    "Components": [],
+    "Children": []
+   },
+   {
+    "__guid": "7088c9de-352c-445f-abd5-92ec2b3bcea9",
+    "__version": 2,
+    "Flags": 0,
+    "Name": "eye",
+    "Position": "11,0,41",
+    "Rotation": "0,0,0,1",
+    "Scale": "1,1,1",
+    "Tags": "",
+    "Enabled": true,
+    "NetworkMode": 2,
+    "NetworkFlags": 0,
+    "NetworkOrphaned": 0,
+    "NetworkTransmit": true,
+    "OwnerTransfer": 1,
+    "Components": [],
+    "Children": [
+     {
+      "__guid": "be0a8b86-c0f5-406a-8920-c067d01f8576",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "collider",
+      "Position": "-3.364326,0,-2.47538",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+       {
+        "__type": "Sandbox.SphereCollider",
+        "__guid": "87f570c2-22f9-4971-97d9-b220a81ebba6",
+        "__enabled": true,
+        "Flags": 0,
+        "Center": "0,0,0",
+        "ColliderFlags": "IgnoreTraces, IgnoreMass",
+        "Elasticity": null,
+        "Friction": null,
+        "IsTrigger": false,
+        "OnComponentDestroy": null,
+        "OnComponentDisabled": null,
+        "OnComponentEnabled": null,
+        "OnComponentFixedUpdate": null,
+        "OnComponentStart": null,
+        "OnComponentUpdate": null,
+        "OnObjectTriggerEnter": null,
+        "OnObjectTriggerExit": null,
+        "OnTriggerEnter": null,
+        "OnTriggerExit": null,
+        "Radius": 8,
+        "RollingResistance": null,
+        "Static": false,
+        "Surface": null,
+        "SurfaceVelocity": "0,0,0"
+       }
+      ],
+      "Children": []
+     }
+    ]
+   },
+   {
+    "__guid": "92d3d814-98e1-4d92-8e41-c829cc23f558",
+    "__version": 2,
+    "Flags": 0,
+    "Name": "exit",
+    "Position": "0,0,0",
+    "Rotation": "0,0,0,1",
+    "Scale": "1,1,1",
+    "Tags": "",
+    "Enabled": true,
+    "NetworkMode": 2,
+    "NetworkFlags": 0,
+    "NetworkOrphaned": 0,
+    "NetworkTransmit": true,
+    "OwnerTransfer": 1,
+    "Components": [],
+    "Children": [
+     {
+      "__guid": "0a13c59a-4329-4d45-a7d4-cba6440053e8",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "a",
+      "Position": "0,23.78117,0",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [],
+      "Children": []
+     },
+     {
+      "__guid": "485c6d37-3a2c-4b0f-afbe-aa141be36f0b",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "b",
+      "Position": "0,-26.51537,0",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [],
+      "Children": []
+     },
+     {
+      "__guid": "4dff4d9d-98ad-43d3-8ef8-656b28cfe04c",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "c",
+      "Position": "26.39404,0,0",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [],
+      "Children": []
+     }
+    ]
+   }
+  ],
+  "__properties": {
+   "NetworkInterpolation": true,
+   "TimeScale": 1,
+   "WantsSystemScene": true,
+   "Metadata": {},
+   "NavMesh": {
+    "Enabled": false
+   }
+  },
+  "__variables": []
+ },
+ "ResourceVersion": 2,
+ "ShowInMenu": false,
+ "MenuPath": null,
+ "MenuIcon": null,
+ "DontBreakAsTemplate": false,
+ "__references": [],
+ "__version": 2
+}

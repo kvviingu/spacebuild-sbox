@@ -70,6 +70,11 @@ public class SbDevice : SbPart, Component.IPressable
 	/// </summary>
 	protected virtual string LoopSound => null;
 
+	/// <summary>
+	/// How high the looping sound plays. Evaluated by every player.
+	/// </summary>
+	protected virtual float LoopPitch => 1f;
+
 	protected override void Setup()
 	{
 		MaxHealth = MathF.Max( 1f, MathF.Round( BaseHealth * Multiplier ) );
@@ -434,7 +439,9 @@ public class SbDevice : SbPart, Component.IPressable
 			_loop = Sound.Play( wanted, WorldPosition );
 			_loopName = wanted;
 		}
-		if ( _loop != null ) _loop.Position = WorldPosition;
+		if ( _loop == null ) return;
+		_loop.Position = WorldPosition;
+		_loop.Pitch = LoopPitch;
 	}
 
 	void UpdateTint()

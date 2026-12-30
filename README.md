@@ -17,7 +17,8 @@ store and move resources over networks you link up yourself.
 
 - Planets and stars, vacuum and spacesuits
 - Resource networks: nodes, links, valves and pumps
-- 219 spawn menu devices: generators, storage, network parts and life support (2 are developer-only)
+- 220 spawn menu devices: generators, storage, network parts and life support (2 are developer-only)
+- A pilot seat that flies a ship without thrusters, with flight instruments
 - Repair droids that fly out and fix a damaged ship, for a price
 - 8 tools: Resource Link, Smart Link, Auto Link, Gravity Plating, Device Repair, Part Assembler, Ship Doors and Parent
 - Ship parts from the Spacebuild Enhancement Pack that snap together, with 70 parts whose doors and hatches work

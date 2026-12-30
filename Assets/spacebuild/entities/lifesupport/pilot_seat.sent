@@ -1,0 +1,10 @@
+{
+ "Prefab": "spacebuild/entities/lifesupport/pilot_seat.prefab",
+ "Title": "Pilot Seat",
+ "Description": "Flies the ship it is on, without thrusters. Uses energy, and gives the pilot air from the network.",
+ "Category": "Spacebuild Life Support",
+ "IncludeCode": false,
+ "Developer": false,
+ "__references": [],
+ "__version": 0
+}

@@ -24,6 +24,7 @@ These were rewritten in C# from the Lua in spacebuild/sbep, which is under the A
 | --- | --- |
 | `code/entities/SbDoor.csx`: door types, timing, and where the doors sit in each frame | `entities/sbep_base_door`, `entities/sbep_base_door_controller`, `autorun/sbep_model_lists.lua`. Door system by Hysteria |
 | `code/tools/SbShipTools.csx`: the Part Assembler and Ship Doors tools | `stools/sbep_part_assembler.lua` by Tingle1337, `stools/sbep_door.lua` by Hysteria |
+| `code/entities/SbPilotSeat.csx`: flying a ship by turning and pushing it, steering by looking, levelling | `entities/gyropod_advanced` |
 | `code/core/SbPartPoints.csx`: the connection points of each part | `autorun/sbep_part_data.lua` |
 
 ## Contributors
