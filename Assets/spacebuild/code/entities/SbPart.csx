@@ -19,6 +19,28 @@ public class SbPart : Component, Global.ISaveEvents
 	/// </summary>
 	[Sync( SyncFlags.FromHost )] public string Readout { get; set; } = "";
 
+	/// <summary>
+	/// The last value of every signal output, by property name. Sandbox keeps its own private. Host only.
+	/// </summary>
+	public Dictionary<string, float> Sent { get; set; } = new Dictionary<string, float>();
+
+	protected void Send( string name, SignalOutput output, float value )
+	{
+		Sent[name] = value;
+		output.Emit( this, value );
+	}
+
+	protected void Send( string name, SignalOutput output, bool value )
+	{
+		Sent[name] = value ? 1f : 0f;
+		output.Emit( this, value );
+	}
+
+	/// <summary>
+	/// Hands a value to one of the signal inputs by its id, for scripts outside Sandbox's own wires. False when there's no such input.
+	/// </summary>
+	public virtual bool ReceiveSignal( string id, float value ) => false;
+
 	bool _prepared;
 
 	/// <summary>

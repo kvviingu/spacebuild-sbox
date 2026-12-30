@@ -308,7 +308,7 @@ public sealed class SbDoor : Component, Component.IPressable
 		if ( !Networking.IsHost ) return;
 		LockedDoors = locked ? LockedDoors | (doors & All) : LockedDoors & ~doors;
 		if ( locked ) SetOpen( doors, false );
-		LockedOutput.Emit( this, All != 0 && (LockedDoors & All) == All );
+		Send( nameof( LockedOutput ), LockedOutput, All != 0 && (LockedDoors & All) == All );
 	}
 
 	/// <summary>
@@ -328,6 +328,23 @@ public sealed class SbDoor : Component, Component.IPressable
 			var style = (StyleOf( i ) + 1) % _slots[i].Styles.Count;
 			StyleBits = (StyleBits & ~(3 << (i * 2))) | (style << (i * 2));
 		}
+	}
+
+	/// <summary>
+	/// The last value of every signal output, by property name. Sandbox keeps its own private. Host only.
+	/// </summary>
+	public Dictionary<string, float> Sent { get; set; } = new Dictionary<string, float>();
+
+	private void Send( string name, SignalOutput output, float value )
+	{
+		Sent[name] = value;
+		output.Emit( this, value );
+	}
+
+	private void Send( string name, SignalOutput output, bool value )
+	{
+		Sent[name] = value ? 1f : 0f;
+		output.Emit( this, value );
 	}
 
 	[SignalInput.Bool( Default = true, Id = "Open" ), Title( "Open" )]
@@ -353,6 +370,22 @@ public sealed class SbDoor : Component, Component.IPressable
 
 	[SignalInput.Bool( Id = "Open6" ), Title( "Open Door 6" )]
 	public void OpenSixthSignal( bool value ) => SetOpen( 32, value );
+
+	public bool ReceiveSignal( string id, float value )
+	{
+		switch ( id )
+		{
+			case "Open": OpenSignal( value > 0f ); return true;
+			case "Lock": LockSignal( value > 0f ); return true;
+			case "Open1": OpenFirstSignal( value > 0f ); return true;
+			case "Open2": OpenSecondSignal( value > 0f ); return true;
+			case "Open3": OpenThirdSignal( value > 0f ); return true;
+			case "Open4": OpenFourthSignal( value > 0f ); return true;
+			case "Open5": OpenFifthSignal( value > 0f ); return true;
+			case "Open6": OpenSixthSignal( value > 0f ); return true;
+		}
+		return false;
+	}
 
 	// ------------------------------------------------------------------ use
 
@@ -405,7 +438,7 @@ public sealed class SbDoor : Component, Component.IPressable
 			_leaves[i].Update( this, _frame, _slots[i], i );
 			open += _leaves[i].Moving ? 0.5f : _leaves[i].Open ? 1f : 0f;
 		}
-		if ( Networking.IsHost ) OpenOutput.Emit( this, open / _slots.Count );
+		if ( Networking.IsHost ) Send( nameof( OpenOutput ), OpenOutput, open / _slots.Count );
 	}
 
 	protected override void OnDisabled()

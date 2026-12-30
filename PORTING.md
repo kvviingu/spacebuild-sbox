@@ -144,6 +144,32 @@ The Parent tool makes the parts of a ship into one physics object. It doesn't be
 - Duplicates and saves keep a ship parented.
 - In a star, only the parts that are inside it burn.
 
+## Wiring and Expression 2
+
+Every device can be wired with Sandbox's own signals. For the old Wiremod way of building, install the separate addon
+[S&Wire](https://github.com/d3cr1pt0r/S-Wire) (Steam Workshop item 3857630523). It isn't part of Spacebuild and isn't needed to play.
+
+- With S&Wire installed, every device and ship door is a wire device: its Wiring Tool, gates, screens and Expression 2 chips connect right to it.
+- Ports are named like the signals, without spaces, such as `On`, `Overdrive` and `Multiplier`. Devices also have `Health` and `MaxHealth`.
+- Resource nodes have the amount and the room of every resource in their network, such as `Energy` and `MaxEnergy`. That replaces the resource functions Spacebuild added to Expression 2.
+- An input goes to 0 when its wire is removed.
+- Old Expression 2 code has to be rewritten, because S&Wire's chips use a language based on C#. This one keeps an oxygen compressor going from 25% to 75%:
+
+```csharp
+[Input] float Oxygen;
+[Input] float MaxOxygen;
+[Output] float On;
+
+void OnTick()
+{
+    if (Oxygen < MaxOxygen * 0.25) On = 1;
+    if (Oxygen > MaxOxygen * 0.75) On = 0;
+}
+```
+
+For scripts: send a device's outputs with `Send( nameof( MyOutput ), MyOutput, value )` and add its inputs to `ReceiveSignal`. The ports come from the signals by themselves.
+Without S&Wire the developer log has a few lines about `SbWire` missing its types. They're harmless.
+
 ## Pilot Seat
 
 Flies the ship it's on, parented or welded, without thrusters. It works like SBEP's advanced gyropod with a seat linked to it. It's in the spawn menu under Spacebuild Life Support.

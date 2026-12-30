@@ -56,6 +56,17 @@ public class SbRegulator : SbDevice
 	[SignalInput.Analog( Id = "Gravity" ), Title( "Gravity" )]
 	public void GravitySignal( float value ) => BubbleGravity = MathF.Max( 0f, value );
 
+	public override bool ReceiveSignal( string id, float value )
+	{
+		switch ( id )
+		{
+			case "On": OnSignal( value > 0f ); return true;
+			case "Radius": RadiusSignal( value ); return true;
+			case "Gravity": GravitySignal( value ); return true;
+		}
+		return base.ReceiveSignal( id, value );
+	}
+
 	protected override void OnDamaged()
 	{
 		base.OnDamaged();
@@ -112,6 +123,15 @@ public sealed class SbClimateRegulator : SbRegulator
 	[SignalInput.Analog( Id = "MaxOxygen" ), Title( "Max Oxygen" )]
 	public void MaxOxygenSignal( float value ) => MaxOxygen = Math.Clamp( MathF.Round( value ), 0f, 100f );
 
+	public override bool ReceiveSignal( string id, float value )
+	{
+		switch ( id )
+		{
+			case "MaxOxygen": MaxOxygenSignal( value ); return true;
+		}
+		return base.ReceiveSignal( id, value );
+	}
+
 	public override void TurnOn()
 	{
 		if ( Active ) return;
@@ -143,9 +163,9 @@ public sealed class SbClimateRegulator : SbRegulator
 	{
 		if ( Active ) Regulate();
 		UpdateFlicker();
-		OnOutput.Emit( this, Active );
-		OxygenOutput.Emit( this, Active ? Field.Percent( SbGas.Oxygen ) : 0f );
-		TemperatureOutput.Emit( this, Active ? Field.Temperature : 0f );
+		Send( nameof( OnOutput ), OnOutput, Active );
+		Send( nameof( OxygenOutput ), OxygenOutput, Active ? Field.Percent( SbGas.Oxygen ) : 0f );
+		Send( nameof( TemperatureOutput ), TemperatureOutput, Active ? Field.Temperature : 0f );
 	}
 
 	void Regulate()
@@ -269,7 +289,7 @@ public sealed class SbGravityRegulator : SbRegulator
 
 	public override void Think()
 	{
-		OnOutput.Emit( this, Active );
+		Send( nameof( OnOutput ), OnOutput, Active );
 		UpdateFlicker();
 		if ( !Active ) return;
 
@@ -307,6 +327,15 @@ public class SbExchanger : SbDevice
 	[SignalInput.Bool( Default = true, Id = "On" ), Title( "On" )]
 	public void OnSignal( bool value ) => SetActive( value );
 
+	public override bool ReceiveSignal( string id, float value )
+	{
+		switch ( id )
+		{
+			case "On": OnSignal( value > 0f ); return true;
+		}
+		return base.ReceiveSignal( id, value );
+	}
+
 	/// <summary>
 	/// Switch off when it's out of what it needs.
 	/// </summary>
@@ -327,7 +356,7 @@ public class SbExchanger : SbDevice
 			CheckResources();
 		}
 		_flickering = Active && Stage >= 3 && Fails( 0.25f );
-		OnOutput.Emit( this, Active );
+		Send( nameof( OnOutput ), OnOutput, Active );
 	}
 
 	protected override void OnDamaged()

@@ -96,6 +96,15 @@ public sealed class SbDroidBay : SbDevice
 	[SignalInput.Bool( Default = true, Id = "On" ), Title( "On" )]
 	public void OnSignal( bool value ) => SetActive( value );
 
+	public override bool ReceiveSignal( string id, float value )
+	{
+		switch ( id )
+		{
+			case "On": OnSignal( value > 0f ); return true;
+		}
+		return base.ReceiveSignal( id, value );
+	}
+
 	protected override void Setup()
 	{
 		base.Setup();
@@ -153,10 +162,10 @@ public sealed class SbDroidBay : SbDevice
 			orders += (slot.Building > 0 ? "lost" : slot.Job.IsValid() ? slot.Job.Id.ToString() : "home") + ";";
 		if ( Orders != orders ) Orders = orders;
 
-		OnOutput.Emit( this, Active );
-		OutOutput.Emit( this, _slots.Count( x => x.Job.IsValid() ) );
-		PartsOutput.Emit( this, Amount( SbRes.RepairParts ) );
-		DamagedOutput.Emit( this, damaged );
+		Send( nameof( OnOutput ), OnOutput, Active );
+		Send( nameof( OutOutput ), OutOutput, _slots.Count( x => x.Job.IsValid() ) );
+		Send( nameof( PartsOutput ), PartsOutput, Amount( SbRes.RepairParts ) );
+		Send( nameof( DamagedOutput ), DamagedOutput, damaged );
 	}
 
 	void MakeParts()

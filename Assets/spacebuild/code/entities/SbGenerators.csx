@@ -42,7 +42,7 @@ public sealed class SbGasCompressor : SbMachine
 		var gas = MathF.Ceiling( (80f + Extra * 80f) * place * Multiplier );
 		if ( Overdriven ) gas *= 2f;
 		Consume( SbRes.Energy, energy );
-		EnergyUsage.Emit( this, energy );
+		Send( nameof( EnergyUsage ), EnergyUsage, energy );
 		Wear();
 		if ( !IsValid ) return;
 
@@ -50,12 +50,12 @@ public sealed class SbGasCompressor : SbMachine
 		gas = Yield( gas * Multiplier * Rate );
 		if ( gas <= 0f )
 		{
-			Production.Emit( this, 0f );
+			Send( nameof( Production ), Production, 0f );
 			return;
 		}
 
 		if ( Environment != null ) gas = Environment.Convert( SbAir.FromResource( Resource ), SbGas.Empty, gas );
-		Production.Emit( this, gas );
+		Send( nameof( Production ), Production, gas );
 		SupplyOrVent( Resource, gas );
 	}
 }
@@ -88,8 +88,8 @@ public sealed class SbWaterSplitter : SbMachine
 		var oxygen = Yield( MathF.Round( water / 2f ) );
 		SupplyOrVent( SbRes.Oxygen, oxygen );
 		SupplyOrVent( SbRes.Hydrogen, Yield( water * 2f ) );
-		EnergyUsage.Emit( this, energy );
-		Production.Emit( this, oxygen );
+		Send( nameof( EnergyUsage ), EnergyUsage, energy );
+		Send( nameof( Production ), Production, oxygen );
 	}
 }
 
@@ -122,7 +122,7 @@ public sealed class SbFuelCell : SbMachine
 		Consume( SbRes.Oxygen, oxygen );
 		Supply( SbRes.Energy, energy );
 		Supply( SbRes.Water, Yield( water ) );
-		Production.Emit( this, energy );
+		Send( nameof( Production ), Production, energy );
 	}
 }
 
@@ -147,7 +147,7 @@ public sealed class SbWaterHeater : SbMachine
 		var water = MathF.Ceiling( (10f + Extra * 10f) * Multiplier ) * Rate;
 		Wear();
 		if ( !IsValid ) return;
-		EnergyUsage.Emit( this, energy );
+		Send( nameof( EnergyUsage ), EnergyUsage, energy );
 
 		if ( _heat <= HeatUpTime - Extra * 2f )
 		{
@@ -167,7 +167,7 @@ public sealed class SbWaterHeater : SbMachine
 		Consume( SbRes.Water, water );
 		var steam = Yield( MathF.Ceiling( (10f + Extra * 10f) * Multiplier * Rate ) );
 		SupplyOrVent( SbRes.Steam, steam );
-		Production.Emit( this, steam );
+		Send( nameof( Production ), Production, steam );
 	}
 
 	public override void TurnOff()
@@ -208,7 +208,7 @@ public sealed class SbSteamTurbine : SbMachine
 		Consume( SbRes.Steam, steam );
 		Supply( SbRes.Energy, energy );
 		Supply( SbRes.Water, MathF.Ceiling( (10f + Extra * 10f) * Rate * Multiplier ) );
-		Production.Emit( this, energy );
+		Send( nameof( Production ), Production, energy );
 	}
 }
 
@@ -241,8 +241,8 @@ public sealed class SbWaterPump : SbMachine
 		water = Yield( MathF.Ceiling( water * Multiplier ) );
 		Consume( SbRes.Energy, energy );
 		Supply( SbRes.Water, water );
-		EnergyUsage.Emit( this, energy );
-		Production.Emit( this, water );
+		Send( nameof( EnergyUsage ), EnergyUsage, energy );
+		Send( nameof( Production ), Production, water );
 	}
 }
 
@@ -273,8 +273,8 @@ public sealed class SbHeavyWaterElectrolyzer : SbMachine
 		Consume( SbRes.Energy, energy );
 		Consume( SbRes.Water, water );
 		Supply( SbRes.HeavyWater, heavy );
-		EnergyUsage.Emit( this, energy );
-		Production.Emit( this, heavy );
+		Send( nameof( EnergyUsage ), EnergyUsage, energy );
+		Send( nameof( Production ), Production, heavy );
 	}
 }
 
@@ -305,8 +305,8 @@ public sealed class SbNitrogenLiquifier : SbMachine
 		Consume( SbRes.Energy, energy );
 		Consume( SbRes.Nitrogen, nitrogen );
 		Supply( SbRes.LiquidNitrogen, liquid );
-		EnergyUsage.Emit( this, energy );
-		Production.Emit( this, liquid );
+		Send( nameof( EnergyUsage ), EnergyUsage, energy );
+		Send( nameof( Production ), Production, liquid );
 	}
 }
 
@@ -339,8 +339,8 @@ public sealed class SbNitrogenRecycler : SbMachine
 		Consume( SbRes.LiquidNitrogen, liquid );
 		Supply( SbRes.Nitrogen, output );
 		Supply( SbRes.Water, output );
-		EnergyUsage.Emit( this, energy );
-		Production.Emit( this, output );
+		Send( nameof( EnergyUsage ), EnergyUsage, energy );
+		Send( nameof( Production ), Production, output );
 	}
 }
 
@@ -373,8 +373,8 @@ public sealed class SbLiquidNitrogenRecycler : SbMachine
 		Consume( SbRes.LiquidNitrogen, MathF.Ceiling( (10f + Extra * 10f) * Multiplier ) );
 		var cooled = Yield( hot );
 		Supply( SbRes.LiquidNitrogen, cooled );
-		EnergyUsage.Emit( this, energy );
-		Production.Emit( this, cooled );
+		Send( nameof( EnergyUsage ), EnergyUsage, energy );
+		Send( nameof( Production ), Production, cooled );
 	}
 }
 

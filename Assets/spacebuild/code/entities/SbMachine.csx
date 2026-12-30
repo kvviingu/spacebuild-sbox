@@ -57,6 +57,18 @@ public class SbMachine : SbDevice
 	[SignalInput.Analog( Id = "Multiplier" ), Title( "Multiplier" )]
 	public void MultiplierSignal( float value ) => Throughput = value > 0f ? value : 1f;
 
+	public override bool ReceiveSignal( string id, float value )
+	{
+		switch ( id )
+		{
+			case "On": OnSignal( value > 0f ); return true;
+			case "Overdrive": OverdriveSignal( value > 0f ); return true;
+			case "Mute": MuteSignal( value > 0f ); return true;
+			case "Multiplier": MultiplierSignal( value ); return true;
+		}
+		return base.ReceiveSignal( id, value );
+	}
+
 	protected override void OnUsed( Player player )
 	{
 		if ( !Active )
@@ -78,8 +90,8 @@ public class SbMachine : SbDevice
 	{
 		Active = false;
 		Overdriven = false;
-		EnergyUsage.Emit( this, 0f );
-		Production.Emit( this, 0f );
+		Send( nameof( EnergyUsage ), EnergyUsage, 0f );
+		Send( nameof( Production ), Production, 0f );
 	}
 
 	public void SetOverdrive( bool value )
@@ -125,8 +137,8 @@ public class SbMachine : SbDevice
 		if ( Active && Stage >= 3 && Fails( 0.07f ) ) TurnOff();
 		if ( Active ) Run();
 		if ( !IsValid ) return;
-		OnOutput.Emit( this, Active );
-		OverdriveOutput.Emit( this, Overdriven );
+		Send( nameof( OnOutput ), OnOutput, Active );
+		Send( nameof( OverdriveOutput ), OverdriveOutput, Overdriven );
 	}
 
 	/// <summary>

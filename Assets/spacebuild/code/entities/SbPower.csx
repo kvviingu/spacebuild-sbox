@@ -60,7 +60,7 @@ public sealed class SbSolarPanel : SbPassiveGenerator
 		Active = light > 0.01f;
 		if ( !Active )
 		{
-			Output.Emit( this, 0f );
+			Send( nameof( Output ), Output, 0f );
 			return;
 		}
 
@@ -71,7 +71,7 @@ public sealed class SbSolarPanel : SbPassiveGenerator
 		energy = loss > 0f ? RoundLoss( energy * Multiplier * light * (1f - loss) ) : MathF.Ceiling( energy * Multiplier * light );
 		if ( Stalls() ) energy = 0f;
 		Supply( SbRes.Energy, energy );
-		Output.Emit( this, energy );
+		Send( nameof( Output ), Output, energy );
 	}
 }
 
@@ -97,7 +97,7 @@ public sealed class SbWindGenerator : SbPassiveGenerator
 		Active = Environment == null || (planet != null && planet.Atmosphere > 0f);
 		if ( !Active )
 		{
-			Output.Emit( this, 0f );
+			Send( nameof( Output ), Output, 0f );
 			return;
 		}
 
@@ -117,7 +117,7 @@ public sealed class SbWindGenerator : SbPassiveGenerator
 		energy = loss > 0f ? RoundLoss( energy * (1f - loss) ) : MathF.Ceiling( energy );
 		if ( Stalls() ) energy = 0f;
 		Supply( SbRes.Energy, energy );
-		Output.Emit( this, energy );
+		Send( nameof( Output ), Output, energy );
 	}
 }
 
@@ -143,7 +143,7 @@ public sealed class SbHydroGenerator : SbPassiveGenerator
 		Active = depth > 0;
 		if ( !Active || (!Staged && Damaged && Roll( 1, 10 ) >= 6) )
 		{
-			Output.Emit( this, 0f );
+			Send( nameof( Output ), Output, 0f );
 			return;
 		}
 
@@ -152,7 +152,7 @@ public sealed class SbHydroGenerator : SbPassiveGenerator
 		energy = loss > 0f ? RoundLoss( energy * (1f - loss) ) : MathF.Round( energy );
 		if ( Stalls() ) energy = 0f;
 		Supply( SbRes.Energy, energy );
-		Output.Emit( this, energy );
+		Send( nameof( Output ), Output, energy );
 	}
 }
 
@@ -173,7 +173,7 @@ public sealed class SbRamScoop : SbPassiveGenerator
 		Active = Environment != null && Environment.Planet == null;
 		if ( !Active )
 		{
-			Output.Emit( this, 0f );
+			Send( nameof( Output ), Output, 0f );
 			return;
 		}
 
@@ -196,7 +196,7 @@ public sealed class SbRamScoop : SbPassiveGenerator
 			if ( Stalls() ) gas = 0f;
 		}
 		Supply( Resource, gas );
-		Output.Emit( this, gas );
+		Send( nameof( Output ), Output, gas );
 	}
 }
 
@@ -242,6 +242,15 @@ public sealed class SbFusionReactor : SbDevice
 	[SignalInput.Bool( Default = true, Id = "On" ), Title( "On" )]
 	public void OnSignal( bool value ) => SetActive( value );
 
+	public override bool ReceiveSignal( string id, float value )
+	{
+		switch ( id )
+		{
+			case "On": OnSignal( value > 0f ); return true;
+		}
+		return base.ReceiveSignal( id, value );
+	}
+
 	public override void Repair()
 	{
 		base.Repair();
@@ -252,7 +261,7 @@ public sealed class SbFusionReactor : SbDevice
 	public override void Think()
 	{
 		if ( Active ) Run();
-		else Output.Emit( this, 0f );
+		else Send( nameof( Output ), Output, 0f );
 		if ( !IsValid ) return;
 
 		if ( Staged )
@@ -273,7 +282,7 @@ public sealed class SbFusionReactor : SbDevice
 			if ( Roll( 1, 10 ) <= 2 ) Consume( SbRes.HeavyWater, 1f );
 		}
 
-		OnOutput.Emit( this, Active );
+		Send( nameof( OnOutput ), OnOutput, Active );
 	}
 
 	void Run()
@@ -335,7 +344,7 @@ public sealed class SbFusionReactor : SbDevice
 
 		energy = MathF.Ceiling( energy * Multiplier * (1f - Loss( 0f, 0.3f, 0.5f )) );
 		Supply( SbRes.Energy, energy );
-		Output.Emit( this, energy );
+		Send( nameof( Output ), Output, energy );
 	}
 
 	protected override void OnDestroyedByDamage()

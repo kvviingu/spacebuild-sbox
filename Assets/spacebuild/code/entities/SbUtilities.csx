@@ -78,6 +78,15 @@ public sealed class SbLamp : SbDevice
 	[SignalInput.Bool( Default = true, Id = "On" ), Title( "On" )]
 	public void OnSignal( bool value ) => SetActive( value );
 
+	public override bool ReceiveSignal( string id, float value )
+	{
+		switch ( id )
+		{
+			case "On": OnSignal( value > 0f ); return true;
+		}
+		return base.ReceiveSignal( id, value );
+	}
+
 	public override void TurnOn()
 	{
 		base.TurnOn();
@@ -167,6 +176,15 @@ public sealed class SbProbe : SbDevice
 	[SignalInput.Bool( Default = true, Id = "On" ), Title( "On" )]
 	public void OnSignal( bool value ) => SetActive( value );
 
+	public override bool ReceiveSignal( string id, float value )
+	{
+		switch ( id )
+		{
+			case "On": OnSignal( value > 0f ); return true;
+		}
+		return base.ReceiveSignal( id, value );
+	}
+
 	public override void Think()
 	{
 		if ( Active && Consume( SbRes.Energy, 4f ) <= 0f )
@@ -177,14 +195,14 @@ public sealed class SbProbe : SbDevice
 
 		var field = Active ? Environment : null;
 		var temperature = field != null ? World.TemperatureAt( GameObject, field ) : 0f;
-		OxygenOutput.Emit( this, field != null ? field.Percent( SbGas.Oxygen ) : 0f );
-		CarbonDioxideOutput.Emit( this, field != null ? field.Percent( SbGas.CarbonDioxide ) : 0f );
-		NitrogenOutput.Emit( this, field != null ? field.Percent( SbGas.Nitrogen ) : 0f );
-		HydrogenOutput.Emit( this, field != null ? field.Percent( SbGas.Hydrogen ) : 0f );
-		EmptyOutput.Emit( this, field != null ? field.Percent( SbGas.Empty ) : 0f );
-		PressureOutput.Emit( this, field != null ? field.Pressure : 0f );
-		TemperatureOutput.Emit( this, temperature );
-		GravityOutput.Emit( this, field != null ? field.Gravity : 0f );
+		Send( nameof( OxygenOutput ), OxygenOutput, field != null ? field.Percent( SbGas.Oxygen ) : 0f );
+		Send( nameof( CarbonDioxideOutput ), CarbonDioxideOutput, field != null ? field.Percent( SbGas.CarbonDioxide ) : 0f );
+		Send( nameof( NitrogenOutput ), NitrogenOutput, field != null ? field.Percent( SbGas.Nitrogen ) : 0f );
+		Send( nameof( HydrogenOutput ), HydrogenOutput, field != null ? field.Percent( SbGas.Hydrogen ) : 0f );
+		Send( nameof( EmptyOutput ), EmptyOutput, field != null ? field.Percent( SbGas.Empty ) : 0f );
+		Send( nameof( PressureOutput ), PressureOutput, field != null ? field.Pressure : 0f );
+		Send( nameof( TemperatureOutput ), TemperatureOutput, temperature );
+		Send( nameof( GravityOutput ), GravityOutput, field != null ? field.Gravity : 0f );
 
 		_reading = "";
 		if ( field == null ) return;
@@ -334,6 +352,15 @@ public sealed class SbScreen : SbDevice
 
 	[SignalInput.Bool( Default = true, Id = "On" ), Title( "On" )]
 	public void OnSignal( bool value ) => SetActive( value );
+
+	public override bool ReceiveSignal( string id, float value )
+	{
+		switch ( id )
+		{
+			case "On": OnSignal( value > 0f ); return true;
+		}
+		return base.ReceiveSignal( id, value );
+	}
 
 	protected override List<string> ShownResources
 	{

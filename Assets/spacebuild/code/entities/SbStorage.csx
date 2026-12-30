@@ -46,6 +46,15 @@ public class SbTank : SbDevice
 	[SignalInput.Bool( Default = true, Id = "Vent" ), Title( "Vent" )]
 	public void VentSignal( bool value ) => Vent = value;
 
+	public override bool ReceiveSignal( string id, float value )
+	{
+		switch ( id )
+		{
+			case "Vent": VentSignal( value > 0f ); return true;
+		}
+		return base.ReceiveSignal( id, value );
+	}
+
 	/// <summary>
 	/// Lose a second's worth through the hole.
 	/// </summary>
@@ -54,8 +63,8 @@ public class SbTank : SbDevice
 	public override void Think()
 	{
 		if ( IsLeaking ) Leak();
-		StoredOutput.Emit( this, Holder.Amount( Stores ) );
-		CapacityOutput.Emit( this, Holder.Capacity( Stores ) );
+		Send( nameof( StoredOutput ), StoredOutput, Holder.Amount( Stores ) );
+		Send( nameof( CapacityOutput ), CapacityOutput, Holder.Capacity( Stores ) );
 	}
 
 	/// <summary>
@@ -331,6 +340,15 @@ public sealed class SbResourceCache : SbDevice
 		VentLiquidNitrogen = value;
 	}
 
+	public override bool ReceiveSignal( string id, float value )
+	{
+		switch ( id )
+		{
+			case "VentAll": VentAllSignal( value > 0f ); return true;
+		}
+		return base.ReceiveSignal( id, value );
+	}
+
 	protected override void Setup()
 	{
 		base.Setup();
@@ -371,8 +389,8 @@ public sealed class SbResourceCache : SbDevice
 		mass += Holder.ShareOf( SbRes.Water ) * 0.3f + Holder.ShareOf( SbRes.HeavyWater ) * 0.15f + Holder.ShareOf( SbRes.LiquidNitrogen ) * 0.03f;
 		CurrentMass = mass;
 
-		EnergyOutput.Emit( this, Amount( SbRes.Energy ) );
-		OxygenOutput.Emit( this, Amount( SbRes.Oxygen ) );
-		WaterOutput.Emit( this, Amount( SbRes.Water ) );
+		Send( nameof( EnergyOutput ), EnergyOutput, Amount( SbRes.Energy ) );
+		Send( nameof( OxygenOutput ), OxygenOutput, Amount( SbRes.Oxygen ) );
+		Send( nameof( WaterOutput ), WaterOutput, Amount( SbRes.Water ) );
 	}
 }

@@ -177,6 +177,15 @@ public class SbValve : SbDevice
 	[SignalInput.Bool( Default = true, Id = "Open" ), Title( "Open" )]
 	public void OpenSignal( bool value ) => SetActive( value );
 
+	public override bool ReceiveSignal( string id, float value )
+	{
+		switch ( id )
+		{
+			case "Open": OpenSignal( value > 0f ); return true;
+		}
+		return base.ReceiveSignal( id, value );
+	}
+
 	protected virtual void Open() { }
 	protected virtual void Close() { }
 
@@ -202,7 +211,7 @@ public class SbValve : SbDevice
 	public override void Think()
 	{
 		if ( Active && !IsConnected ) TurnOff();
-		OpenOutput.Emit( this, Active );
+		Send( nameof( OpenOutput ), OpenOutput, Active );
 	}
 
 	protected override void OnDestroy()
@@ -365,6 +374,16 @@ public sealed class SbPump : SbDevice
 			if ( link.Kind == SbLinkKind.Pumps ) link.Cut();
 	}
 
+	public override bool ReceiveSignal( string id, float value )
+	{
+		switch ( id )
+		{
+			case "On": OnSignal( value > 0f ); return true;
+			case "Disconnect": if ( value > 0f ) DisconnectSignal(); return true;
+		}
+		return base.ReceiveSignal( id, value );
+	}
+
 	public override void OnLinked( SbPart other, SbLinkKind kind )
 	{
 		if ( kind == SbLinkKind.PumpNode ) _node = other as SbNode;
@@ -412,8 +431,8 @@ public sealed class SbPump : SbDevice
 			Send( SbRes.LiquidNitrogen, LiquidNitrogen );
 		}
 
-		OnOutput.Emit( this, Active );
-		ConnectedOutput.Emit( this, _other.IsValid() );
+		Send( nameof( OnOutput ), OnOutput, Active );
+		Send( nameof( ConnectedOutput ), ConnectedOutput, _other.IsValid() );
 	}
 
 	public override void UpdateReadout()

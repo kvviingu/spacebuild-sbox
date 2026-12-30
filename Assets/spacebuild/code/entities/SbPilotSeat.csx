@@ -127,6 +127,22 @@ public sealed class SbPilotSeat : SbDevice
 	[SignalInput( Id = "TurnRight" ), Title( "Turn Right" )]
 	public void TurnSignal( float amount ) => _signalTurn.z = -Math.Clamp( amount, -1f, 1f );
 
+	public override bool ReceiveSignal( string id, float value )
+	{
+		switch ( id )
+		{
+			case "On": OnSignal( value > 0f ); return true;
+			case "Level": LevelSignal( value > 0f ); return true;
+			case "Forward": ForwardSignal( value ); return true;
+			case "Right": RightSignal( value ); return true;
+			case "Up": UpSignal( value ); return true;
+			case "RollRight": RollSignal( value ); return true;
+			case "PitchDown": PitchSignal( value ); return true;
+			case "TurnRight": TurnSignal( value ); return true;
+		}
+		return base.ReceiveSignal( id, value );
+	}
+
 	protected override void OnStart()
 	{
 		base.OnStart();
@@ -211,10 +227,10 @@ public sealed class SbPilotSeat : SbDevice
 			else TurnOn();
 		}
 
-		OnOutput.Emit( this, Active );
-		PilotOutput.Emit( this, _pilot.IsValid() );
-		SpeedOutput.Emit( this, Speed );
-		MassOutput.Emit( this, ShipMass );
+		Send( nameof( OnOutput ), OnOutput, Active );
+		Send( nameof( PilotOutput ), PilotOutput, _pilot.IsValid() );
+		Send( nameof( SpeedOutput ), SpeedOutput, Speed );
+		Send( nameof( MassOutput ), MassOutput, ShipMass );
 	}
 
 	// ------------------------------------------------------------------ host, every tick

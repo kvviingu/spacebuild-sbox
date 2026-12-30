@@ -23,6 +23,7 @@ store and move resources over networks you link up yourself.
 - 8 tools: Resource Link, Smart Link, Auto Link, Gravity Plating, Device Repair, Part Assembler, Ship Doors and Parent
 - Ship parts from the Spacebuild Enhancement Pack that snap together, with 70 parts whose doors and hatches work
 - 4 maps
+- Wiring: every device works with Sandbox's own signals, and with the wires, gates and Expression 2 chips of [S&Wire](https://github.com/d3cr1pt0r/S-Wire) if you have it installed
 
 [PORTING.md](PORTING.md) lists what was ported, what behaves differently from Garry's Mod and what is missing.
 
