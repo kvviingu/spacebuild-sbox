@@ -1,0 +1,8 @@
+Layer0
+{
+	shader "shaders/complex.shader"
+	TextureColor "spacebuild/materials/sbep/cmats/base_metal_light_color.png"
+	TextureNormal "spacebuild/materials/sbep/cmats/base_metal_light_bump_normal.png"
+	TextureRoughness "[0.600000 0.600000 0.600000 0.000000]"
+	g_flMetalness "0.250"
+}

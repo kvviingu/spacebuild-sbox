@@ -1,0 +1,145 @@
+{
+  "Title": "More ModBridge parts",
+  "Description": "",
+  "Icon": "grid_view",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/modbridge.spawn",
+  "Order": 20,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "More ModBridge parts",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/core/c-221.vmdl",
+      "Title": "C-221",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/core/sc-121.vmdl",
+      "Title": "SC-121",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/core/t-221.vmdl",
+      "Title": "T-221",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/core/x-221.vmdl",
+      "Title": "X-221",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/accessories/acc_furnace1_anim.vmdl",
+      "Title": "Furnace1 Anim",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/accessories/acc_furnace1_glow.vmdl",
+      "Title": "Furnace1 Glow",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/doors/door11a_anim.vmdl",
+      "Title": "Door11a Anim",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/doors/door11b_anim.vmdl",
+      "Title": "Door11b Anim",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/doors/door12a_anim.vmdl",
+      "Title": "Door12a Anim",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/doors/door12b.vmdl",
+      "Title": "Door12b",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/doors/door12b_anim.vmdl",
+      "Title": "Door12b Anim",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/doors/door13a_anim.vmdl",
+      "Title": "Door13a Anim",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/doors/door23a_anim.vmdl",
+      "Title": "Door23a Anim",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/doors/door33a_anim.vmdl",
+      "Title": "Door33a Anim",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/engines/eng_p31.vmdl",
+      "Title": "ENG P31",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/ls/ls_gen11a.vmdl",
+      "Title": "LS Gen11a",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/weapons/wep_ion2.vmdl",
+      "Title": "WEP ION2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/mpd111.vmdl",
+      "Title": "MPD111",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/sp931.vmdl",
+      "Title": "SP931",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/weapons/plas_cannon.vmdl",
+      "Title": "Plas Cannon",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/weapons/projectiles/pc_proj.vmdl",
+      "Title": "PC Proj",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

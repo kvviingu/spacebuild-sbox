@@ -1,0 +1,73 @@
+{
+  "Title": "Engines, weapons and doors",
+  "Description": "",
+  "Icon": "grid_view",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/modbridge.spawn",
+  "Order": 5,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Engines, weapons and doors",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/engines/eng_sq11b.vmdl",
+      "Title": "ENG SQ11b",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/weapons/wep_ion1.vmdl",
+      "Title": "WEP ION1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/core/prefab/crew_331.vmdl",
+      "Title": "Crew 331",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/doors/door11b.vmdl",
+      "Title": "Door11b",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/doors/door11a.vmdl",
+      "Title": "Door11a",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/doors/door12a.vmdl",
+      "Title": "Door12a",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/doors/door13a.vmdl",
+      "Title": "Door13a",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/doors/door23a.vmdl",
+      "Title": "Door23a",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/doors/door33a.vmdl",
+      "Title": "Door33a",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

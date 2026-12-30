@@ -1,0 +1,493 @@
+{
+  "Title": "Hull plating",
+  "Description": "",
+  "Icon": "grid_view",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/modbridge.spawn",
+  "Order": 6,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Hull plating",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/bp111wd.vmdl",
+      "Title": "BP111WD",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/bp111wd2.vmdl",
+      "Title": "BP111WD2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/bp211.vmdl",
+      "Title": "BP211",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/bp211s.vmdl",
+      "Title": "BP211S",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/bp221.vmdl",
+      "Title": "BP221",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/bp221s.vmdl",
+      "Title": "BP221S",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/bp231g.vmdl",
+      "Title": "BP231G",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/bp231s.vmdl",
+      "Title": "BP231S",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/bp231w.vmdl",
+      "Title": "BP231W",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/acc112.vmdl",
+      "Title": "ACC112",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/ace312.vmdl",
+      "Title": "ACE312",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/acw213-2.vmdl",
+      "Title": "ACW213-2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/acw213.vmdl",
+      "Title": "ACW213",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/acw313.vmdl",
+      "Title": "ACW313",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/b111.vmdl",
+      "Title": "B111",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/b121.vmdl",
+      "Title": "B121",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/b131.vmdl",
+      "Title": "B131",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/b221.vmdl",
+      "Title": "B221",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/b231.vmdl",
+      "Title": "B231",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/b331.vmdl",
+      "Title": "B331",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/cv-s11.vmdl",
+      "Title": "CV-S11",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/cv-sts11.vmdl",
+      "Title": "CV-STS11",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/cv-wt11s.vmdl",
+      "Title": "CV-WT11S",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/pc111.vmdl",
+      "Title": "PC111",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/rp312.vmdl",
+      "Title": "RP312",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/rp322.vmdl",
+      "Title": "RP322",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/rp332.vmdl",
+      "Title": "RP332",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/rpf312.vmdl",
+      "Title": "RPF312",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/rpf322.vmdl",
+      "Title": "RPF322",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/rpf332.vmdl",
+      "Title": "RPF332",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/rs21l.vmdl",
+      "Title": "RS21L",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/rs21r.vmdl",
+      "Title": "RS21R",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/rsc23.vmdl",
+      "Title": "RSC23",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/rsc32l.vmdl",
+      "Title": "RSC32L",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/rsc32r.vmdl",
+      "Title": "RSC32R",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/rsc33.vmdl",
+      "Title": "RSC33",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/rsr23.vmdl",
+      "Title": "RSR23",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/s11.vmdl",
+      "Title": "S11",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/s11g.vmdl",
+      "Title": "S11G",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/s11g2.vmdl",
+      "Title": "S11G2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/s21.vmdl",
+      "Title": "S21",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/s22.vmdl",
+      "Title": "S22",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/s31.vmdl",
+      "Title": "S31",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/s31g.vmdl",
+      "Title": "S31G",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/s32.vmdl",
+      "Title": "S32",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/s33.vmdl",
+      "Title": "S33",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/st111.vmdl",
+      "Title": "ST111",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/st121.vmdl",
+      "Title": "ST121",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/st131.vmdl",
+      "Title": "ST131",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/stw111.vmdl",
+      "Title": "STW111",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/t32.vmdl",
+      "Title": "T32",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/w111.vmdl",
+      "Title": "W111",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/w121.vmdl",
+      "Title": "W121",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/w131.vmdl",
+      "Title": "W131",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/w311.vmdl",
+      "Title": "W311",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/w321.vmdl",
+      "Title": "W321",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/w331.vmdl",
+      "Title": "W331",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/wc311.vmdl",
+      "Title": "WC311",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/wd11.vmdl",
+      "Title": "WD11",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/wd21.vmdl",
+      "Title": "WD21",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/wd31.vmdl",
+      "Title": "WD31",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/wdc11.vmdl",
+      "Title": "WDC11",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/wdc11b.vmdl",
+      "Title": "WDC11b",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/wde11.vmdl",
+      "Title": "WDE11",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/wde21.vmdl",
+      "Title": "WDE21",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/wde31.vmdl",
+      "Title": "WDE31",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/wr311.vmdl",
+      "Title": "WR311",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/wr321.vmdl",
+      "Title": "WR321",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/wr331.vmdl",
+      "Title": "WR331",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/ws311.vmdl",
+      "Title": "WS311",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/wsc311.vmdl",
+      "Title": "WSC311",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/wsc311cl.vmdl",
+      "Title": "WSC311CL",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/wsc311cr.vmdl",
+      "Title": "WSC311CR",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/wsc441.vmdl",
+      "Title": "WSC441",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/wsp311l.vmdl",
+      "Title": "WSP311L",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/wsp311r.vmdl",
+      "Title": "WSP311R",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/wt111.vmdl",
+      "Title": "WT111",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/wt121.vmdl",
+      "Title": "WT121",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/plate/flat/wt131.vmdl",
+      "Title": "WT131",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

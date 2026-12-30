@@ -1,0 +1,55 @@
+{
+  "Title": "Corvette and fighters",
+  "Description": "",
+  "Icon": "grid_view",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/modbridge.spawn",
+  "Order": 9,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Corvette and fighters",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/mcorvette/bridge1.vmdl",
+      "Title": "Bridge1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/mcorvette/body1.vmdl",
+      "Title": "Body1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/mcorvette/pod1-r.vmdl",
+      "Title": "Pod1-R",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/mcorvette/pod1-l.vmdl",
+      "Title": "Pod1-L",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/fighters/wraith.vmdl",
+      "Title": "Wraith",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/fighters/stingray.vmdl",
+      "Title": "StingRay",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

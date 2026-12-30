@@ -1,0 +1,91 @@
+{
+  "Title": "Ramps and ladders",
+  "Description": "",
+  "Icon": "grid_view",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/modbridge.spawn",
+  "Order": 3,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Ramps and ladders",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/core/r-312.vmdl",
+      "Title": "R-312",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/core/rs-312.vmdl",
+      "Title": "RS-312",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/core/rst-312.vmdl",
+      "Title": "RST-312",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/core/rs-322.vmdl",
+      "Title": "RS-322",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/core/rst-322l.vmdl",
+      "Title": "RST-322L",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/core/rst-322r.vmdl",
+      "Title": "RST-322R",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/core/rs-332.vmdl",
+      "Title": "RS-332",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/core/rst-332.vmdl",
+      "Title": "RST-332",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/core/rst-332c.vmdl",
+      "Title": "RST-332C",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/core/rso-332f.vmdl",
+      "Title": "RSO-332F",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/core/rst-332cf.vmdl",
+      "Title": "RST-332CF",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/core/rst-332f.vmdl",
+      "Title": "RST-332F",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

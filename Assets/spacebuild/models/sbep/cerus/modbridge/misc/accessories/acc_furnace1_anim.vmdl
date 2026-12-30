@@ -1,0 +1,123 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode =
+	{
+		_class = "RootNode"
+		children =
+		[
+			{
+				_class = "MaterialGroupList"
+				children =
+				[
+					{
+						_class = "DefaultMaterialGroup"
+						remaps =
+						[
+							{ from = "base_metal_rust.vmat" to = "spacebuild/materials/sbep/cmats/base_metal_rust.vmat" },
+							{ from = "base_metal_light.vmat" to = "spacebuild/materials/sbep/cmats/base_metal_light.vmat" },
+						]
+						use_global_default = false
+						global_default_material = "materials/default.vmat"
+					},
+				]
+			},
+			{
+				_class = "RenderMeshList"
+				children =
+				[
+					{
+						_class = "RenderMeshFile"
+						name = "body"
+						filename = "spacebuild/models/sbep/cerus/modbridge/misc/accessories/acc_furnace1_anim.obj"
+						import_translation = [ 0.0, 0.0, 0.0 ]
+						import_rotation = [ 0.0, 0.0, 0.0 ]
+						import_scale = 1.0
+						align_origin_x_type = "None"
+						align_origin_y_type = "None"
+						align_origin_z_type = "None"
+						parent_bone = ""
+						import_filter =
+						{
+							exclude_by_default = false
+							exception_list = [  ]
+						}
+					},
+				]
+			},
+			{
+				_class = "PhysicsShapeList"
+				children =
+				[
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ 27.38, -32.20, 84.36 ],
+							[ 27.38, 32.20, 84.36 ],
+							[ 29.70, -35.20, 82.46 ],
+							[ 29.70, 35.20, 82.46 ],
+							[ 30.36, -32.20, 84.66 ],
+							[ 30.36, 32.20, 84.66 ],
+							[ 33.02, -32.20, 27.11 ],
+							[ 33.02, 32.20, 27.11 ],
+							[ 34.24, -40.50, 78.55 ],
+							[ 34.24, 40.50, 78.55 ],
+							[ 34.92, -35.20, 29.43 ],
+							[ 34.92, 35.20, 29.43 ],
+							[ 36.00, -32.20, 27.40 ],
+							[ 36.00, 32.20, 27.40 ],
+							[ 37.91, -35.20, 29.72 ],
+							[ 37.91, 35.20, 29.72 ],
+							[ 38.38, -40.50, 80.32 ],
+							[ 38.38, 40.50, 80.32 ],
+							[ 40.69, -40.50, 63.48 ],
+							[ 40.69, 40.50, 63.48 ],
+							[ 41.47, -40.07, 79.85 ],
+							[ 41.47, 40.07, 79.85 ],
+							[ 41.79, -35.20, 36.98 ],
+							[ 41.79, 35.20, 36.98 ],
+							[ 42.34, -40.50, 73.10 ],
+							[ 42.34, 40.50, 73.10 ],
+							[ 43.92, -40.07, 73.57 ],
+							[ 43.92, 40.07, 73.57 ],
+							[ 44.18, -35.20, 44.86 ],
+							[ 44.18, 35.20, 44.86 ],
+							[ 44.82, -40.50, 65.25 ],
+							[ 44.82, 40.50, 65.25 ],
+							[ 44.99, -35.20, 53.06 ],
+							[ 44.99, 35.20, 53.06 ],
+							[ 45.33, -40.07, 66.66 ],
+							[ 45.33, 40.07, 66.66 ],
+						]
+					},
+				]
+			},
+			{
+				_class = "PhysicsBodyMarkupList"
+				children =
+				[
+					{
+						_class = "PhysicsBodyMarkup"
+						target_body = ""
+						mass_override = 500.00
+						inertia_scale = 1.0
+						linear_damping = 0.0
+						angular_damping = 0.0
+						use_mass_center_override = false
+						mass_center_override = [ 0.0, 0.0, 0.0 ]
+						gravity_scale = 1.0
+					},
+				]
+			},
+		]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		base_model_name = ""
+	}
+}

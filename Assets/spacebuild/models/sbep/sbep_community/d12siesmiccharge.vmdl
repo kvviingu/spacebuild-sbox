@@ -1,0 +1,125 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode =
+	{
+		_class = "RootNode"
+		children =
+		[
+			{
+				_class = "MaterialGroupList"
+				children =
+				[
+					{
+						_class = "DefaultMaterialGroup"
+						remaps =
+						[
+							{ from = "gunmetal.vmat" to = "spacebuild/materials/sbep/spacebuild/gunmetal.vmat" },
+							{ from = "light.vmat" to = "spacebuild/materials/sbep/spacebuild/light.vmat" },
+							{ from = "milgreen2.vmat" to = "spacebuild/materials/sbep/spacebuild/milgreen2.vmat" },
+							{ from = "fusion2.vmat" to = "spacebuild/materials/sbep/spacebuild/fusion2.vmat" },
+							{ from = "gunmetal2.vmat" to = "spacebuild/materials/sbep/spacebuild/gunmetal2.vmat" },
+						]
+						use_global_default = false
+						global_default_material = "materials/default.vmat"
+					},
+				]
+			},
+			{
+				_class = "RenderMeshList"
+				children =
+				[
+					{
+						_class = "RenderMeshFile"
+						name = "body"
+						filename = "spacebuild/models/sbep/sbep_community/d12siesmiccharge.obj"
+						import_translation = [ 0.0, 0.0, 0.0 ]
+						import_rotation = [ 0.0, 0.0, 0.0 ]
+						import_scale = 1.0
+						align_origin_x_type = "None"
+						align_origin_y_type = "None"
+						align_origin_z_type = "None"
+						parent_bone = ""
+						import_filter =
+						{
+							exclude_by_default = false
+							exception_list = [  ]
+						}
+					},
+				]
+			},
+			{
+				_class = "PhysicsShapeList"
+				children =
+				[
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -26.39, 0.14, -4.67 ],
+							[ -24.79, -14.07, -4.67 ],
+							[ -24.79, 14.35, 4.67 ],
+							[ -23.20, 0.14, 13.44 ],
+							[ -20.19, -26.56, 4.67 ],
+							[ -17.75, 23.63, -13.44 ],
+							[ -17.75, 23.63, 13.44 ],
+							[ -17.19, 0.14, -20.60 ],
+							[ -13.15, 36.12, -4.67 ],
+							[ -11.55, -31.50, -13.44 ],
+							[ -8.55, -23.34, 20.60 ],
+							[ -8.55, 5.08, 25.26 ],
+							[ -4.51, -40.77, -4.67 ],
+							[ -4.51, 41.06, -4.67 ],
+							[ -2.91, 26.85, -20.60 ],
+							[ -2.91, 26.85, 20.60 ],
+							[ -1.51, -14.07, -25.26 ],
+							[ 0.09, 0.14, -26.89 ],
+							[ 0.09, 0.14, 26.89 ],
+							[ 4.13, -35.84, -13.44 ],
+							[ 4.13, -35.84, 13.44 ],
+							[ 4.69, -12.35, 25.26 ],
+							[ 4.69, 41.06, 4.67 ],
+							[ 7.13, 9.42, -25.26 ],
+							[ 11.73, 31.78, -13.44 ],
+							[ 13.33, -35.84, 4.67 ],
+							[ 13.33, -17.29, -20.60 ],
+							[ 16.33, 9.42, 20.60 ],
+							[ 17.93, -23.34, 13.44 ],
+							[ 17.93, 23.63, 13.44 ],
+							[ 23.37, 0.14, -13.44 ],
+							[ 24.97, -14.07, -4.67 ],
+							[ 24.97, 14.35, -4.67 ],
+							[ 26.57, 0.14, -4.67 ],
+							[ 26.57, 0.14, 4.67 ],
+						]
+					},
+				]
+			},
+			{
+				_class = "PhysicsBodyMarkupList"
+				children =
+				[
+					{
+						_class = "PhysicsBodyMarkup"
+						target_body = ""
+						mass_override = 600.00
+						inertia_scale = 1.0
+						linear_damping = 0.0
+						angular_damping = 0.0
+						use_mass_center_override = false
+						mass_center_override = [ 0.0, 0.0, 0.0 ]
+						gravity_scale = 1.0
+					},
+				]
+			},
+		]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		base_model_name = ""
+	}
+}

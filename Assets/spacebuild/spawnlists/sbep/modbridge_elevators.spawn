@@ -1,0 +1,151 @@
+{
+  "Title": "Lifts",
+  "Description": "",
+  "Icon": "grid_view",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/modbridge.spawn",
+  "Order": 4,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Lifts",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/elevator/eb111.vmdl",
+      "Title": "EB111",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/elevator/eb332.vmdl",
+      "Title": "EB332",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/elevator/ecb111.vmdl",
+      "Title": "ECB111",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/elevator/ecm111.vmdl",
+      "Title": "ECM111",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/elevator/ect111.vmdl",
+      "Title": "ECT111",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/elevator/elev_111.vmdl",
+      "Title": "Elev 111",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/elevator/elev_332.vmdl",
+      "Title": "Elev 332",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/elevator/elev_332b.vmdl",
+      "Title": "Elev 332b",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/elevator/em111.vmdl",
+      "Title": "EM111",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/elevator/em332.vmdl",
+      "Title": "EM332",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/elevator/et111.vmdl",
+      "Title": "ET111",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/elevator/et332.vmdl",
+      "Title": "ET332",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/elevator/etm111.vmdl",
+      "Title": "ETM111",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/elevator/etm111g.vmdl",
+      "Title": "ETM111G",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/elevator/etm112.vmdl",
+      "Title": "ETM112",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/elevator/etm113.vmdl",
+      "Title": "ETM113",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/elevator/etm113g.vmdl",
+      "Title": "ETM113G",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/elevator/se11f.vmdl",
+      "Title": "SE11F",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/core/s-331eb.vmdl",
+      "Title": "S-331EB",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/core/s-331em.vmdl",
+      "Title": "S-331EM",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/core/s-331et.vmdl",
+      "Title": "S-331ET",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/core/s-332ep.vmdl",
+      "Title": "S-332EP",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

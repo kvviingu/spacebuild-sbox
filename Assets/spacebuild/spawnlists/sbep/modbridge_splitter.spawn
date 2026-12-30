@@ -1,0 +1,91 @@
+{
+  "Title": "Splitters",
+  "Description": "",
+  "Icon": "grid_view",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/modbridge.spawn",
+  "Order": 2,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Splitters",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/core/tc-131.vmdl",
+      "Title": "TC-131",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/core/t-131.vmdl",
+      "Title": "T-131",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/core/c-131r.vmdl",
+      "Title": "C-131R",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/core/c-131l.vmdl",
+      "Title": "C-131L",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/core/cv-11-21.vmdl",
+      "Title": "CV-11-21",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/core/cv-11-31.vmdl",
+      "Title": "CV-11-31",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/core/cv-21-31.vmdl",
+      "Title": "CV-21-31",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/core/cvw-11-31.vmdl",
+      "Title": "CVW-11-31",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/core/cv-mb-smb.vmdl",
+      "Title": "CV-MB-SMB",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/core/rso-312.vmdl",
+      "Title": "RSO-312",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/core/rso-322.vmdl",
+      "Title": "RSO-322",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/core/rso-332.vmdl",
+      "Title": "RSO-332",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

@@ -24,6 +24,16 @@ SnakeSVx, selekton99, DataSchmuck, Dracyr, nirahiel, LoRAWN, RevoluPowered, ExE-
 
 SBEP's README also lists TheMerkyShadow and copperwarrior.
 
+## Parts without a recorded answer
+
+SBEP and the asset archive publish these parts under the licences above, but no answer from their authors is recorded in the licence issue:
+
+- `models/sbep/cerus` (ModBridge, by CerusVI, who was asked)
+- `models/sbep/kriegshield`, `models/sbep/mandrac`, `models/sbep/twinbladetm` and `models/sbep/sbep_community`
+- `models/sbep/stat_turrets` and the force fields in `models/sbep/smallbridge/sents`, which use materials from `materials/sbep/cmats` and `materials/sbep/lazor`
+
+If you made any of these and want them credited differently or removed, please open an issue.
+
 ## Changes
 
 - Meshes were converted from SMD to OBJ, with the original scale and origin.
@@ -37,6 +47,5 @@ SBEP's README also lists TheMerkyShadow and copperwarrior.
 - The HEV suit and jumpsuit player models, which are based on Valve's.
 - Models of ships from Star Fox, Star Wars and Macross.
 - Billboards, posters, snacks and a noodle cup that show real product packaging, altered or not.
-- The ModBridge set and the community models, plus a few turrets and force fields that use other authors' materials. No answer from their authors is recorded in the licence issue above, so they are not included.
 
 Some textures were also swapped for other SBEP textures: those that carry names from the X games, one Valve glass texture, two product wrappers, and a few that were missing from the archive.

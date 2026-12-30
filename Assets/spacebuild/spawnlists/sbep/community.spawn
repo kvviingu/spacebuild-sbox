@@ -1,0 +1,553 @@
+{
+  "Title": "Community models",
+  "Description": "",
+  "Icon": "groups",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/sbep.spawn",
+  "Order": 6,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Community",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/sbep_community/d12airscrubber.vmdl",
+      "Title": "D12airscrubber",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/sbep_community/d12console.vmdl",
+      "Title": "D12console",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/sbep_community/d12consolert.vmdl",
+      "Title": "D12consolert",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/sbep_community/d12consolescreen.vmdl",
+      "Title": "D12consolescreen",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/sbep_community/d12fusionbomb.vmdl",
+      "Title": "D12fusionbomb",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/sbep_community/d12guidedbomb.vmdl",
+      "Title": "D12guidedbomb",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/sbep_community/d12mbbridge.vmdl",
+      "Title": "d12MBBridge",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/sbep_community/d12mbcubconsingle.vmdl",
+      "Title": "d12MBCubConSingle",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/sbep_community/d12mbdome.vmdl",
+      "Title": "d12MBDome",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/sbep_community/d12mbsframe.vmdl",
+      "Title": "d12MBSFrame",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/sbep_community/d12medflak.vmdl",
+      "Title": "D12medflak",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/sbep_community/d12proxmine.vmdl",
+      "Title": "D12proxmine",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/sbep_community/d12shieldemitter.vmdl",
+      "Title": "D12shieldemitter",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/sbep_community/d12siesmiccharge.vmdl",
+      "Title": "D12siesmiccharge",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/sbep_community/d12singengine.vmdl",
+      "Title": "D12singengine",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/sbep_community/errject_machinge.vmdl",
+      "Title": "ErrJect MAChinge",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/sbep_community/errject_macmount.vmdl",
+      "Title": "ErrJect MACmount",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/sbep_community/errject_macplate.vmdl",
+      "Title": "ErrJect MACplate",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/sbep_community/errject_smbwallcons.vmdl",
+      "Title": "ErrJect SmBWallCons",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/sbep_community/navalgun.vmdl",
+      "Title": "Navalgun",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/sbep_community/ssnavalbase.vmdl",
+      "Title": "Ssnavalbase",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/sbep_community/ssnavalmid.vmdl",
+      "Title": "Ssnavalmid",
+      "Icon": null
+    },
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Mandrac",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/mandrac/energy/cap_beam_base.vmdl",
+      "Title": "Cap Beam Base",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/mandrac/energy/cap_beam_body.vmdl",
+      "Title": "Cap Beam Body",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/mandrac/energy/cap_beam_gun.vmdl",
+      "Title": "Cap Beam Gun",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/mandrac/energy/cap_beam_gun1.vmdl",
+      "Title": "Cap Beam Gun1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/mandrac/energy/heavy_pulse_base.vmdl",
+      "Title": "Heavy Pulse Base",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/mandrac/energy/heavy_pulse_body.vmdl",
+      "Title": "Heavy Pulse Body",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/mandrac/energy/heavy_pulse_gun.vmdl",
+      "Title": "Heavy Pulse Gun",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/mandrac/hybride/cap_railgun_base.vmdl",
+      "Title": "Cap Railgun Base",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/mandrac/hybride/cap_railgun_body.vmdl",
+      "Title": "Cap Railgun Body",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/mandrac/hybride/cap_railgun_gun.vmdl",
+      "Title": "Cap Railgun Gun",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/mandrac/hybride/cap_railgun_gun1.vmdl",
+      "Title": "Cap Railgun Gun1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/mandrac/hybride/heavy_base.vmdl",
+      "Title": "Heavy Base",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/mandrac/hybride/heavy_blaster.vmdl",
+      "Title": "Heavy Blaster",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/mandrac/hybride/heavy_body.vmdl",
+      "Title": "Heavy Body",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/mandrac/laser.vmdl",
+      "Title": "Laser",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/mandrac/laser2.vmdl",
+      "Title": "Laser2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/mandrac/laser3.vmdl",
+      "Title": "Laser3",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/mandrac/laser4.vmdl",
+      "Title": "Laser4",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/mandrac/laser5.vmdl",
+      "Title": "Laser5",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/mandrac/missile/cap_torpedolauncher_base.vmdl",
+      "Title": "Cap Torpedolauncher Base",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/mandrac/missile/cap_torpedolauncher_body.vmdl",
+      "Title": "Cap Torpedolauncher Body",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/mandrac/missile/cap_torpedolauncher_torpedo.vmdl",
+      "Title": "Cap Torpedolauncher Torpedo",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/mandrac/missile/cap_torpedolauncher_tube.vmdl",
+      "Title": "Cap Torpedolauncher Tube",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/mandrac/projectile/cap_autocannon_base.vmdl",
+      "Title": "Cap Autocannon Base",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/mandrac/projectile/cap_autocannon_body.vmdl",
+      "Title": "Cap Autocannon Body",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/mandrac/projectile/cap_autocannon_gun.vmdl",
+      "Title": "Cap Autocannon Gun",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/mandrac/projectile/cap_autocannon_gunbase.vmdl",
+      "Title": "Cap Autocannon Gunbase",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/mandrac/smallbridgeaddon/2room.vmdl",
+      "Title": "2room",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/mandrac/smallbridgeaddon/biodome.vmdl",
+      "Title": "Biodome",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/mandrac/smallbridgeaddon/door.vmdl",
+      "Title": "Door",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/mandrac/smallbridgeaddon/sbcockpit3addon.vmdl",
+      "Title": "SBcockpit3addon",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/mandrac/smallbridgeaddon/sbenginecdw.vmdl",
+      "Title": "SBenginecdw",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/mandrac/smallbridgeaddon/sbenginemsw.vmdl",
+      "Title": "SBenginemsw",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/mandrac/smallbridgeaddon/sbhtsladder.vmdl",
+      "Title": "SBhtsladder",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/mandrac/smallbridgeaddon/sbhtsladderl.vmdl",
+      "Title": "SBhtsladderl",
+      "Icon": null
+    },
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Kriegshield walls",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/kriegshield/ksjuncr.vmdl",
+      "Title": "KSjuncR",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/kriegshield/ksjunct.vmdl",
+      "Title": "KSjuncT",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/kriegshield/ksjuncx.vmdl",
+      "Title": "KSjuncX",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/kriegshield/ksstraight1.vmdl",
+      "Title": "KSstraight1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/kriegshield/ksstraight2.vmdl",
+      "Title": "KSstraight2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/kriegshield/kswall1.vmdl",
+      "Title": "KSwall1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/kriegshield/kswallr.vmdl",
+      "Title": "KSwallR",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/kriegshield/kswallt.vmdl",
+      "Title": "KSwallT",
+      "Icon": null
+    },
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "TwinbladeTM",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/twinbladetm/centralcontrol.vmdl",
+      "Title": "CentralControl",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/twinbladetm/cryotube.vmdl",
+      "Title": "Cryotube",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/twinbladetm/cryotubemkii.vmdl",
+      "Title": "CryotubeMKII",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/twinbladetm/enginecontrolmk2.vmdl",
+      "Title": "EngineControlMK2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/twinbladetm/enginemk2.vmdl",
+      "Title": "EngineMK2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/twinbladetm/entrymk2.vmdl",
+      "Title": "EntryMK2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/twinbladetm/hangarmk2.vmdl",
+      "Title": "HangarMK2",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/twinbladetm/plowbridgemk2.vmdl",
+      "Title": "PlowbridgeMK2",
+      "Icon": null
+    },
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Turrets",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/stat_turrets/st_turretbase.vmdl",
+      "Title": "ST TurretBase",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/stat_turrets/st_turretdual.vmdl",
+      "Title": "ST TurretDual",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/stat_turrets/st_turretdualani.vmdl",
+      "Title": "ST TurretDualAni",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/stat_turrets/st_turretheavy.vmdl",
+      "Title": "ST TurretHeavy",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/stat_turrets/st_turretmissile.vmdl",
+      "Title": "ST TurretMissile",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/stat_turrets/st_turretstub.vmdl",
+      "Title": "ST TurretStub",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/stat_turrets/st_turretswivel.vmdl",
+      "Title": "ST TurretSwivel",
+      "Icon": null
+    },
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "SmallBridge force fields",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/sents/forcedoor.vmdl",
+      "Title": "ForceDoor",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/sents/forcesquare.vmdl",
+      "Title": "ForceSquare",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/sents/forcetall.vmdl",
+      "Title": "ForceTall",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/smallbridge/sents/forcewide.vmdl",
+      "Title": "ForceWide",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

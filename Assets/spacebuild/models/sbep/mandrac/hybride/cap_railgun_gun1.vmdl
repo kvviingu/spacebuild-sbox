@@ -1,0 +1,218 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode =
+	{
+		_class = "RootNode"
+		children =
+		[
+			{
+				_class = "MaterialGroupList"
+				children =
+				[
+					{
+						_class = "DefaultMaterialGroup"
+						remaps =
+						[
+							{ from = "hazard5.vmat" to = "spacebuild/materials/sbep/spacebuild/hazard5.vmat" },
+							{ from = "aligner1gj1.vmat" to = "spacebuild/materials/sbep/spacebuild/aligner1gj1.vmat" },
+							{ from = "body5.vmat" to = "spacebuild/materials/sbep/spacebuild/body5.vmat" },
+							{ from = "sblight5_d.vmat" to = "spacebuild/materials/sbep/spacebuild/sblight5_d.vmat" },
+						]
+						use_global_default = false
+						global_default_material = "materials/default.vmat"
+					},
+				]
+			},
+			{
+				_class = "RenderMeshList"
+				children =
+				[
+					{
+						_class = "RenderMeshFile"
+						name = "body"
+						filename = "spacebuild/models/sbep/mandrac/hybride/cap_railgun_gun1.obj"
+						import_translation = [ 0.0, 0.0, 0.0 ]
+						import_rotation = [ 0.0, 0.0, 0.0 ]
+						import_scale = 1.0
+						align_origin_x_type = "None"
+						align_origin_y_type = "None"
+						align_origin_z_type = "None"
+						parent_bone = ""
+						import_filter =
+						{
+							exclude_by_default = false
+							exception_list = [  ]
+						}
+					},
+				]
+			},
+			{
+				_class = "PhysicsShapeList"
+				children =
+				[
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -19.89, -2.24, 0.00 ],
+							[ -19.89, -1.58, -1.58 ],
+							[ -19.89, -1.58, 1.58 ],
+							[ -19.89, 0.00, -2.24 ],
+							[ -19.89, 0.00, 2.24 ],
+							[ -19.89, 1.58, -1.58 ],
+							[ -19.89, 1.58, 1.58 ],
+							[ -19.89, 2.24, 0.00 ],
+							[ -17.58, -2.24, 0.00 ],
+							[ -17.58, -1.58, -1.58 ],
+							[ -17.58, -1.58, 1.58 ],
+							[ -17.58, 0.00, -2.24 ],
+							[ -17.58, 0.00, 2.24 ],
+							[ -17.58, 1.58, -1.58 ],
+							[ -17.58, 1.58, 1.58 ],
+							[ -17.58, 2.24, 0.00 ],
+						]
+					},
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -17.16, -17.45, 200.55 ],
+							[ -17.16, -17.45, 255.17 ],
+							[ -17.16, 17.45, 200.55 ],
+							[ -17.16, 17.45, 255.17 ],
+							[ -14.11, -14.34, 17.87 ],
+							[ -14.11, 14.34, 17.87 ],
+							[ -13.77, -24.48, 200.55 ],
+							[ -13.77, -24.48, 255.17 ],
+							[ -13.77, 24.48, 200.55 ],
+							[ -13.77, 24.48, 255.17 ],
+							[ -11.33, -20.12, 17.87 ],
+							[ -11.33, 20.12, 17.87 ],
+							[ -7.67, -29.35, 200.55 ],
+							[ -7.64, 29.35, 199.98 ],
+							[ -7.63, -29.38, 255.17 ],
+							[ -7.63, 29.38, 255.17 ],
+							[ -6.32, -24.12, 17.87 ],
+							[ -6.32, 24.12, 17.87 ],
+							[ 0.00, -31.07, 255.17 ],
+							[ 0.00, -31.05, 200.55 ],
+							[ 0.00, -25.51, 17.87 ],
+							[ 0.00, 25.51, 17.87 ],
+							[ 0.00, 31.05, 200.55 ],
+							[ 0.00, 31.07, 255.17 ],
+							[ 6.32, -24.12, 17.87 ],
+							[ 6.32, 24.12, 17.87 ],
+							[ 7.63, -29.38, 255.17 ],
+							[ 7.63, 29.38, 255.17 ],
+							[ 7.64, -29.35, 199.98 ],
+							[ 7.67, 29.35, 200.55 ],
+							[ 11.33, -20.12, 17.87 ],
+							[ 11.33, 20.12, 17.87 ],
+							[ 13.77, -24.48, 200.55 ],
+							[ 13.77, -24.48, 255.17 ],
+							[ 13.77, 24.48, 200.55 ],
+							[ 13.77, 24.48, 255.17 ],
+							[ 14.11, -14.34, 17.87 ],
+							[ 14.11, 14.34, 17.87 ],
+							[ 17.16, -17.45, 200.55 ],
+							[ 17.16, -17.45, 255.17 ],
+							[ 17.16, 17.45, 200.55 ],
+							[ 17.16, 17.45, 255.17 ],
+						]
+					},
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ 17.58, -2.24, 0.00 ],
+							[ 17.58, -1.58, -1.58 ],
+							[ 17.58, -1.58, 1.58 ],
+							[ 17.58, 0.00, -2.24 ],
+							[ 17.58, 0.00, 2.24 ],
+							[ 17.58, 1.58, -1.58 ],
+							[ 17.58, 1.58, 1.58 ],
+							[ 17.58, 2.24, 0.00 ],
+							[ 19.89, -2.24, 0.00 ],
+							[ 19.89, -1.58, -1.58 ],
+							[ 19.89, -1.58, 1.58 ],
+							[ 19.89, 0.00, -2.24 ],
+							[ 19.89, 0.00, 2.24 ],
+							[ 19.89, 1.58, -1.58 ],
+							[ 19.89, 1.58, 1.58 ],
+							[ 19.89, 2.24, 0.00 ],
+						]
+					},
+					{
+						_class = "PhysicsShapeHull"
+						parent_bone = ""
+						surface_prop = "metal"
+						collision_tags = "solid"
+						origin = [ 0.0, 0.0, 0.0 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						hull_vertices =
+						[
+							[ -19.40, -27.16, 16.33 ],
+							[ -19.40, -27.16, 31.72 ],
+							[ -19.40, -27.00, 6.06 ],
+							[ -19.40, -24.66, -4.79 ],
+							[ -19.40, -20.16, -13.73 ],
+							[ -19.40, -6.84, -19.66 ],
+							[ -19.40, 6.84, -19.66 ],
+							[ -19.40, 20.16, -13.73 ],
+							[ -19.40, 24.66, -4.79 ],
+							[ -19.40, 27.00, 6.06 ],
+							[ -19.40, 27.41, 31.72 ],
+							[ 19.40, -27.16, 16.33 ],
+							[ 19.40, -27.16, 31.72 ],
+							[ 19.40, -27.00, 6.06 ],
+							[ 19.40, -24.66, -4.79 ],
+							[ 19.40, -20.16, -13.73 ],
+							[ 19.40, -6.84, -19.66 ],
+							[ 19.40, 6.84, -19.66 ],
+							[ 19.40, 20.16, -13.73 ],
+							[ 19.40, 24.66, -4.79 ],
+							[ 19.40, 27.00, 6.06 ],
+							[ 19.40, 27.41, 31.72 ],
+						]
+					},
+				]
+			},
+			{
+				_class = "PhysicsBodyMarkupList"
+				children =
+				[
+					{
+						_class = "PhysicsBodyMarkup"
+						target_body = ""
+						mass_override = 500.00
+						inertia_scale = 1.0
+						linear_damping = 0.0
+						angular_damping = 0.0
+						use_mass_center_override = false
+						mass_center_override = [ 0.0, 0.0, 0.0 ]
+						gravity_scale = 1.0
+					},
+				]
+			},
+		]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		base_model_name = ""
+	}
+}

@@ -1,0 +1,43 @@
+{
+  "Title": "Accessories",
+  "Description": "",
+  "Icon": "grid_view",
+  "RequiredMount": null,
+  "Parent": "spacebuild/spawnlists/sbep/modbridge.spawn",
+  "Order": 7,
+  "HideInSidebar": false,
+  "Items": [
+    {
+      "Kind": "Title",
+      "Ident": null,
+      "Title": "Accessories",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/accessories/acc_ant2_red.vmdl",
+      "Title": "Ant2 Red",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/accessories/acc_ant_red.vmdl",
+      "Title": "Ant Red",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/accessories/acc_furnace1.vmdl",
+      "Title": "Furnace1",
+      "Icon": null
+    },
+    {
+      "Kind": "Item",
+      "Ident": "prop:spacebuild/models/sbep/cerus/modbridge/misc/accessories/acc_radar1.vmdl",
+      "Title": "Radar1",
+      "Icon": null
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}
