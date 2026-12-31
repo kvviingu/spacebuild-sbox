@@ -151,10 +151,22 @@ public class SbDevice : SbPart, Component.IPressable
 	public virtual void TurnOn() => Active = true;
 	public virtual void TurnOff() => Active = false;
 
-	bool Component.IPressable.CanPress( Component.IPressable.Event e ) => IsUsable;
+	/// <summary>
+	/// Something else on this object that use is for, like a chair. A player's use key only presses the first component that
+	/// can be, which is this one.
+	/// </summary>
+	protected virtual Component.IPressable PressInstead => null;
+
+	bool Component.IPressable.CanPress( Component.IPressable.Event e )
+	{
+		var other = PressInstead;
+		return other != null ? other.CanPress( e ) : IsUsable;
+	}
 
 	bool Component.IPressable.Press( Component.IPressable.Event e )
 	{
+		var other = PressInstead;
+		if ( other != null ) return other.Press( e );
 		if ( !IsUsable || !e.Source.IsValid() ) return false;
 		RequestUse( e.Source.GameObject );
 		return true;
@@ -162,6 +174,8 @@ public class SbDevice : SbPart, Component.IPressable
 
 	Component.IPressable.Tooltip? Component.IPressable.GetTooltip( Component.IPressable.Event e )
 	{
+		var other = PressInstead;
+		if ( other != null ) return other.GetTooltip( e );
 		if ( !IsUsable ) return null;
 		return new Component.IPressable.Tooltip( Title, UseIcon, null );
 	}

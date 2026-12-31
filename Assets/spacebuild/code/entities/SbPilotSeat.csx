@@ -84,6 +84,7 @@ public sealed class SbPilotSeat : SbDevice
 
 	// Use sits down
 	protected override bool IsUsable => false;
+	protected override Component.IPressable PressInstead => GetComponent<BaseChair>();
 	protected override string LoopSound => Active ? SbSounds.Regulator : null;
 	protected override float LoopPitch => 0.8f + MathF.Min( Speed / MathF.Max( TopSpeed, 1f ), 1.2f ) * 0.6f;
 	protected override List<string> ShownResources => new List<string> { SbRes.Energy, SbRes.Oxygen };
